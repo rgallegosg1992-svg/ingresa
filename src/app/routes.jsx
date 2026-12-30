@@ -20,6 +20,9 @@ import TestNivel from '../features/test-nivel/TestNivel';
 import MiniPrueba from '../features/simulacros/MiniPrueba';
 import Mascota from '../features/mascota/Mascota';
 import AdminPlataforma from '../features/colegios/AdminPlataforma';
+import AdminPreguntas from '../features/colegios/AdminPreguntas';
+import AdminSolicitudes from '../features/colegios/AdminSolicitudes';
+import AdminAccesos from '../features/colegios/AdminAccesos';
 import ColegiosAdmin from '../features/colegios/ColegiosAdmin';
 import InformesApoderados from '../features/docente/InformesApoderados';
 import InformeCompartido from '../features/apoderados/InformeCompartido';
@@ -92,9 +95,9 @@ const baseRoutes = [
   { path: '/app/simulacro-libre', Component: SimulacroLibre },
   { path: '/app/duelo/:dueloId', Component: Pending },
   { path: '/app/admin', Component: AdminPlataforma },
-  { path: '/app/admin/preguntas', Component: Pending },
-  { path: '/app/admin/solicitudes', Component: Pending },
-  { path: '/app/admin/accesos', Component: Pending },
+  { path: '/app/admin/preguntas', Component: AdminPreguntas },
+  { path: '/app/admin/solicitudes', Component: AdminSolicitudes },
+  { path: '/app/admin/accesos', Component: AdminAccesos },
   { path: '/app/admin/colegios', Component: ColegiosAdmin },
   { path: '/app/apoderado', Component: InformeCompartido },
 ];

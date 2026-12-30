@@ -1,0 +1,86 @@
+.admin-tools {
+  width: min(100%, 920px);
+  margin-inline: auto;
+}
+
+.admin-tools .page-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.admin-tools-list,
+.admin-tools-section {
+  display: grid;
+  gap: 12px;
+}
+
+.admin-tools-card > :is(h2, p) {
+  margin: 0;
+}
+
+.admin-tools-card > small {
+  display: block;
+  color: var(--muted);
+}
+
+.admin-tools-select {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+}
+
+.admin-tools-select input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--primary);
+}
+
+.admin-tools-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.admin-tools-table-wrap {
+  overflow-x: auto;
+}
+
+.admin-tools-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.admin-tools-table th,
+.admin-tools-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.admin-tools-table th {
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.admin-tools-note {
+  color: var(--muted);
+  font-size: .92rem;
+}
+
+@media (max-width: 480px) {
+  .admin-tools .page-head > a {
+    width: 100%;
+    text-align: center;
+  }
+
+  .admin-tools-actions > button {
+    width: 100%;
+  }
+}

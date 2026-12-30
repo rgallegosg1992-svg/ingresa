@@ -1,4 +1,4 @@
-import { Link, NavLink, useLocation } from 'react-router-dom';
+import { Link, Navigate, NavLink, useLocation } from 'react-router-dom';
 import { api } from '../../shared/api';
 import { useAsync } from '../../shared/useAsync';
 import MobileMenu from './MobileMenu';
@@ -24,19 +24,33 @@ function Item({ item }) {
 export default function AppShell({ children }) {
   const { pathname } = useLocation();
   const { data: appSession, loading: sessionLoading, error: sessionError } = useAsync(api.session.me);
-  const rawRole = appSession?.authorization?.role
-    || appSession?.profile?.rol
-    || appSession?.profile?.role
-    || appSession?.rol
-    || appSession?.role
-    || appSession?.user?.authorization?.role
-    || appSession?.user?.appProfile?.rol
-    || appSession?.user?.appProfile?.role
-    || appSession?.user?.profile?.rol
-    || appSession?.user?.profile?.role
-    || appSession?.user?.rol
-    || appSession?.user?.role;
-  const roleValue = typeof rawRole === 'string' ? rawRole.trim().toLowerCase() : '';
+  const { data: academicProfile, loading: profileLoading } = useAsync(api.academico.profile);
+  const roleCandidates = [
+    appSession?.authorization?.role,
+    appSession?.profile?.rol,
+    appSession?.profile?.role,
+    appSession?.perfil?.rol,
+    appSession?.perfil?.role,
+    appSession?.rol,
+    appSession?.user?.authorization?.role,
+    appSession?.user?.appProfile?.rol,
+    appSession?.user?.appProfile?.role,
+    appSession?.user?.profile?.rol,
+    appSession?.user?.profile?.role,
+    appSession?.user?.perfil?.rol,
+    appSession?.user?.perfil?.role,
+    appSession?.user?.rol,
+    academicProfile?.rol,
+    academicProfile?.role,
+    academicProfile?.perfil?.rol,
+    academicProfile?.perfil?.role,
+    appSession?.role,
+    appSession?.user?.role,
+  ];
+  const roleValue = roleCandidates
+    .filter((candidate) => typeof candidate === 'string' && candidate.trim())
+    .map((candidate) => candidate.trim().toLowerCase().replace(/[ -]+/g, '_'))
+    .find((candidate) => ['admin', 'admin_plataforma', 'admin_colegio', 'docente', 'apoderado', 'alumno', 'estudiante', 'student'].includes(candidate)) ?? '';
   const role = roleValue === 'admin' ? 'admin_plataforma' : roleValue;
   const isParent = role === 'apoderado';
   const isAdmin = ['admin_plataforma', 'admin_colegio'].includes(role);
@@ -55,8 +69,14 @@ export default function AppShell({ children }) {
   const primaryItems = isParent || isAdmin ? roleItems : mainMenu;
   const extraRoleItems = isParent || isAdmin ? [] : roleItems;
   const inAdmin = pathname.startsWith('/app/admin');
+  const roleLoading = sessionLoading || profileLoading;
   const hasAdminAccess = role === 'admin_plataforma'
     || (role === 'admin_colegio' && pathname === '/app/admin/colegios');
+
+  if (pathname === '/app/camino' && roleLoading) {
+    return <div className="marco"><main className="page" role="status">Comprobando tu acceso.</main></div>;
+  }
+  if (pathname === '/app/camino' && isAdmin) return <Navigate to="/app/admin" replace />;
 
   return (
     <div className="marco">
@@ -68,7 +88,7 @@ export default function AppShell({ children }) {
         {!isParent && !isAdmin && <div className="lateral-extra">{extraMenu.map((item) => <Item key={item.to} item={item} />)}</div>}
       </nav>
       <MobileMenu role={role} />
-      {inAdmin && sessionLoading ? (
+      {inAdmin && roleLoading ? (
         <main className="page" role="status">Comprobando permisos.</main>
       ) : inAdmin && !hasAdminAccess ? (
         <main className="page" role="alert">

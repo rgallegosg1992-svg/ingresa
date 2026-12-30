@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" fill="none" role="img" aria-hidden="true"><style>
+.ax{stroke:currentColor;stroke-width:1.5;opacity:.5}
+.gr{stroke:currentColor;stroke-width:1;opacity:.18}
+.ln{stroke:currentColor;stroke-width:2.5;fill:none;stroke-linejoin:round}
+.pt{fill:currentColor}
+.ts{font:500 11px system-ui,sans-serif;fill:currentColor;opacity:.8}
+.tt{font:700 13px system-ui,sans-serif;fill:currentColor}
+</style>
+<text class="tt" x="20" y="22">Libros leídos al año por estudiante</text>
+<path class="gr" d="M60 60 H400 M60 100 H400 M60 140 H400 M60 180 H400"/>
+<path class="ax" d="M60 40 V220 M60 220 H400"/>
+<text class="ts" x="38" y="224">0</text><text class="ts" x="38" y="184">2</text>
+<text class="ts" x="38" y="144">4</text><text class="ts" x="38" y="104">6</text><text class="ts" x="38" y="64">8</text>
+<path class="ln" d="M92 200 L168 180 L244 140 L320 108 L384 84"/>
+<circle class="pt" cx="92" cy="200" r="4"/><circle class="pt" cx="168" cy="180" r="4"/>
+<circle class="pt" cx="244" cy="140" r="4"/><circle class="pt" cx="320" cy="108" r="4"/>
+<circle class="pt" cx="384" cy="84" r="4"/>
+<text class="ts" x="76" y="240">2019</text><text class="ts" x="152" y="240">2020</text>
+<text class="ts" x="228" y="240">2021</text><text class="ts" x="304" y="240">2022</text>
+<text class="ts" x="366" y="240">2023</text>
+<text class="ts" x="20" y="266">Datos referenciales de un programa de lectura escolar</text>
+</svg>

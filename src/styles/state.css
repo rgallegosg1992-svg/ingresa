@@ -1,0 +1,38 @@
+.estado-app {
+  box-sizing: border-box;
+  display: grid;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 24px;
+  place-items: center;
+  background: var(--bg, #f5f7fc);
+  color: var(--text, #17243d);
+  font: 400 16px/1.55 system-ui, sans-serif;
+}
+
+.estado-app > div {
+  box-sizing: border-box;
+  width: min(100%, 480px);
+  padding: clamp(20px, 5vw, 36px);
+  border: 1px solid var(--line, #dce3ef);
+  border-radius: 22px;
+  background: var(--surface, #fff);
+}
+
+.estado-app h1 { margin: 0; font-size: clamp(23px, 5vw, 30px); line-height: 1.18; }
+.estado-app p { margin: 10px 0 0; }
+.estado-app .estado-app-marca { margin: 0 0 12px; color: var(--primary, #365be8); font-weight: 850; }
+.estado-app nav { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 18px; }
+.estado-app a, .estado-app button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--primary, #365be8);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}

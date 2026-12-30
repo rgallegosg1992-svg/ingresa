@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 290" fill="none" role="img" aria-hidden="true"><style>
+  .l{stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .lf{stroke:currentColor;stroke-width:2;fill:currentColor;fill-opacity:.10}
+  .d{stroke:currentColor;stroke-width:1.5;fill:none;stroke-dasharray:6 4;opacity:.75}
+  .ra{stroke:currentColor;stroke-width:1.5;fill:none}
+  .p{fill:currentColor}
+  .t{font:600 15px system-ui,-apple-system,sans-serif;fill:currentColor}
+  .ts{font:500 13px system-ui,-apple-system,sans-serif;fill:currentColor;opacity:.85}
+</style>
+  <path class="l" d="M150 40 L60 220 M150 40 L240 220"/>
+  <ellipse class="lf" cx="150" cy="220" rx="90" ry="28"/>
+  <path class="d" d="M150 40 L150 220 M150 220 L240 220"/>
+  <path class="ra" d="M150 206 L164 206 L164 220"/>
+  <text class="ts" x="158" y="142">h = 4</text>
+  <text class="ts" x="190" y="242">r = 3</text>
+  <text class="ts" x="84" y="132">g</text>
+</svg>

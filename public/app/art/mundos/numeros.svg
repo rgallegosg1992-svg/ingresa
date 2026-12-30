@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 216" role="img" aria-label="Ciudad de figuras geométricas">
+  <style>.f{animation:f 6s ease-in-out infinite}.g{animation:f 8s 1s ease-in-out infinite}@keyframes f{50%{transform:translateY(-7px)}}@media (prefers-reduced-motion:reduce){.f,.g{animation:none}}</style>
+  <defs><linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F43C4"/><stop offset="1" stop-color="#7C8CFF"/></linearGradient></defs>
+  <rect width="480" height="216" fill="url(#c)"/>
+  <g fill="#fff" opacity=".1"><path d="M0 40h480M0 80h480M0 120h480M0 160h480" stroke="#fff"/><path d="M60 0v216M120 0v216M180 0v216M240 0v216M300 0v216M360 0v216M420 0v216" stroke="#fff"/></g>
+  <path d="M0 216v-30l480-14v44z" fill="#1C2A8C"/>
+  <g><path d="M46 178V96l44-20 44 20v82l-44 14z" fill="#FFD166"/><path d="M90 76v116l44-14V96z" fill="#E8A92E"/><path d="M46 96l44 16 44-16-44-20z" fill="#FFE3A0"/></g>
+  <g><path d="M178 186l62-122 62 122z" fill="#3DD6A3"/><path d="M240 64l62 122-62 8z" fill="#22A77D"/></g>
+  <g class="f"><circle cx="360" cy="110" r="46" fill="#FF8A65"/><path d="M360 64a46 46 0 0 1 0 92c20-14 28-30 28-46s-8-32-28-46z" fill="#E8643F"/><ellipse cx="344" cy="92" rx="12" ry="8" fill="#fff" opacity=".45"/></g>
+  <rect x="330" y="166" width="120" height="16" rx="6" fill="#fff" opacity=".9"/>
+  <g class="g" font-family="Georgia,serif" font-style="italic" font-weight="700" fill="#fff"><text x="150" y="52" font-size="30">x²</text><text x="262" y="44" font-size="28">π</text><text x="424" y="60" font-size="26">√</text><text x="20" y="62" font-size="24">∑</text></g>
+  <g class="g" stroke="#fff" stroke-width="3" fill="none" opacity=".8"><circle cx="210" cy="30" r="10"/><path d="M304 20l14 24h-28z"/></g>
+</svg>

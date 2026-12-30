@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" fill="none" role="img" aria-hidden="true"><style>
+  .l{stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .lf{stroke:currentColor;stroke-width:2;fill:currentColor;fill-opacity:.10}
+  .d{stroke:currentColor;stroke-width:1.5;fill:none;stroke-dasharray:6 4;opacity:.75}
+  .ra{stroke:currentColor;stroke-width:1.5;fill:none}
+  .p{fill:currentColor}
+  .t{font:600 15px system-ui,-apple-system,sans-serif;fill:currentColor}
+  .ts{font:500 13px system-ui,-apple-system,sans-serif;fill:currentColor;opacity:.85}
+</style>
+  <path class="l" d="M50 190 H290 M50 120 H290 M50 50 H290"/>
+  <path class="l" d="M50 50 V190 M130 50 V190 M210 50 V190 M290 50 V190"/>
+  <circle class="p" cx="50" cy="190" r="6"/>
+  <circle class="p" cx="290" cy="50" r="6"/>
+  <text class="t" x="28" y="216">A</text>
+  <text class="t" x="300" y="42">B</text>
+  <text class="ts" x="96" y="226">solo hacia la derecha o hacia arriba</text>
+</svg>

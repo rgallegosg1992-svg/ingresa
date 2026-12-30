@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 216" role="img" aria-label="Laboratorio con matraces y moléculas">
+  <style>.b{animation:b 4s ease-in infinite}.c{animation:b 5s 1.2s ease-in infinite}.f{animation:f 6s ease-in-out infinite}@keyframes b{0%{transform:translateY(16px);opacity:0}30%{opacity:1}100%{transform:translateY(-34px);opacity:0}}@keyframes f{50%{transform:translateY(-6px)}}@media (prefers-reduced-motion:reduce){.b,.c,.f{animation:none}}</style>
+  <defs><linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C1D95"/><stop offset="1" stop-color="#A855F7"/></linearGradient></defs>
+  <rect width="480" height="216" fill="url(#c)"/>
+  <rect y="178" width="480" height="38" fill="#2E1065"/><rect y="172" width="480" height="8" fill="#C4B5FD"/>
+  <g><path d="M92 54h36v44l40 66q6 12-8 12H60q-14 0-8-12l40-66z" fill="#F5F3FF" fill-opacity=".92"/><path d="M72 128h76l20 36q6 12-8 12H60q-14 0-8-12z" fill="#22D3EE"/><rect x="84" y="46" width="52" height="10" rx="5" fill="#EDE9FE"/></g>
+  <g fill="#fff"><circle class="b" cx="100" cy="146" r="6"/><circle class="c" cx="122" cy="154" r="4"/></g>
+  <g><rect x="208" y="72" width="42" height="104" rx="18" fill="#F5F3FF" fill-opacity=".92"/><path d="M208 122h42v36a18 18 0 0 1-42 0z" fill="#FB7185"/><rect x="200" y="64" width="58" height="10" rx="5" fill="#EDE9FE"/><circle class="b" cx="228" cy="134" r="5" fill="#fff"/></g>
+  <g class="f" stroke="#FDE68A" stroke-width="6"><path d="M330 64l48-22M330 64l-14 46M330 64l52 34"/><circle cx="330" cy="64" r="24" fill="#FBBF24" stroke="none"/><circle cx="390" cy="36" r="16" fill="#F5F3FF" stroke="none"/><circle cx="310" cy="124" r="16" fill="#22D3EE" stroke="none"/><circle cx="396" cy="108" r="18" fill="#FB7185" stroke="none"/></g>
+  <text x="290" y="168" font-family="Arial,sans-serif" font-size="30" font-weight="900" fill="#EDE9FE">H₂O</text>
+</svg>

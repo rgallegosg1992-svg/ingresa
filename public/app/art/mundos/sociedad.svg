@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 216" role="img" aria-label="Plaza con columnas, una balanza y globos de diálogo">
+  <style>.f{animation:f 6s ease-in-out infinite}.g{animation:f 7s 1s ease-in-out infinite}.b{animation:b 5s ease-in-out infinite;transform-origin:348px 76px}@keyframes f{50%{transform:translateY(-6px)}}@keyframes b{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}@media (prefers-reduced-motion:reduce){.f,.g,.b{animation:none}}</style>
+  <defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBCFE8"/><stop offset="1" stop-color="#F9A8D4"/></linearGradient></defs>
+  <rect width="480" height="216" fill="url(#c)"/>
+  <rect y="182" width="480" height="34" fill="#9D174D"/>
+  <g><path d="M34 76L132 30l98 46z" fill="#FFF7ED"/><rect x="40" y="76" width="184" height="12" fill="#FDE7D3"/><g fill="#FFF7ED"><rect x="52" y="88" width="20" height="82"/><rect x="92" y="88" width="20" height="82"/><rect x="132" y="88" width="20" height="82"/><rect x="172" y="88" width="20" height="82"/></g><g fill="#F3D3B8"><rect x="66" y="88" width="6" height="82"/><rect x="106" y="88" width="6" height="82"/><rect x="146" y="88" width="6" height="82"/><rect x="186" y="88" width="6" height="82"/></g><rect x="34" y="170" width="196" height="12" fill="#FDE7D3"/></g>
+  <rect x="344" y="66" width="8" height="106" fill="#831843"/><rect x="316" y="170" width="64" height="12" rx="4" fill="#831843"/>
+  <g class="b"><path d="M288 76h120" stroke="#831843" stroke-width="7" stroke-linecap="round"/><path d="M296 76l-20 50h40zM400 76l-20 50h40z" fill="none" stroke="#831843" stroke-width="3"/><path d="M272 126h48a24 18 0 0 1-48 0z" fill="#FBBF24"/><path d="M376 126h48a24 18 0 0 1-48 0z" fill="#60A5FA"/></g>
+  <g class="f"><path d="M250 28h66a10 10 0 0 1 10 10v22a10 10 0 0 1-10 10h-42l-16 14v-14h-8a10 10 0 0 1-10-10V38a10 10 0 0 1 10-10z" fill="#fff"/><circle cx="264" cy="49" r="4" fill="#BE185D"/><circle cx="283" cy="49" r="4" fill="#BE185D"/><circle cx="302" cy="49" r="4" fill="#BE185D"/></g>
+  <g class="g"><path d="M414 18h40a8 8 0 0 1 8 8v18a8 8 0 0 1-8 8h-6v12l-14-12h-20a8 8 0 0 1-8-8V26a8 8 0 0 1 8-8z" fill="#FDE68A"/><text x="427" y="44" font-family="Arial,sans-serif" font-size="22" font-weight="900" fill="#9D174D">?</text></g>
+</svg>

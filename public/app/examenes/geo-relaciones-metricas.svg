@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" fill="none" role="img" aria-hidden="true"><style>
+  .l{stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .lf{stroke:currentColor;stroke-width:2;fill:currentColor;fill-opacity:.10}
+  .d{stroke:currentColor;stroke-width:1.5;fill:none;stroke-dasharray:6 4;opacity:.75}
+  .ra{stroke:currentColor;stroke-width:1.5;fill:none}
+  .p{fill:currentColor}
+  .t{font:600 15px system-ui,-apple-system,sans-serif;fill:currentColor}
+  .ts{font:500 13px system-ui,-apple-system,sans-serif;fill:currentColor;opacity:.85}
+</style>
+  <path class="l" d="M40 200 L380 200 L144 60 Z"/>
+  <path class="l" d="M144 60 L144 200"/>
+  <path class="ra" d="M144 186 L158 186 L158 200"/>
+  <text class="t" x="26" y="222">A</text>
+  <text class="t" x="374" y="222">C</text>
+  <text class="t" x="134" y="48">B</text>
+  <text class="t" x="134" y="222">H</text>
+  <text class="ts" x="78" y="192">4</text>
+  <text class="ts" x="255" y="192">9</text>
+</svg>

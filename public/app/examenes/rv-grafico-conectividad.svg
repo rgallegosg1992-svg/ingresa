@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" fill="none" role="img" aria-hidden="true"><style>
+.ax{stroke:currentColor;stroke-width:1.5;opacity:.5}
+.gr{stroke:currentColor;stroke-width:1;opacity:.18}
+.b{fill:currentColor;opacity:.75}
+.t{font:600 13px system-ui,sans-serif;fill:currentColor}
+.ts{font:500 11px system-ui,sans-serif;fill:currentColor;opacity:.8}
+.tt{font:700 13px system-ui,sans-serif;fill:currentColor}
+</style>
+<text class="tt" x="20" y="22">Hogares con acceso a internet (%)</text>
+<path class="gr" d="M60 60 H400 M60 100 H400 M60 140 H400 M60 180 H400"/>
+<path class="ax" d="M60 40 V220 M60 220 H400"/>
+<text class="ts" x="30" y="224">0</text><text class="ts" x="24" y="184">20</text>
+<text class="ts" x="24" y="144">40</text><text class="ts" x="24" y="104">60</text><text class="ts" x="24" y="64">80</text>
+<rect class="b" x="88" y="76" width="44" height="144"/>
+<rect class="b" x="168" y="132" width="44" height="88"/>
+<rect class="b" x="248" y="176" width="44" height="44"/>
+<rect class="b" x="328" y="196" width="44" height="24"/>
+<text class="ts" x="92" y="240">Lima</text>
+<text class="ts" x="164" y="240">Costa</text>
+<text class="ts" x="244" y="240">Sierra</text>
+<text class="ts" x="326" y="240">Selva</text>
+<text class="ts" x="98" y="70">72</text><text class="ts" x="178" y="126">44</text>
+<text class="ts" x="258" y="170">22</text><text class="ts" x="338" y="190">12</text>
+<text class="ts" x="20" y="266">Fuente: encuesta nacional de hogares (datos referenciales)</text>
+</svg>

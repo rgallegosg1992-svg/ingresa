@@ -1,0 +1,2 @@
+Aquí van las figuras de las preguntas de examen.
+El nombre del archivo es lo que se pone en la columna "imagen" del Excel.

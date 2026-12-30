@@ -1,0 +1,4863 @@
+[
+  {
+    "id": "b18-mat-s1",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 1,
+    "topic": "Números racionales e irracionales",
+    "generatorCourseId": "aritmetica",
+    "lesson": {
+      "objective": "Distinguir conjuntos numéricos y operar con precisión.",
+      "strategy": "Identifica el tipo de número antes de elegir la operación o aproximación.",
+      "keys": [
+        "Racional: puede escribirse como fracción",
+        "Irracional: decimal infinito no periódico",
+        "Respeta la jerarquía de operaciones",
+        "Comprueba el orden de magnitud"
+      ]
+    },
+    "detailed": {
+      "gancho": "En el mercado ves un cartel: «3/4 kg por S/ 5». En la balanza aparece 0,75. ¿Es lo mismo? Sí, y saber por qué te evita perder puntos en el examen.",
+      "idea": "Un número es RACIONAL si puede escribirse como fracción de dos enteros. Es IRRACIONAL si su parte decimal es infinita y nunca se repite.",
+      "formula": "Racional = a/b · Irracional = decimal infinito no periódico",
+      "ejemplo": {
+        "enunciado": "¿Cuál de estos es irracional: 0,25 · 1,333… · √7 · 3/4?",
+        "pasos": [
+          [
+            "0,25",
+            "Decimal exacto: 0,25 = 25/100 = 1/4. Es racional."
+          ],
+          [
+            "1,333…",
+            "Se repite el 3 sin parar: es periódico, y todo periódico es racional (= 4/3)."
+          ],
+          [
+            "3/4",
+            "Ya está escrito como fracción. Racional."
+          ],
+          [
+            "√7",
+            "√7 = 2,645751… no se repite jamás. Este es el irracional."
+          ]
+        ],
+        "respuesta": "√7 es el único irracional."
+      },
+      "error": {
+        "mal": "Creer que todo decimal infinito es irracional.",
+        "porque": "1,333… es infinito pero PERIÓDICO, y eso lo vuelve racional. Lo que decide no es que sea infinito, sino que se repita.",
+        "bien": "Pregúntate: ¿hay un bloque de cifras que se repite? Si sí, es racional. Si no, es irracional."
+      },
+      "cierre": [
+        "Los enteros también son racionales: 5 = 5/1.",
+        "Todo decimal periódico se puede escribir como fracción.",
+        "√9 = 3 es racional; la raíz no vuelve irracional a un número automáticamente."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s2",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 2,
+    "topic": "Potenciación y radicación",
+    "generatorCourseId": "algebra",
+    "lesson": {
+      "objective": "Modelar situaciones con potencias y raíces racionales.",
+      "strategy": "Reescribe raíces como potencias y simplifica solo factores compatibles.",
+      "keys": [
+        "Producto: suma exponentes",
+        "Cociente: resta exponentes",
+        "Potencia de potencia: multiplica exponentes",
+        "Raíz y potencia son operaciones inversas"
+      ]
+    },
+    "detailed": {
+      "gancho": "Una bacteria se divide en 2, esas 2 en 4, esas 4 en 8. Escribir 2·2·2·2·2·2·2·2·2·2 es absurdo: por eso existe 2¹⁰.",
+      "idea": "Al multiplicar potencias de igual base se SUMAN los exponentes; al dividir se RESTAN; en la potencia de una potencia se MULTIPLICAN.",
+      "formula": "aᵐ·aⁿ = aᵐ⁺ⁿ · aᵐ÷aⁿ = aᵐ⁻ⁿ · (aᵐ)ⁿ = aᵐⁿ · a⁻ⁿ = 1/aⁿ",
+      "ejemplo": {
+        "enunciado": "Simplifica E = (2³)² · 2⁻⁴",
+        "pasos": [
+          [
+            "(2³)²",
+            "Potencia de potencia: se multiplican los exponentes. 3 × 2 = 6, así que queda 2⁶."
+          ],
+          [
+            "2⁶ · 2⁻⁴",
+            "Misma base y multiplicación: se suman los exponentes. 6 + (−4) = 2."
+          ],
+          [
+            "2²",
+            "Se calcula: 2² = 4."
+          ]
+        ],
+        "respuesta": "E = 4"
+      },
+      "error": {
+        "mal": "Pensar que 2⁻⁴ es un número negativo.",
+        "porque": "El exponente negativo indica INVERSO, no signo: 2⁻⁴ = 1/16, que es positivo. El resultado de una potencia de base positiva nunca es negativo.",
+        "bien": "Traduce el exponente negativo como «uno partido por»: 2⁻⁴ = 1/2⁴."
+      },
+      "cierre": [
+        "a⁰ = 1 para cualquier a distinto de cero.",
+        "Solo se suman exponentes si la BASE es la misma.",
+        "Una raíz es una potencia de exponente fraccionario: √a equivale a a elevado a un medio."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s3",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 3,
+    "topic": "Aproximaciones y redondeo",
+    "generatorCourseId": "aritmetica",
+    "lesson": {
+      "objective": "Interpretar resultados aproximados en contexto.",
+      "strategy": "Ubica la cifra pedida y mira la siguiente antes de redondear.",
+      "keys": [
+        "Décimas: una cifra decimal",
+        "Centésimas: dos cifras decimales",
+        "5 o más aumenta la cifra anterior",
+        "La unidad y el contexto importan"
+      ]
+    },
+    "detailed": {
+      "gancho": "La balanza del mercado marca 1,847 kg. El vendedor cobra por 1,85. No te está robando: está redondeando a las centésimas.",
+      "idea": "Para redondear, ubica la cifra hasta donde te piden y mira la SIGUIENTE. Si es 5 o más, la cifra sube; si es menor que 5, se queda igual.",
+      "ejemplo": {
+        "enunciado": "Redondea 3,847 a las centésimas.",
+        "pasos": [
+          [
+            "Ubica",
+            "Las centésimas son la segunda cifra decimal: el 4 en 3,8**4**7."
+          ],
+          [
+            "Mira la siguiente",
+            "Después del 4 viene un 7."
+          ],
+          [
+            "Decide",
+            "Como 7 es mayor que 5, el 4 sube a 5 y se corta ahí."
+          ]
+        ],
+        "respuesta": "3,85"
+      },
+      "error": {
+        "mal": "Truncar en lugar de redondear: escribir 3,84 porque «se corta ahí».",
+        "porque": "Truncar es borrar lo que sobra; redondear es ajustar al valor más cercano. 3,847 está más cerca de 3,85 que de 3,84.",
+        "bien": "Nunca cortes sin mirar la cifra siguiente. Esa cifra es la que decide."
+      },
+      "cierre": [
+        "Décimas = 1 decimal · centésimas = 2 · milésimas = 3.",
+        "Al redondear 2,999 a las décimas el acarreo llega a la unidad: da 3,0.",
+        "En dinero se redondea al céntimo, es decir, a las centésimas."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s4",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 4,
+    "topic": "Notación científica",
+    "generatorCourseId": "algebra",
+    "lesson": {
+      "objective": "Expresar y operar cantidades muy grandes o pequeñas.",
+      "strategy": "Deja un solo dígito distinto de cero antes de la coma y cuenta desplazamientos.",
+      "keys": [
+        "Forma a × 10ⁿ",
+        "1 ≤ |a| < 10",
+        "Mover a la izquierda da exponente positivo",
+        "Compara primero los exponentes"
+      ]
+    },
+    "detailed": {
+      "gancho": "La distancia a la estrella más cercana es 40 000 000 000 000 km. Contar ceros es perder tiempo y equivocarse: por eso existe 4 × 10¹³.",
+      "idea": "En notación científica se escribe un solo dígito distinto de cero antes de la coma, multiplicado por una potencia de 10.",
+      "formula": "a × 10ⁿ, donde 1 ≤ |a| < 10",
+      "ejemplo": {
+        "enunciado": "Expresa 0,00042 en notación científica.",
+        "pasos": [
+          [
+            "Ubica el primer dígito",
+            "El primer dígito distinto de cero es el 4."
+          ],
+          [
+            "Mueve la coma",
+            "De 0,00042 a 4,2 hay que mover la coma 4 lugares a la derecha."
+          ],
+          [
+            "Asigna el signo",
+            "Mover a la DERECHA da exponente NEGATIVO: 10⁻⁴."
+          ]
+        ],
+        "respuesta": "4,2 × 10⁻⁴"
+      },
+      "error": {
+        "mal": "Escribir 42 × 10⁻⁵ y darlo por válido.",
+        "porque": "Vale lo mismo, pero no está en notación científica: el 42 tiene dos cifras antes de la coma y la forma exige una sola.",
+        "bien": "Comprueba siempre que el número antes de la coma esté entre 1 y 9."
+      },
+      "cierre": [
+        "Al multiplicar se SUMAN los exponentes; al dividir se RESTAN.",
+        "Para comparar dos números, mira primero el exponente.",
+        "Número grande → exponente positivo; número pequeño → exponente negativo."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s5",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 5,
+    "topic": "Fracción como razón",
+    "generatorCourseId": "aritmetica",
+    "lesson": {
+      "objective": "Representar relaciones entre cantidades mediante fracciones.",
+      "strategy": "Define con claridad qué cantidad va arriba y cuál funciona como referencia.",
+      "keys": [
+        "Numerador: cantidad comparada",
+        "Denominador: cantidad de referencia",
+        "Simplifica con un factor común",
+        "Razón y parte de un todo no siempre son iguales"
+      ]
+    },
+    "detailed": {
+      "gancho": "En tu salón hay 12 varones y 18 mujeres. Si te preguntan «¿qué fracción del salón son varones?», la respuesta NO es 12/18.",
+      "idea": "Una razón compara dos cantidades. Lo decisivo es identificar cuál es la referencia: comparar con la PARTE no es lo mismo que comparar con el TOTAL.",
+      "ejemplo": {
+        "enunciado": "12 varones y 18 mujeres. ¿Qué razón hay entre varones y el total?",
+        "pasos": [
+          [
+            "Halla el total",
+            "12 + 18 = 30 estudiantes."
+          ],
+          [
+            "Arma la razón",
+            "Varones sobre total: 12/30."
+          ],
+          [
+            "Simplifica",
+            "Se divide entre 6: 12/30 = 2/5."
+          ]
+        ],
+        "respuesta": "2/5 del salón son varones."
+      },
+      "error": {
+        "mal": "Responder 12/18 (= 2/3).",
+        "porque": "Esa razón compara varones con MUJERES, no con el total. Es correcta, pero contesta otra pregunta.",
+        "bien": "Subraya en el enunciado con qué te piden comparar antes de escribir la fracción."
+      },
+      "cierre": [
+        "Razón 3 : 5 significa 3k y 5k, con un total de 8k.",
+        "Si te dan la suma o la diferencia, hallas k y de ahí todo lo demás.",
+        "Pregúntate siempre: ¿el denominador es la parte o el total?"
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s6",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 6,
+    "topic": "Conversión de unidades",
+    "generatorCourseId": "aritmetica",
+    "lesson": {
+      "objective": "Resolver situaciones con longitud, tiempo y capacidad.",
+      "strategy": "Convierte todas las cantidades a una misma unidad antes de operar.",
+      "keys": [
+        "1 km = 1000 m",
+        "1 h = 60 min",
+        "1 min = 60 s",
+        "En área y volumen el factor también se eleva"
+      ]
+    },
+    "detailed": {
+      "gancho": "Una receta pide 250 ml de leche y tu jarra mide en litros. Si conviertes mal, arruinas la mezcla; en el examen, pierdes el punto.",
+      "idea": "Antes de operar, lleva TODAS las cantidades a la misma unidad. En áreas el factor se eleva al cuadrado y en volúmenes, al cubo.",
+      "formula": "1 km = 1000 m · 1 h = 60 min · 1 m² = 10 000 cm² · 1 m³ = 1000 L",
+      "ejemplo": {
+        "enunciado": "¿A cuántos centímetros cuadrados equivalen 3 m²?",
+        "pasos": [
+          [
+            "Relación lineal",
+            "1 m = 100 cm."
+          ],
+          [
+            "Eleva al cuadrado",
+            "Como es ÁREA, el factor también se eleva: 1 m² = 100² = 10 000 cm²."
+          ],
+          [
+            "Multiplica",
+            "3 × 10 000 = 30 000 cm²."
+          ]
+        ],
+        "respuesta": "30 000 cm²"
+      },
+      "error": {
+        "mal": "Multiplicar 3 × 100 y responder 300 cm².",
+        "porque": "Ese factor sirve para longitudes, no para áreas. Un cuadrado de 1 m de lado tiene 100 cm por lado, y 100 × 100 = 10 000 cm².",
+        "bien": "Si la unidad lleva ², eleva el factor al cuadrado. Si lleva ³, elévalo al cubo."
+      },
+      "cierre": [
+        "Para pasar de km/h a m/s se divide entre 3,6.",
+        "1 litro = 1000 ml = 1 dm³.",
+        "Convierte primero, opera después: nunca al revés."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s7",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 7,
+    "topic": "Intervalos",
+    "generatorCourseId": "algebra",
+    "lesson": {
+      "objective": "Operar conjuntos de números representados en la recta.",
+      "strategy": "Traduce cada extremo: cerrado incluye y abierto excluye.",
+      "keys": [
+        "[ ] incluye el extremo",
+        "( ) excluye el extremo",
+        "Intersección: parte común",
+        "Unión: todos los valores admitidos"
+      ]
+    },
+    "detailed": {
+      "gancho": "Una promoción dice: «válida para compras mayores de S/ 50 y hasta S/ 200». ¿Una compra de exactamente S/ 50 entra? No. Eso es un intervalo.",
+      "idea": "El corchete [ ] INCLUYE el extremo; el paréntesis angular ⟨ ⟩ lo EXCLUYE.",
+      "formula": "[a ; b] incluye ambos · ⟨a ; b⟩ excluye ambos · [a ; b⟩ incluye a, excluye b",
+      "ejemplo": {
+        "enunciado": "Escribe como intervalo: x ≥ 3 y x < 9.",
+        "pasos": [
+          [
+            "Analiza x ≥ 3",
+            "El signo ≥ incluye el 3, así que va corchete: [3"
+          ],
+          [
+            "Analiza x < 9",
+            "El signo < excluye el 9, así que va angular: 9⟩"
+          ],
+          [
+            "Une",
+            "Queda [3 ; 9⟩"
+          ]
+        ],
+        "respuesta": "[3 ; 9⟩"
+      },
+      "error": {
+        "mal": "Usar corchete en ambos extremos por costumbre.",
+        "porque": "Cada extremo se decide por separado, según el signo que le corresponde. Mezclar corchete y angular en un mismo intervalo es normal y correcto.",
+        "bien": "Traduce signo por signo: ≥ y ≤ son corchete; > y < son angular."
+      },
+      "cierre": [
+        "Intersección (∩) = la parte común a ambos intervalos.",
+        "Unión (∪) = todo lo que está en uno o en otro.",
+        "El infinito SIEMPRE lleva angular: ⟨−∞ ; 5]"
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s8",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 8,
+    "topic": "Porcentajes",
+    "generatorCourseId": "aritmetica",
+    "lesson": {
+      "objective": "Calcular aumentos, descuentos y variaciones porcentuales.",
+      "strategy": "Convierte el porcentaje en factor multiplicativo.",
+      "keys": [
+        "p % = p/100",
+        "Aumento: multiplicar por 1 + p",
+        "Descuento: multiplicar por 1 - p",
+        "La base del porcentaje debe estar clara"
+      ]
+    },
+    "detailed": {
+      "gancho": "Un polo cuesta S/ 40 y sube a S/ 50. El vendedor dice «solo subió 10». Sí, S/ 10, pero eso es un 25 % y ahí está el punto.",
+      "idea": "Un porcentaje es una fracción de 100. Para convertirlo en factor, divide entre 100: el 20 % es 0,20.",
+      "formula": "p % de N = N × p/100 · Aumento: ×(1 + p) · Descuento: ×(1 − p)",
+      "ejemplo": {
+        "enunciado": "El precio sube de S/ 40 a S/ 50. ¿Qué porcentaje de aumento es?",
+        "pasos": [
+          [
+            "Halla el aumento",
+            "50 − 40 = S/ 10."
+          ],
+          [
+            "Divide entre la BASE",
+            "La base es el precio inicial: 10 ÷ 40 = 0,25."
+          ],
+          [
+            "Pasa a porcentaje",
+            "0,25 × 100 = 25 %."
+          ]
+        ],
+        "respuesta": "Aumentó 25 %."
+      },
+      "error": {
+        "mal": "Dividir entre el precio final: 10 ÷ 50 = 20 %.",
+        "porque": "El porcentaje de variación siempre se calcula sobre el valor INICIAL, que es la referencia desde la que se mide el cambio.",
+        "bien": "Pregúntate: ¿respecto de qué valor estoy comparando? Ese va en el denominador."
+      },
+      "cierre": [
+        "Con IGV de 18 % se multiplica por 1,18.",
+        "Con descuento de 30 % se multiplica por 0,70.",
+        "Subir 25 % y luego bajar 20 % te devuelve al precio original."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s9",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 9,
+    "topic": "Descuentos sucesivos",
+    "generatorCourseId": "aritmetica",
+    "lesson": {
+      "objective": "Evaluar ofertas con varios descuentos consecutivos.",
+      "strategy": "Aplica cada descuento al precio que queda, no sumes porcentajes.",
+      "keys": [
+        "Los descuentos no se suman",
+        "Usa factores consecutivos",
+        "Compara precios finales",
+        "La base cambia después de cada descuento"
+      ]
+    },
+    "detailed": {
+      "gancho": "«¡20 % + 20 % de descuento!» suena a 40 %. No lo es: es 36 %. Esa diferencia es la que aprovecha la tienda.",
+      "idea": "Los descuentos sucesivos NO se suman. Cada uno se aplica sobre el precio que quedó del anterior, así que se MULTIPLICAN los factores.",
+      "formula": "Precio final = P × (1 − d₁) × (1 − d₂)",
+      "ejemplo": {
+        "enunciado": "Un artículo de S/ 200 recibe 10 % y luego 20 % de descuento.",
+        "pasos": [
+          [
+            "Primer descuento",
+            "200 × 0,90 = S/ 180."
+          ],
+          [
+            "Segundo descuento",
+            "Se aplica sobre 180, no sobre 200: 180 × 0,80 = S/ 144."
+          ],
+          [
+            "Comprueba",
+            "Sumar 10 + 20 = 30 % habría dado S/ 140, que es menos de lo real."
+          ]
+        ],
+        "respuesta": "S/ 144"
+      },
+      "error": {
+        "mal": "Sumar los porcentajes y aplicar un único descuento.",
+        "porque": "El segundo descuento se calcula sobre una cantidad ya reducida, así que descuenta menos dinero del que uno supone.",
+        "bien": "Multiplica los factores: 0,90 × 0,80 = 0,72, es decir, un 28 % de descuento total."
+      },
+      "cierre": [
+        "Dos descuentos del 20 % equivalen a uno solo del 36 %.",
+        "El orden de los descuentos no altera el resultado.",
+        "Compara siempre precios FINALES, no porcentajes sueltos."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s10",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 10,
+    "topic": "Interés simple",
+    "generatorCourseId": "aritmetica",
+    "lesson": {
+      "objective": "Determinar interés y monto en préstamos o ahorros.",
+      "strategy": "Iguala la unidad de la tasa y del tiempo antes de usar la fórmula.",
+      "keys": [
+        "I = C·i·t",
+        "Monto = capital + interés",
+        "La tasa debe pasar a decimal",
+        "Meses y años deben ser compatibles"
+      ]
+    },
+    "detailed": {
+      "gancho": "Prestas S/ 2000 a un amigo al 10 % anual. Al tercer año te devuelve S/ 2600. ¿Cuánto ganaste realmente? S/ 600, no S/ 2600.",
+      "idea": "En el interés SIMPLE el interés se calcula siempre sobre el capital inicial, que nunca cambia.",
+      "formula": "I = C · i · t · Monto = C + I",
+      "ejemplo": {
+        "enunciado": "S/ 2000 al 10 % anual durante 3 años.",
+        "pasos": [
+          [
+            "Pasa la tasa a decimal",
+            "10 % = 0,10."
+          ],
+          [
+            "Aplica la fórmula",
+            "I = 2000 × 0,10 × 3 = S/ 600."
+          ],
+          [
+            "Halla el monto",
+            "Monto = 2000 + 600 = S/ 2600."
+          ]
+        ],
+        "respuesta": "Interés S/ 600 · Monto S/ 2600"
+      },
+      "error": {
+        "mal": "Confundir interés con monto y responder S/ 2600 cuando piden el interés.",
+        "porque": "El interés es solo la ganancia; el monto incluye además el capital que ya era tuyo.",
+        "bien": "Lee si te piden «cuánto interés» o «cuánto recibe en total». Son dos respuestas distintas."
+      },
+      "cierre": [
+        "La tasa y el tiempo deben estar en la MISMA unidad.",
+        "Tasa mensual con plazo en meses; tasa anual con plazo en años.",
+        "Si la tasa es 2 % mensual, en un año es 24 % simple."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s11",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 11,
+    "topic": "Divisibilidad, MCD y MCM",
+    "generatorCourseId": "aritmetica",
+    "lesson": {
+      "objective": "Resolver agrupaciones y coincidencias periódicas.",
+      "strategy": "Decide si buscas repartir en partes máximas o hacer coincidir ciclos.",
+      "keys": [
+        "MCD: mayor medida que divide",
+        "MCM: primera coincidencia",
+        "Factoriza en primos",
+        "El contexto decide MCD o MCM"
+      ]
+    },
+    "detailed": {
+      "gancho": "Dos micros salen del paradero: uno cada 12 minutos y otro cada 18. Si salieron juntos, ¿cuándo vuelven a coincidir? Eso es MCM. Repartir un terreno en lotes iguales lo más grandes posible es MCD.",
+      "idea": "MCM = cuándo COINCIDEN ciclos que se repiten. MCD = en cuántas partes iguales MÁXIMAS puedes dividir.",
+      "formula": "MCM: mayores exponentes · MCD: factores comunes con menores exponentes",
+      "ejemplo": {
+        "enunciado": "Señales que se encienden cada 12 y 18 segundos. ¿Cuándo coinciden?",
+        "pasos": [
+          [
+            "Factoriza",
+            "12 = 2² · 3 y 18 = 2 · 3²."
+          ],
+          [
+            "Como coinciden ciclos, es MCM",
+            "Se toman los mayores exponentes: 2² · 3² = 36."
+          ],
+          [
+            "Interpreta",
+            "Coinciden cada 36 segundos."
+          ]
+        ],
+        "respuesta": "36 segundos"
+      },
+      "error": {
+        "mal": "Usar MCD cuando el problema habla de coincidencias.",
+        "porque": "El MCD de 12 y 18 es 6, y en 6 segundos las señales NO han completado sus ciclos. El MCD sirve para repartir, no para sincronizar.",
+        "bien": "Si el problema dice «vuelven a», «coinciden» o «se repiten juntos» → MCM. Si dice «repartir», «dividir en partes iguales» o «lo más grande posible» → MCD."
+      },
+      "cierre": [
+        "Divisible entre 3: la suma de sus cifras es múltiplo de 3.",
+        "Divisible entre 4: sus dos últimas cifras forman múltiplo de 4.",
+        "MCD × MCM = producto de los dos números."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s12",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 12,
+    "topic": "Proporcionalidad directa e inversa",
+    "generatorCourseId": "aritmetica",
+    "lesson": {
+      "objective": "Modelar magnitudes que cambian juntas.",
+      "strategy": "Comprueba si el cociente o el producto permanece constante.",
+      "keys": [
+        "Directa: y/x es constante",
+        "Inversa: x·y es constante",
+        "Más-más sugiere directa",
+        "Más-menos sugiere inversa"
+      ]
+    },
+    "detailed": {
+      "gancho": "Si 8 obreros levantan un muro en 15 días, ¿12 obreros tardarán más o menos? Menos. Ese «menos» es lo que define la proporcionalidad inversa.",
+      "idea": "Directa: al aumentar una, aumenta la otra y el COCIENTE se mantiene. Inversa: al aumentar una, disminuye la otra y el PRODUCTO se mantiene.",
+      "formula": "Directa: y/x = k · Inversa: x · y = k",
+      "ejemplo": {
+        "enunciado": "8 obreros hacen una obra en 15 días. ¿En cuántos días la hacen 12?",
+        "pasos": [
+          [
+            "Identifica el tipo",
+            "Más obreros → menos días. Es INVERSA."
+          ],
+          [
+            "Usa el producto constante",
+            "8 × 15 = 120 días-obrero, que es el «tamaño» de la obra."
+          ],
+          [
+            "Despeja",
+            "120 ÷ 12 = 10 días."
+          ]
+        ],
+        "respuesta": "10 días"
+      },
+      "error": {
+        "mal": "Aplicar regla de tres directa y obtener 22,5 días.",
+        "porque": "La regla de tres directa supone que más obreros necesitan más días, que es exactamente al revés de lo que ocurre.",
+        "bien": "Antes de operar, pregúntate: si una sube, ¿la otra sube o baja? Eso decide la fórmula."
+      },
+      "cierre": [
+        "Velocidad y tiempo (con distancia fija) son inversas.",
+        "Cantidad y precio total son directas.",
+        "Si intervienen tres magnitudes, resuelve por «unidades de trabajo»."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s13",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 13,
+    "topic": "Ecuaciones lineales",
+    "generatorCourseId": "algebra",
+    "lesson": {
+      "objective": "Traducir relaciones de contexto a una incógnita.",
+      "strategy": "Define la incógnita, construye la igualdad y verifica en el contexto.",
+      "keys": [
+        "La igualdad se conserva en ambos lados",
+        "Agrupa términos semejantes",
+        "Despeja con operaciones inversas",
+        "Verifica reemplazando"
+      ]
+    },
+    "detailed": {
+      "gancho": "Compraste 3 cuadernos con S/ 50 y te dieron S/ 14 de vuelto. ¿Cuánto costó cada uno? Acabas de plantear una ecuación sin darte cuenta.",
+      "idea": "Resolver una ecuación es despejar la incógnita haciendo la operación INVERSA a ambos lados, manteniendo siempre la igualdad.",
+      "ejemplo": {
+        "enunciado": "Resuelve 5(x − 2) = 3x + 4",
+        "pasos": [
+          [
+            "Distribuye",
+            "El 5 multiplica a TODO el paréntesis: 5x − 10 = 3x + 4."
+          ],
+          [
+            "Agrupa incógnitas",
+            "Pasa 3x al otro lado restando: 5x − 3x − 10 = 4, es decir 2x − 10 = 4."
+          ],
+          [
+            "Despeja",
+            "Suma 10: 2x = 14. Divide entre 2: x = 7."
+          ],
+          [
+            "Verifica",
+            "5(7 − 2) = 25 y 3(7) + 4 = 25. Correcto."
+          ]
+        ],
+        "respuesta": "x = 7"
+      },
+      "error": {
+        "mal": "Multiplicar el 5 solo por la x y escribir 5x − 2.",
+        "porque": "La propiedad distributiva obliga a multiplicar el factor por CADA término del paréntesis, incluido el −2.",
+        "bien": "Dibuja flechas desde el 5 hacia cada término antes de operar."
+      },
+      "cierre": [
+        "Siempre verifica reemplazando tu resultado.",
+        "Lo que suma pasa restando; lo que multiplica pasa dividiendo.",
+        "Define primero qué representa la incógnita: eso evita responder otra pregunta."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s14",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 14,
+    "topic": "Inecuaciones de primer grado",
+    "generatorCourseId": "algebra",
+    "lesson": {
+      "objective": "Resolver restricciones expresadas con desigualdades.",
+      "strategy": "Opera como en una ecuación, recordando invertir el signo con negativos.",
+      "keys": [
+        "< y > no incluyen",
+        "≤ y ≥ incluyen",
+        "Al multiplicar por negativo se invierte",
+        "Expresa la solución como intervalo"
+      ]
+    },
+    "detailed": {
+      "gancho": "Tienes S/ 25 y el taller cobra S/ 5 fijos más S/ 2 por kilo. ¿Cuántos kilos puedes pedir? No buscas un valor exacto, sino un límite: eso es una inecuación.",
+      "idea": "Una inecuación se resuelve igual que una ecuación, con UNA excepción: si multiplicas o divides por un número negativo, el signo se INVIERTE.",
+      "formula": "Si a > b y c < 0, entonces ac < bc",
+      "ejemplo": {
+        "enunciado": "Resuelve −2x > 6",
+        "pasos": [
+          [
+            "Divide entre −2",
+            "Es un número negativo, así que hay que invertir el signo."
+          ],
+          [
+            "Invierte",
+            "De > pasa a <: x < −3."
+          ],
+          [
+            "Comprueba",
+            "Con x = −4: −2(−4) = 8 > 6. Correcto. Con x = 0: 0 > 6 es falso."
+          ]
+        ],
+        "respuesta": "x < −3"
+      },
+      "error": {
+        "mal": "Escribir x > −3 sin invertir el signo.",
+        "porque": "Multiplicar por un negativo cambia el orden en la recta numérica: si 2 < 3, entonces −2 > −3.",
+        "bien": "Cada vez que dividas entre un negativo, detente y da vuelta el signo."
+      },
+      "cierre": [
+        "< y > excluyen el extremo; ≤ y ≥ lo incluyen.",
+        "Expresa la solución como intervalo cuando te lo pidan.",
+        "En problemas de contexto, la respuesta suele ser el mayor o menor ENTERO posible."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s15",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 15,
+    "topic": "Sistemas de ecuaciones lineales",
+    "generatorCourseId": "algebra",
+    "lesson": {
+      "objective": "Resolver dos condiciones simultáneas.",
+      "strategy": "Elige sustitución o eliminación según la forma más simple.",
+      "keys": [
+        "Una solución satisface ambas ecuaciones",
+        "Eliminación cancela una variable",
+        "Sustitución reemplaza una expresión",
+        "Interpreta la solución en contexto"
+      ]
+    },
+    "detailed": {
+      "gancho": "2 cuadernos y 3 lapiceros cuestan S/ 23; 4 cuadernos y 1 lapicero, S/ 31. Con una sola ecuación no sales; con dos, sí.",
+      "idea": "Con dos incógnitas necesitas dos ecuaciones. Despeja una incógnita en la más simple y reemplázala en la otra.",
+      "ejemplo": {
+        "enunciado": "2c + 3l = 23 y 4c + l = 31. Halla el precio del cuaderno.",
+        "pasos": [
+          [
+            "Despeja lo más fácil",
+            "De la segunda: l = 31 − 4c."
+          ],
+          [
+            "Reemplaza",
+            "En la primera: 2c + 3(31 − 4c) = 23."
+          ],
+          [
+            "Opera",
+            "2c + 93 − 12c = 23 → −10c = −70 → c = 7."
+          ],
+          [
+            "Halla la otra",
+            "l = 31 − 4(7) = 3."
+          ]
+        ],
+        "respuesta": "Cuaderno S/ 7 · Lapicero S/ 3"
+      },
+      "error": {
+        "mal": "Hallar c = 7 y marcar la alternativa que dice S/ 3.",
+        "porque": "S/ 3 es el lapicero. El enunciado pedía el cuaderno, y ambos valores aparecen entre las alternativas justamente para provocar esa confusión.",
+        "bien": "Al terminar, vuelve a leer qué te preguntaron y encierra esa incógnita."
+      },
+      "cierre": [
+        "Verifica tu solución en AMBAS ecuaciones.",
+        "Si las rectas son paralelas, no hay solución.",
+        "En problemas de contexto, define con claridad qué representa cada letra."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s16",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 16,
+    "topic": "Funciones lineales y afines",
+    "generatorCourseId": "algebra",
+    "lesson": {
+      "objective": "Modelar relaciones con pendiente e intercepto.",
+      "strategy": "Identifica el valor inicial y cuánto cambia por cada unidad.",
+      "keys": [
+        "y = mx + b",
+        "m es la tasa de cambio",
+        "b es el valor inicial",
+        "Una tabla debe conservar la pendiente"
+      ]
+    },
+    "detailed": {
+      "gancho": "Un taxi cobra S/ 5 de bajada más S/ 2 por kilómetro. El costo depende del recorrido: eso es una función.",
+      "idea": "En f(x) = mx + b, la m es la PENDIENTE (cuánto sube por cada unidad) y la b es el valor inicial, donde corta al eje Y.",
+      "formula": "f(x) = mx + b · m = (y₂ − y₁)/(x₂ − x₁)",
+      "ejemplo": {
+        "enunciado": "Halla la pendiente de la recta que pasa por (1 ; 2) y (3 ; 8).",
+        "pasos": [
+          [
+            "Identifica los puntos",
+            "x₁ = 1, y₁ = 2 · x₂ = 3, y₂ = 8."
+          ],
+          [
+            "Aplica la fórmula",
+            "m = (8 − 2)/(3 − 1) = 6/2."
+          ],
+          [
+            "Interpreta",
+            "m = 3 significa que por cada unidad que avanza x, y sube 3."
+          ]
+        ],
+        "respuesta": "m = 3"
+      },
+      "error": {
+        "mal": "Calcular (3 − 1)/(8 − 2) = 1/3.",
+        "porque": "La pendiente es la variación VERTICAL entre la HORIZONTAL. Invertir el cociente da la recta «acostada» en lugar de la correcta.",
+        "bien": "Recuerda: sube sobre avanza. El cambio en y va arriba."
+      },
+      "cierre": [
+        "Corte con el eje Y: haz x = 0.",
+        "Corte con el eje X: haz f(x) = 0.",
+        "Pendiente positiva = crece; negativa = decrece; cero = horizontal."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s17",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 17,
+    "topic": "Ecuaciones cuadráticas",
+    "generatorCourseId": "algebra",
+    "lesson": {
+      "objective": "Interpretar soluciones de situaciones de segundo grado.",
+      "strategy": "Ordena la ecuación, factoriza o usa la fórmula y descarta valores imposibles.",
+      "keys": [
+        "Forma ax²+bx+c=0",
+        "Puede tener dos, una o ninguna raíz real",
+        "El discriminante anticipa las raíces",
+        "El contexto puede invalidar una raíz"
+      ]
+    },
+    "detailed": {
+      "gancho": "Un terreno rectangular mide 3 m más de largo que de ancho y tiene 40 m² de área. Para hallar sus lados aparece un x², y ahí entra la cuadrática.",
+      "idea": "Una ecuación cuadrática tiene la forma ax² + bx + c = 0. Si factorizas, buscas dos números que SUMEN −b/a y MULTIPLIQUEN c/a.",
+      "formula": "Suma de raíces = −b/a · Producto = c/a · Δ = b² − 4ac",
+      "ejemplo": {
+        "enunciado": "Resuelve x² − 7x + 12 = 0",
+        "pasos": [
+          [
+            "Busca dos números",
+            "Deben multiplicar 12 y sumar 7."
+          ],
+          [
+            "Prueba",
+            "3 y 4: 3 × 4 = 12 ✓ y 3 + 4 = 7 ✓"
+          ],
+          [
+            "Factoriza",
+            "(x − 3)(x − 4) = 0, de donde x = 3 o x = 4."
+          ]
+        ],
+        "respuesta": "x = 3 y x = 4"
+      },
+      "error": {
+        "mal": "Dar como raíces −3 y −4.",
+        "porque": "Esas raíces corresponden a x² + 7x + 12 = 0. Si el término lineal es NEGATIVO y el independiente POSITIVO, ambas raíces son positivas.",
+        "bien": "Comprueba siempre reemplazando: 3² − 7(3) + 12 = 0 ✓"
+      },
+      "cierre": [
+        "Δ > 0: dos raíces distintas · Δ = 0: una raíz doble · Δ < 0: sin raíces reales.",
+        "En problemas de contexto, descarta la raíz negativa si representa una longitud.",
+        "Si no puedes factorizar, usa la fórmula general."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s18",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 18,
+    "topic": "Funciones cuadráticas y sus gráficas",
+    "generatorCourseId": "algebra",
+    "lesson": {
+      "objective": "Leer vértice, apertura e intersecciones de una parábola.",
+      "strategy": "Relaciona cada rasgo gráfico con los coeficientes y el contexto.",
+      "keys": [
+        "a determina la apertura",
+        "El vértice es máximo o mínimo",
+        "Las raíces cortan el eje x",
+        "El eje de simetría pasa por el vértice"
+      ]
+    },
+    "detailed": {
+      "gancho": "Lanzas una pelota hacia arriba: sube, se detiene un instante y baja. Esa trayectoria es una parábola, y su punto más alto es el vértice.",
+      "idea": "En f(x) = ax² + bx + c, el signo de a decide hacia dónde abre la parábola y el vértice marca el máximo o el mínimo.",
+      "formula": "x del vértice = −b/(2a) · a > 0 abre arriba · a < 0 abre abajo",
+      "ejemplo": {
+        "enunciado": "Una pelota sigue h(t) = −5t² + 20t. ¿Cuándo alcanza su altura máxima?",
+        "pasos": [
+          [
+            "Identifica",
+            "a = −5 y b = 20. Como a es negativo, la parábola abre hacia abajo y tiene MÁXIMO."
+          ],
+          [
+            "Aplica la fórmula",
+            "t = −20/(2 × −5) = −20/−10 = 2."
+          ],
+          [
+            "Interpreta",
+            "A los 2 segundos alcanza el punto más alto."
+          ]
+        ],
+        "respuesta": "t = 2 segundos"
+      },
+      "error": {
+        "mal": "Responder t = 4 s porque «ahí vuelve al suelo».",
+        "porque": "A los 4 s la altura es cero, no máxima. El vértice está justo a la mitad del recorrido, no al final.",
+        "bien": "Máximo o mínimo → vértice. Altura cero → raíces de la ecuación."
+      },
+      "cierre": [
+        "Los cortes con el eje X son las raíces de la función.",
+        "Si a > 0 el vértice es el mínimo; si a < 0, el máximo.",
+        "La parábola es simétrica respecto de la recta vertical que pasa por el vértice."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s19",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 19,
+    "topic": "Progresiones aritméticas",
+    "generatorCourseId": "algebra",
+    "lesson": {
+      "objective": "Reconocer y resolver patrones con diferencia constante.",
+      "strategy": "Calcula diferencias consecutivas antes de aplicar la fórmula.",
+      "keys": [
+        "Diferencia común d",
+        "aₙ = a₁+(n-1)d",
+        "La posición empieza en 1",
+        "Verifica con términos cercanos"
+      ]
+    },
+    "detailed": {
+      "gancho": "Ahorras S/ 50 el primer mes y cada mes S/ 20 más que el anterior. Al quinto mes no ahorras S/ 150. Ahorras S/ 130, y la diferencia está en contar bien los saltos.",
+      "idea": "En una progresión aritmética cada término se obtiene SUMANDO una razón constante al anterior.",
+      "formula": "aₙ = a₁ + (n − 1)·r · Suma = n(a₁ + aₙ)/2",
+      "ejemplo": {
+        "enunciado": "En 3 ; 7 ; 11 ; 15 ; … halla el término 10.",
+        "pasos": [
+          [
+            "Halla la razón",
+            "7 − 3 = 4. La razón es r = 4."
+          ],
+          [
+            "Cuenta los saltos",
+            "Del término 1 al 10 hay 9 saltos, no 10."
+          ],
+          [
+            "Aplica",
+            "a₁₀ = 3 + 9(4) = 3 + 36 = 39."
+          ]
+        ],
+        "respuesta": "a₁₀ = 39"
+      },
+      "error": {
+        "mal": "Calcular 3 + 10(4) = 43.",
+        "porque": "El primer término ya está puesto: para llegar al décimo solo das 9 pasos. Por eso la fórmula dice (n − 1) y no n.",
+        "bien": "Comprueba con un caso pequeño: a₂ = 3 + 1(4) = 7 ✓"
+      },
+      "cierre": [
+        "Suma de 1 a n: n(n + 1)/2.",
+        "Si la razón es negativa, la progresión decrece.",
+        "Aritmética SUMA una constante; geométrica MULTIPLICA."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s20",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 20,
+    "topic": "Progresiones geométricas",
+    "generatorCourseId": "algebra",
+    "lesson": {
+      "objective": "Reconocer patrones con razón constante.",
+      "strategy": "Divide términos consecutivos para identificar la razón.",
+      "keys": [
+        "Razón común r",
+        "aₙ = a₁·rⁿ⁻¹",
+        "El crecimiento puede ser exponencial",
+        "Distingue razón de diferencia"
+      ]
+    },
+    "detailed": {
+      "gancho": "Una bacteria se duplica cada hora. Empiezas con 200 y en 4 horas no tienes 800: tienes 3200. Ese salto es el crecimiento geométrico.",
+      "idea": "En una progresión geométrica cada término se obtiene MULTIPLICANDO el anterior por una razón constante.",
+      "formula": "aₙ = a₁ · r⁽ⁿ⁻¹⁾",
+      "ejemplo": {
+        "enunciado": "200 bacterias que se duplican cada hora. ¿Cuántas hay en 4 horas?",
+        "pasos": [
+          [
+            "Identifica",
+            "a₁ = 200 y r = 2 (se duplica)."
+          ],
+          [
+            "Cuenta las duplicaciones",
+            "En 4 horas se duplica 4 veces: 2⁴ = 16."
+          ],
+          [
+            "Multiplica",
+            "200 × 16 = 3200."
+          ]
+        ],
+        "respuesta": "3200 bacterias"
+      },
+      "error": {
+        "mal": "Multiplicar 200 × 4 = 800.",
+        "porque": "Duplicarse 4 veces no es multiplicar por 4, sino por 2⁴ = 16. El crecimiento se acelera en cada paso.",
+        "bien": "Escribe la secuencia: 200 → 400 → 800 → 1600 → 3200."
+      },
+      "cierre": [
+        "Si 0 < r < 1, la progresión decrece.",
+        "Cuidado con el exponente: es (n − 1), no n.",
+        "El interés compuesto es una progresión geométrica."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s21",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 21,
+    "topic": "Funciones exponenciales",
+    "generatorCourseId": "algebra",
+    "lesson": {
+      "objective": "Evaluar afirmaciones sobre crecimiento y decrecimiento exponencial.",
+      "strategy": "Busca un factor multiplicativo constante, no una diferencia constante.",
+      "keys": [
+        "f(x)=a·bˣ",
+        "b>1 produce crecimiento",
+        "0<b<1 produce decrecimiento",
+        "El cambio porcentual se acumula"
+      ]
+    },
+    "detailed": {
+      "gancho": "Una máquina pierde 20 % de su valor cada año. Tras 2 años no perdió 40 %: perdió 36 %, porque el segundo descuento se aplica sobre menos.",
+      "idea": "En una función exponencial f(x) = aˣ la variable está en el EXPONENTE, así que el cambio se acelera en cada paso.",
+      "formula": "f(x) = a · bˣ · Crecimiento si b > 1 · Decrecimiento si 0 < b < 1",
+      "ejemplo": {
+        "enunciado": "Una máquina de S/ 10 000 pierde 20 % anual. ¿Cuánto vale en 2 años?",
+        "pasos": [
+          [
+            "Halla el factor",
+            "Si pierde 20 %, conserva el 80 %: factor 0,80."
+          ],
+          [
+            "Eleva a los años",
+            "0,80² = 0,64."
+          ],
+          [
+            "Multiplica",
+            "10 000 × 0,64 = S/ 6400."
+          ]
+        ],
+        "respuesta": "S/ 6400"
+      },
+      "error": {
+        "mal": "Restar 40 % de una vez y responder S/ 6000.",
+        "porque": "El segundo 20 % se calcula sobre S/ 8000, no sobre S/ 10 000, así que descuenta menos dinero.",
+        "bien": "Usa siempre factores multiplicativos elevados a la cantidad de periodos."
+      },
+      "cierre": [
+        "Toda exponencial aˣ pasa por (0 ; 1), porque a⁰ = 1.",
+        "Lineal: sube de a poco constante. Exponencial: se acelera.",
+        "El interés compuesto es exponencial; el simple es lineal."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s22",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 22,
+    "topic": "Interpretación de gráficos de funciones",
+    "generatorCourseId": "algebra",
+    "lesson": {
+      "objective": "Relacionar tablas, expresiones y gráficos.",
+      "strategy": "Lee primero ejes, escala, unidades y dominio.",
+      "keys": [
+        "Pendiente indica cambio",
+        "Intersecciones tienen significado",
+        "No extrapoles fuera del dominio sin justificar",
+        "Compara tendencias, no solo puntos"
+      ]
+    },
+    "detailed": {
+      "gancho": "Un gráfico de la distancia de un micro muestra un tramo plano. No es que el gráfico esté mal: el micro está detenido en el paradero.",
+      "idea": "En una gráfica, la INCLINACIÓN indica la rapidez del cambio y un tramo horizontal indica que no hay cambio.",
+      "ejemplo": {
+        "enunciado": "¿Qué significa un tramo horizontal en una gráfica distancia-tiempo?",
+        "pasos": [
+          [
+            "Lee los ejes",
+            "Horizontal = tiempo · Vertical = distancia."
+          ],
+          [
+            "Observa el tramo",
+            "El tiempo avanza pero la distancia NO cambia."
+          ],
+          [
+            "Interpreta",
+            "Si no cambia la posición, el móvil está detenido."
+          ]
+        ],
+        "respuesta": "El móvil está detenido."
+      },
+      "error": {
+        "mal": "Interpretar el tramo horizontal como «velocidad constante».",
+        "porque": "Velocidad constante es una recta INCLINADA: la distancia sí aumenta, solo que de manera uniforme. Horizontal significa velocidad cero.",
+        "bien": "Antes de responder, lee siempre qué representa cada eje."
+      },
+      "cierre": [
+        "Pendiente positiva = crece · negativa = decrece.",
+        "El punto más alto de la curva es el máximo.",
+        "Una curva cada vez más empinada indica aceleración."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s23",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 23,
+    "topic": "Relaciones métricas en triángulos",
+    "generatorCourseId": "geometria",
+    "lesson": {
+      "objective": "Resolver longitudes y áreas a partir de relaciones geométricas.",
+      "strategy": "Dibuja, marca los datos y elige la relación que usa exactamente esas medidas.",
+      "keys": [
+        "Pitágoras en triángulos rectángulos",
+        "Altura es perpendicular",
+        "Semejanza conserva proporciones",
+        "Revisa que la longitud sea posible"
+      ]
+    },
+    "detailed": {
+      "gancho": "Un carpintero tiene listones de 3, 4 y 8 cm. Con esos tres NO puede armar un triángulo, por más que lo intente. Hay una regla que lo explica.",
+      "idea": "En todo triángulo, la suma de los dos lados menores debe SUPERAR al lado mayor. Y si es rectángulo, vale Pitágoras.",
+      "formula": "a² + b² = c² · Desigualdad triangular: a + b > c",
+      "ejemplo": {
+        "enunciado": "Un terreno rectángulo tiene catetos de 12 m y 16 m. ¿Cuánta malla se necesita para cercarlo?",
+        "pasos": [
+          [
+            "Halla la hipotenusa",
+            "√(12² + 16²) = √(144 + 256) = √400 = 20 m."
+          ],
+          [
+            "Suma los tres lados",
+            "12 + 16 + 20 = 48 m."
+          ],
+          [
+            "Interpreta",
+            "Cercar = perímetro, no área."
+          ]
+        ],
+        "respuesta": "48 metros de malla"
+      },
+      "error": {
+        "mal": "Responder 96, que es el área (12 × 16 ÷ 2).",
+        "porque": "Cercar es rodear, así que se necesita el PERÍMETRO. El área serviría para saber cuánto pasto sembrar, no cuánta malla comprar.",
+        "bien": "Cercar, bordear, rodear → perímetro. Cubrir, pintar, sembrar → área."
+      },
+      "cierre": [
+        "Terna 3-4-5 y sus múltiplos (6-8-10, 9-12-15) son rectángulos.",
+        "La altura sobre la hipotenusa es √(m · n), con m y n las proyecciones.",
+        "Comprueba siempre la desigualdad triangular antes de calcular."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s24",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 24,
+    "topic": "Puntos y líneas notables",
+    "generatorCourseId": "geometria",
+    "lesson": {
+      "objective": "Modelar situaciones con medianas, alturas, bisectrices y mediatrices.",
+      "strategy": "Identifica la definición de cada línea antes de buscar su intersección.",
+      "keys": [
+        "Medianas → baricentro",
+        "Alturas → ortocentro",
+        "Bisectrices → incentro",
+        "Mediatrices → circuncentro"
+      ]
+    },
+    "detailed": {
+      "gancho": "Si equilibras un triángulo de cartón sobre la punta de un lápiz, el punto donde se sostiene es el baricentro. Cada línea notable tiene su propio punto.",
+      "idea": "Cada conjunto de líneas notables concurre en un punto distinto, y cada punto tiene una propiedad propia.",
+      "formula": "Medianas → baricentro · Alturas → ortocentro · Bisectrices → incentro · Mediatrices → circuncentro",
+      "ejemplo": {
+        "enunciado": "¿En qué razón divide el baricentro a cada mediana?",
+        "pasos": [
+          [
+            "Ubica",
+            "La mediana va del vértice al punto medio del lado opuesto."
+          ],
+          [
+            "Aplica la propiedad",
+            "El baricentro la corta dejando 2 partes del lado del vértice y 1 del lado medio."
+          ],
+          [
+            "Escribe la razón",
+            "2 a 1, contando DESDE EL VÉRTICE."
+          ]
+        ],
+        "respuesta": "Razón 2 : 1 desde el vértice"
+      },
+      "error": {
+        "mal": "Decir 1 : 2 desde el vértice.",
+        "porque": "La parte más larga queda del lado del vértice. Si inviertes el orden, ubicas el punto en el lugar equivocado.",
+        "bien": "Recuerda: el baricentro está más cerca del LADO que del vértice."
+      },
+      "cierre": [
+        "Incentro: equidista de los LADOS (círculo inscrito).",
+        "Circuncentro: equidista de los VÉRTICES (círculo circunscrito).",
+        "En el triángulo isósceles, altura, mediana y bisectriz coinciden."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s25",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 25,
+    "topic": "Cuadriláteros",
+    "generatorCourseId": "geometria",
+    "lesson": {
+      "objective": "Interpretar propiedades de lados, ángulos y diagonales.",
+      "strategy": "Clasifica usando propiedades suficientes, no solo la apariencia.",
+      "keys": [
+        "Paralelogramo: lados opuestos paralelos",
+        "Rectángulo: cuatro ángulos rectos",
+        "Rombo: cuatro lados iguales",
+        "Trapecio: un par de lados paralelos"
+      ]
+    },
+    "detailed": {
+      "gancho": "Vas a enlosar un patio de 18 × 12 m con losetas de 60 cm. Si no conviertes las unidades, tu presupuesto sale mal por miles de soles.",
+      "idea": "Para hallar cuántas piezas caben, divide el área total entre el área de una pieza, con AMBAS en la misma unidad.",
+      "formula": "Rectángulo: b × h · Trapecio: (B + b)/2 × h · Paralelogramo: b × h",
+      "ejemplo": {
+        "enunciado": "Patio de 18 m × 12 m con losetas cuadradas de 60 cm de lado.",
+        "pasos": [
+          [
+            "Área del patio",
+            "18 × 12 = 216 m²."
+          ],
+          [
+            "Convierte la loseta",
+            "60 cm = 0,60 m, así que su área es 0,60 × 0,60 = 0,36 m²."
+          ],
+          [
+            "Divide",
+            "216 ÷ 0,36 = 600 losetas."
+          ]
+        ],
+        "respuesta": "600 losetas"
+      },
+      "error": {
+        "mal": "Dividir 216 ÷ 0,6 = 360.",
+        "porque": "0,6 es el LADO de la loseta, no su área. Dividir entre el lado mezcla metros con metros cuadrados.",
+        "bien": "Antes de dividir, comprueba que ambas cantidades sean áreas."
+      },
+      "cierre": [
+        "En un paralelogramo los ángulos consecutivos suman 180°.",
+        "La diagonal divide al paralelogramo en dos triángulos iguales.",
+        "Área del trapecio: semisuma de las bases por la altura."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s26",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 26,
+    "topic": "Circunferencia",
+    "generatorCourseId": "geometria",
+    "lesson": {
+      "objective": "Usar ángulos, arcos y elementos de la circunferencia.",
+      "strategy": "Relaciona el ángulo con el arco que intercepta.",
+      "keys": [
+        "Radio une centro y circunferencia",
+        "Diámetro vale dos radios",
+        "Ángulo central mide como su arco",
+        "Ángulo inscrito mide la mitad del arco"
+      ]
+    },
+    "detailed": {
+      "gancho": "Una rueda de bicicleta de 20 cm de radio: al dar una vuelta completa, ¿cuánto avanza? Exactamente su circunferencia.",
+      "idea": "El ángulo INSCRITO mide la MITAD del ángulo central que abarca el mismo arco.",
+      "formula": "L = 2πr · A = πr² · Inscrito = Central ÷ 2",
+      "ejemplo": {
+        "enunciado": "El ángulo central AOB mide 80°. ¿Cuánto mide el inscrito que abarca el mismo arco?",
+        "pasos": [
+          [
+            "Identifica",
+            "El central tiene su vértice en el CENTRO; el inscrito, en la circunferencia."
+          ],
+          [
+            "Aplica la relación",
+            "Inscrito = 80° ÷ 2."
+          ],
+          [
+            "Responde",
+            "40°."
+          ]
+        ],
+        "respuesta": "40°"
+      },
+      "error": {
+        "mal": "Multiplicar por 2 y responder 160°.",
+        "porque": "Se invierte la relación. El inscrito siempre es MENOR que el central, porque su vértice está más lejos del arco.",
+        "bien": "Dibuja ambos ángulos: se ve de inmediato cuál es más abierto."
+      },
+      "cierre": [
+        "Longitud L = 2πr; área A = πr². No las confundas.",
+        "Las tangentes desde un punto exterior son congruentes.",
+        "Un ángulo inscrito en una semicircunferencia mide 90°."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s27",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 27,
+    "topic": "Polígonos regulares",
+    "generatorCourseId": "geometria",
+    "lesson": {
+      "objective": "Evaluar propiedades de polígonos con lados y ángulos iguales.",
+      "strategy": "Parte del número de lados y divide la vuelta completa.",
+      "keys": [
+        "Ángulo central = 360°/n",
+        "Suma interior = (n-2)·180°",
+        "Regular implica lados y ángulos iguales",
+        "La apotema es perpendicular al lado"
+      ]
+    },
+    "detailed": {
+      "gancho": "Un mosaico de baldosas hexagonales encaja perfecto sin dejar huecos. Eso ocurre porque cada ángulo interior del hexágono mide 120°.",
+      "idea": "La suma de los ángulos INTERIORES depende del número de lados; la de los EXTERIORES siempre es 360°.",
+      "formula": "Interiores: 180°(n − 2) · Cada interior regular: 180°(n−2)/n · Diagonales: n(n−3)/2",
+      "ejemplo": {
+        "enunciado": "¿Cuánto mide cada ángulo interior de un hexágono regular?",
+        "pasos": [
+          [
+            "Suma total",
+            "180°(6 − 2) = 180° × 4 = 720°."
+          ],
+          [
+            "Reparte",
+            "Como es regular, los 6 ángulos son iguales: 720 ÷ 6."
+          ],
+          [
+            "Responde",
+            "120° cada uno."
+          ]
+        ],
+        "respuesta": "120°"
+      },
+      "error": {
+        "mal": "Responder 60°, que es el ángulo central.",
+        "porque": "El ángulo central (360 ÷ 6 = 60°) se mide desde el centro del polígono; el interior se mide en el vértice, entre dos lados.",
+        "bien": "Interior + exterior = 180°. Si el exterior es 60°, el interior es 120°."
+      },
+      "cierre": [
+        "La suma de exteriores es 360° sin importar cuántos lados tenga.",
+        "Diagonales de un hexágono: 6(3)/2 = 9.",
+        "A más lados, cada ángulo interior se acerca más a 180°."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s28",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 28,
+    "topic": "Razones trigonométricas",
+    "generatorCourseId": "trigonometria",
+    "lesson": {
+      "objective": "Resolver triángulos rectángulos en situaciones de contexto.",
+      "strategy": "Marca el ángulo de referencia y nombra los lados respecto de él.",
+      "keys": [
+        "sen = opuesto/hipotenusa",
+        "cos = adyacente/hipotenusa",
+        "tan = opuesto/adyacente",
+        "La hipotenusa está frente al ángulo recto"
+      ]
+    },
+    "detailed": {
+      "gancho": "Quieres saber la altura de un poste sin treparlo. Te alejas 12 m, mides el ángulo con que ves la punta y listo: eso es trigonometría aplicada.",
+      "idea": "Las razones trigonométricas relacionan un ángulo agudo con los lados de un triángulo rectángulo.",
+      "formula": "sen = op/hip · cos = ady/hip · tan = op/ady",
+      "ejemplo": {
+        "enunciado": "Una escalera de 10 m forma 60° con el suelo. ¿A qué altura llega?",
+        "pasos": [
+          [
+            "Identifica qué buscas",
+            "La altura es el cateto OPUESTO al ángulo de 60°."
+          ],
+          [
+            "Elige la razón",
+            "Opuesto e hipotenusa → seno."
+          ],
+          [
+            "Calcula",
+            "h = 10 · sen 60° = 10(√3/2) = 5√3 m."
+          ]
+        ],
+        "respuesta": "5√3 metros (≈ 8,66 m)"
+      },
+      "error": {
+        "mal": "Usar coseno y responder 5 m.",
+        "porque": "El coseno da el cateto ADYACENTE, es decir, la distancia del pie de la escalera a la pared, no la altura.",
+        "bien": "Marca en el dibujo cuál lado es opuesto y cuál adyacente ANTES de elegir la razón."
+      },
+      "cierre": [
+        "sen 30° = 1/2 · cos 60° = 1/2 · tan 45° = 1.",
+        "Con 45° los dos catetos son iguales.",
+        "sen²θ + cos²θ = 1 siempre."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s29",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 29,
+    "topic": "Volumen y capacidad",
+    "generatorCourseId": "geometria",
+    "lesson": {
+      "objective": "Modelar cilindros, conos y esferas.",
+      "strategy": "Identifica el sólido, conserva unidades y distingue volumen de área.",
+      "keys": [
+        "Cilindro: πr²h",
+        "Cono: πr²h/3",
+        "Esfera: 4πr³/3",
+        "Capacidad se relaciona con volumen"
+      ]
+    },
+    "detailed": {
+      "gancho": "Un tanque de 2 × 1 × 1,5 m parece pequeño, pero guarda 3000 litros. Confundir metros cúbicos con litros cambia todo el cálculo.",
+      "idea": "El volumen mide cuánto CABE dentro. Para prismas y cilindros es el área de la base por la altura.",
+      "formula": "Prisma: A_base × h · Cilindro: πr²h · Cubo: a³ · 1 m³ = 1000 L",
+      "ejemplo": {
+        "enunciado": "Un tanque de 2 m × 1 m × 1,5 m. ¿Cuántos litros contiene?",
+        "pasos": [
+          [
+            "Halla el volumen",
+            "2 × 1 × 1,5 = 3 m³."
+          ],
+          [
+            "Convierte",
+            "1 m³ = 1000 litros."
+          ],
+          [
+            "Multiplica",
+            "3 × 1000 = 3000 litros."
+          ]
+        ],
+        "respuesta": "3000 litros"
+      },
+      "error": {
+        "mal": "Responder «3 litros».",
+        "porque": "El resultado 3 está en metros cúbicos, no en litros. Un metro cúbico es un cubo de 1 m de lado: cabe muchísima agua.",
+        "bien": "Revisa siempre la unidad que te piden y conviértela al final."
+      },
+      "cierre": [
+        "Si duplicas la arista de un cubo, el volumen se multiplica por 8.",
+        "1 litro = 1 dm³ = 1000 cm³.",
+        "Área se mide en unidades²; volumen, en unidades³."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s30",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 30,
+    "topic": "Datos agrupados y tendencia central",
+    "generatorCourseId": "aritmetica",
+    "lesson": {
+      "objective": "Interpretar tablas de frecuencias y calcular media, mediana y moda.",
+      "strategy": "Ordena o reconstruye los datos antes de elegir la medida adecuada.",
+      "keys": [
+        "Media: suma entre cantidad",
+        "Mediana: valor central",
+        "Moda: mayor frecuencia",
+        "La frecuencia total es la suma de frecuencias"
+      ]
+    },
+    "detailed": {
+      "gancho": "Sacaste 14 en un examen que vale 2 y 17 en otro que vale 3. Tu promedio no es 15,5: es 15,8, porque el segundo pesa más.",
+      "idea": "La media se afecta por los valores extremos; la mediana no. La moda es simplemente el dato que más se repite.",
+      "formula": "Media ponderada = Σ(nota × peso) / Σpesos",
+      "ejemplo": {
+        "enunciado": "Nota 14 con peso 2 y nota 17 con peso 3.",
+        "pasos": [
+          [
+            "Multiplica cada una",
+            "14 × 2 = 28 y 17 × 3 = 51."
+          ],
+          [
+            "Suma",
+            "28 + 51 = 79."
+          ],
+          [
+            "Divide entre la suma de pesos",
+            "79 ÷ (2 + 3) = 79 ÷ 5 = 15,8."
+          ]
+        ],
+        "respuesta": "15,8"
+      },
+      "error": {
+        "mal": "Promediar 14 y 17 y responder 15,5.",
+        "porque": "Ese sería el promedio si ambas notas valieran igual. Como la de 17 pesa más, jala el resultado hacia arriba.",
+        "bien": "Si el problema menciona pesos, créditos o porcentajes, es promedio PONDERADO."
+      },
+      "cierre": [
+        "Mediana con cantidad par de datos: promedio de los dos centrales.",
+        "La moda puede no existir o haber más de una.",
+        "Un dato extremo mueve mucho la media y casi nada la mediana."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s31",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 31,
+    "topic": "Probabilidad y gráficos estadísticos",
+    "generatorCourseId": "rm",
+    "lesson": {
+      "objective": "Analizar sucesos simples y representaciones de datos.",
+      "strategy": "Define el espacio muestral y verifica la escala del gráfico.",
+      "keys": [
+        "P = favorables/posibles",
+        "Seguro: probabilidad 1",
+        "Imposible: probabilidad 0",
+        "Un gráfico debe conservar proporciones"
+      ]
+    },
+    "detailed": {
+      "gancho": "Lanzas un dado y quieres un número par. ¿Qué tan probable es? La mitad. Pero muchos responden 1/3 porque cuentan mal el espacio muestral.",
+      "idea": "La probabilidad es casos favorables entre casos POSIBLES, y siempre está entre 0 y 1.",
+      "formula": "P(A) = casos favorables / casos posibles",
+      "ejemplo": {
+        "enunciado": "Urna con 4 bolas rojas y 6 azules. ¿Probabilidad de sacar roja?",
+        "pasos": [
+          [
+            "Casos favorables",
+            "Hay 4 bolas rojas."
+          ],
+          [
+            "Casos posibles",
+            "El TOTAL es 4 + 6 = 10, no solo las azules."
+          ],
+          [
+            "Divide y simplifica",
+            "4/10 = 2/5."
+          ]
+        ],
+        "respuesta": "2/5 (o 40 %)"
+      },
+      "error": {
+        "mal": "Responder 4/6.",
+        "porque": "Eso compara rojas con azules. El denominador de una probabilidad siempre es el TOTAL de casos posibles.",
+        "bien": "Verifica: si sumas las probabilidades de todos los resultados, debe dar exactamente 1."
+      },
+      "cierre": [
+        "P = 0 es imposible; P = 1 es seguro.",
+        "Eventos independientes: se multiplican las probabilidades.",
+        "En un gráfico circular, el total siempre representa el 100 %."
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s32",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 32,
+    "topic": "Operaciones combinadas con fracciones",
+    "generatorCourseId": "aritmetica",
+    "lesson": {
+      "objective": "Resolver expresiones con fracciones respetando el orden de las operaciones.",
+      "strategy": "Resuelve primero los paréntesis, luego multiplicaciones y divisiones, y recién al final sumas y restas.",
+      "keys": [
+        "Paréntesis primero",
+        "Multiplicar y dividir antes que sumar",
+        "Para sumar hace falta denominador común",
+        "Simplifica solo al final"
+      ]
+    },
+    "detailed": {
+      "gancho": "En una receta te piden 1/2 taza de aceite y 1/4 más para el sartén, pero la receta es para 3 personas y ustedes son 6. Antes de duplicar hay que sumar bien.",
+      "idea": "En una expresión con fracciones no se resuelve de izquierda a derecha: primero los paréntesis, después multiplicaciones y divisiones, y al final sumas y restas.",
+      "formula": "( ) → × ÷ → + −",
+      "ejemplo": {
+        "enunciado": "Calcula 1/2 + 1/4 × 2.",
+        "pasos": [
+          [
+            "Primero la multiplicación",
+            "1/4 × 2 = 2/4 = 1/2"
+          ],
+          [
+            "Ahora la suma",
+            "1/2 + 1/2"
+          ],
+          [
+            "Mismo denominador, se suman los numeradores",
+            "1/2 + 1/2 = 2/2"
+          ]
+        ],
+        "respuesta": "1"
+      },
+      "error": {
+        "mal": "Sumar 1/2 + 1/4 primero y multiplicar el resultado por 2, que daría 3/2.",
+        "porque": "La multiplicación se resuelve antes que la suma aunque esté escrita después.",
+        "bien": "Resolver 1/4 × 2 primero y recién sumar: el resultado correcto es 1."
+      },
+      "cierre": [
+        "El orden de las operaciones no depende de cómo esté escrito",
+        "Para sumar fracciones hace falta el mismo denominador; para multiplicar, no",
+        "Simplifica al final, no a mitad de camino"
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s33",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 33,
+    "topic": "Regla de tres simple y compuesta",
+    "generatorCourseId": "aritmetica",
+    "lesson": {
+      "objective": "Resolver proporciones con dos o más magnitudes.",
+      "strategy": "Escribe las magnitudes en columnas y decide para cada una si es directa o inversa antes de multiplicar.",
+      "keys": [
+        "Directa: si una sube, la otra sube",
+        "Inversa: si una sube, la otra baja",
+        "La incógnita va sola en su columna",
+        "En la compuesta se combina magnitud por magnitud"
+      ]
+    },
+    "detailed": {
+      "gancho": "Tres albañiles levantan un muro en 8 días. Te preguntan cuánto tardarían seis. La respuesta no es 16 días, y ese es justo el error que cobra el examen.",
+      "idea": "En la regla de tres, cada magnitud es directa (si una sube, la otra sube) o inversa (si una sube, la otra baja). Hay que decidirlo antes de multiplicar.",
+      "formula": "directa: a/b = c/x · inversa: a·b = c·x",
+      "ejemplo": {
+        "enunciado": "Si 3 albañiles levantan un muro en 8 días, ¿cuántos días tardan 6 albañiles?",
+        "pasos": [
+          [
+            "¿Más albañiles significa más días?",
+            "No: significa menos días. Es inversa"
+          ],
+          [
+            "En la inversa se multiplican los pares",
+            "3 × 8 = 6 × x"
+          ],
+          [
+            "Se despeja",
+            "x = 24 ÷ 6"
+          ]
+        ],
+        "respuesta": "4 días"
+      },
+      "error": {
+        "mal": "Plantear 3/8 = 6/x y obtener 16 días.",
+        "porque": "Ese planteo trata la relación como directa, y más trabajadores no puede significar más tiempo.",
+        "bien": "Preguntarse siempre si al aumentar una magnitud la otra sube o baja, antes de escribir nada."
+      },
+      "cierre": [
+        "Primero decide directa o inversa, después calcula",
+        "Más obreros, menos tiempo: inversa",
+        "En la compuesta se analiza magnitud por magnitud"
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s34",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 34,
+    "topic": "Repartos proporcionales",
+    "generatorCourseId": "aritmetica",
+    "lesson": {
+      "objective": "Distribuir una cantidad según partes acordadas.",
+      "strategy": "Suma las partes, halla el valor de una y multiplica por lo que le toca a cada quien.",
+      "keys": [
+        "Suma de partes = total de unidades",
+        "Una unidad = total ÷ suma de partes",
+        "Reparto inverso usa los recíprocos",
+        "La suma de lo repartido debe dar el total"
+      ]
+    },
+    "detailed": {
+      "gancho": "Tres amigos ponen S/ 200, S/ 300 y S/ 500 para un negocio y ganan S/ 400. Repartir en partes iguales sería injusto: cada uno arriesgó distinto.",
+      "idea": "En un reparto proporcional se suman las partes, se halla cuánto vale una y se multiplica por lo que le corresponde a cada quien.",
+      "formula": "valor de una parte = total ÷ suma de partes",
+      "ejemplo": {
+        "enunciado": "Repartir S/ 400 proporcionalmente a 200, 300 y 500.",
+        "pasos": [
+          [
+            "Simplifica la proporción",
+            "200 : 300 : 500 = 2 : 3 : 5"
+          ],
+          [
+            "Suma las partes",
+            "2 + 3 + 5 = 10"
+          ],
+          [
+            "Halla el valor de una parte",
+            "400 ÷ 10 = 40"
+          ]
+        ],
+        "respuesta": "S/ 80, S/ 120 y S/ 200"
+      },
+      "error": {
+        "mal": "Dividir 400 entre 3 y repartir S/ 133,33 a cada uno.",
+        "porque": "Eso es un reparto en partes iguales, no proporcional al aporte.",
+        "bien": "Repartir según las partes acordadas y comprobar que la suma dé el total."
+      },
+      "cierre": [
+        "Suma de partes primero, valor de una parte después",
+        "Comprueba siempre que lo repartido sume el total",
+        "En el reparto inverso se usan los recíprocos"
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s35",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 35,
+    "topic": "Promedio ponderado",
+    "generatorCourseId": "aritmetica",
+    "lesson": {
+      "objective": "Calcular promedios cuando los datos no pesan lo mismo.",
+      "strategy": "Multiplica cada valor por su peso, suma todo y divide entre la suma de los pesos.",
+      "keys": [
+        "Cada valor se multiplica por su peso",
+        "Se divide entre la suma de pesos, no entre la cantidad de datos",
+        "Un peso mayor jala el promedio hacia sí",
+        "El promedio simple es un caso con pesos iguales"
+      ]
+    },
+    "detailed": {
+      "gancho": "Tu nota final es 40 % de prácticas y 60 % del examen. Sacaste 18 en prácticas y 12 en el examen. El promedio no es 15.",
+      "idea": "Cuando los datos no pesan lo mismo, cada valor se multiplica por su peso y la suma se divide entre la suma de los pesos, no entre la cantidad de datos.",
+      "formula": "P = (v₁·p₁ + v₂·p₂ + …) ÷ (p₁ + p₂ + …)",
+      "ejemplo": {
+        "enunciado": "Prácticas 18 (peso 40 %) y examen 12 (peso 60 %).",
+        "pasos": [
+          [
+            "Multiplica cada nota por su peso",
+            "18 × 0,4 = 7,2 y 12 × 0,6 = 7,2"
+          ],
+          [
+            "Suma los productos",
+            "7,2 + 7,2 = 14,4"
+          ],
+          [
+            "Los pesos suman 1, así que no hace falta dividir",
+            "14,4"
+          ]
+        ],
+        "respuesta": "14,4"
+      },
+      "error": {
+        "mal": "Calcular (18 + 12) ÷ 2 = 15.",
+        "porque": "Eso trata las dos notas como si pesaran lo mismo, y el examen pesa más.",
+        "bien": "Multiplicar cada nota por su peso; el resultado se acerca a la nota que más pesa."
+      },
+      "cierre": [
+        "El peso jala el promedio hacia sí",
+        "Se divide entre la suma de pesos, no entre la cantidad de datos",
+        "Si todos los pesos son iguales, es el promedio de siempre"
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s36",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 36,
+    "topic": "Mezclas y aleaciones",
+    "generatorCourseId": "aritmetica",
+    "lesson": {
+      "objective": "Determinar la concentración o el precio de una mezcla.",
+      "strategy": "Calcula por separado la cantidad total y la cantidad de la sustancia que interesa, y recién divide.",
+      "keys": [
+        "Concentración = parte ÷ total",
+        "Las cantidades se suman, los porcentajes no",
+        "El resultado queda entre los dos valores originales",
+        "Más cantidad jala el resultado hacia su lado"
+      ]
+    },
+    "detailed": {
+      "gancho": "Mezclas 2 litros de jugo al 30 % de fruta con 3 litros al 50 %. La mezcla no queda al 80 % ni al 40 % exacto: los porcentajes no se suman ni se promedian a ojo.",
+      "idea": "En una mezcla se calcula por separado la cantidad total y la cantidad de la sustancia que interesa. Recién entonces se divide.",
+      "formula": "concentración = sustancia ÷ total",
+      "ejemplo": {
+        "enunciado": "2 L al 30 % mezclados con 3 L al 50 %.",
+        "pasos": [
+          [
+            "Fruta del primero",
+            "2 × 0,30 = 0,6 L"
+          ],
+          [
+            "Fruta del segundo",
+            "3 × 0,50 = 1,5 L"
+          ],
+          [
+            "Fruta total sobre volumen total",
+            "(0,6 + 1,5) ÷ 5 = 2,1 ÷ 5"
+          ]
+        ],
+        "respuesta": "42 %"
+      },
+      "error": {
+        "mal": "Promediar 30 % y 50 % y responder 40 %.",
+        "porque": "El promedio simple ignora que hay más litros al 50 %, así que el resultado se corre hacia arriba.",
+        "bien": "Calcular las cantidades reales de sustancia y dividir entre el total."
+      },
+      "cierre": [
+        "Las cantidades se suman, los porcentajes no",
+        "El resultado siempre queda entre las dos concentraciones",
+        "Más volumen jala la mezcla hacia su concentración"
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s37",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 37,
+    "topic": "Escalas, planos y mapas",
+    "generatorCourseId": "geometria",
+    "lesson": {
+      "objective": "Interpretar y usar escalas para pasar del plano a la realidad.",
+      "strategy": "Lee la escala como una razón y convierte a la misma unidad antes de multiplicar.",
+      "keys": [
+        "1:200 significa 1 cm en el plano = 200 cm reales",
+        "La escala es una razón, no una resta",
+        "Convierte a la misma unidad",
+        "En áreas la escala se eleva al cuadrado"
+      ]
+    },
+    "detailed": {
+      "gancho": "En el plano de un terreno dice «escala 1:200». Una pared mide 4 cm en el papel. Para saber cuánto mide de verdad hay que leer la escala como una razón.",
+      "idea": "Una escala 1:n significa que cada unidad del plano equivale a n unidades reales. Se multiplica, no se suma.",
+      "formula": "medida real = medida del plano × n",
+      "ejemplo": {
+        "enunciado": "Escala 1:200. En el plano la pared mide 4 cm.",
+        "pasos": [
+          [
+            "Multiplica por la escala",
+            "4 × 200 = 800 cm"
+          ],
+          [
+            "Convierte a metros",
+            "800 ÷ 100"
+          ],
+          [
+            "Comprueba que sea razonable",
+            "8 m es una pared creíble"
+          ]
+        ],
+        "respuesta": "8 metros"
+      },
+      "error": {
+        "mal": "Aplicar la misma escala al área y responder que 4 cm² son 800 cm².",
+        "porque": "En áreas la escala se eleva al cuadrado: 1:200 en longitud es 1:40 000 en superficie.",
+        "bien": "Escalar longitudes con n y áreas con n²."
+      },
+      "cierre": [
+        "1:200 es una razón, no una resta",
+        "Convierte a la misma unidad antes de responder",
+        "En áreas la escala va al cuadrado"
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s38",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 38,
+    "topic": "Perímetro y área de figuras planas",
+    "generatorCourseId": "geometria",
+    "lesson": {
+      "objective": "Calcular contornos y superficies en situaciones reales.",
+      "strategy": "Pregúntate si te piden cuánto mide el borde o cuánto cabe dentro.",
+      "keys": [
+        "Perímetro se mide en unidades de longitud",
+        "Área se mide en unidades cuadradas",
+        "Rectángulo: A = base × altura",
+        "Triángulo: A = base × altura ÷ 2"
+      ]
+    },
+    "detailed": {
+      "gancho": "Para cercar un terreno compras metros de malla; para sembrarlo compras sacos de semilla por metro cuadrado. Son dos preguntas distintas sobre el mismo terreno.",
+      "idea": "El perímetro mide el borde y se expresa en unidades de longitud; el área mide la superficie y se expresa en unidades cuadradas.",
+      "formula": "rectángulo: P = 2(b + h) · A = b × h",
+      "ejemplo": {
+        "enunciado": "Un terreno rectangular mide 12 m por 8 m. ¿Cuánta malla para cercarlo y cuántos m² tiene?",
+        "pasos": [
+          [
+            "Perímetro: suma de los cuatro lados",
+            "2 × (12 + 8) = 40"
+          ],
+          [
+            "Área: base por altura",
+            "12 × 8 = 96"
+          ],
+          [
+            "Cada pregunta usa su unidad",
+            "metros y metros cuadrados"
+          ]
+        ],
+        "respuesta": "40 m de malla y 96 m² de superficie"
+      },
+      "error": {
+        "mal": "Responder 96 metros de malla.",
+        "porque": "Ese número es el área; la malla se compra por el contorno, no por la superficie.",
+        "bien": "Preguntarse si te piden el borde o lo que cabe dentro, y revisar la unidad de la respuesta."
+      },
+      "cierre": [
+        "Perímetro: metros. Área: metros cuadrados",
+        "La unidad de la respuesta delata si te equivocaste",
+        "Triángulo: base por altura entre dos"
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s39",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 39,
+    "topic": "Áreas de regiones sombreadas",
+    "generatorCourseId": "geometria",
+    "lesson": {
+      "objective": "Obtener áreas por suma o diferencia de figuras conocidas.",
+      "strategy": "Descompón la figura en piezas conocidas y decide qué sumar y qué restar.",
+      "keys": [
+        "Sombreada = total − blanca",
+        "Divide en figuras que sí sabes calcular",
+        "Marca los datos en el dibujo",
+        "Revisa que el resultado sea menor que el total"
+      ]
+    },
+    "detailed": {
+      "gancho": "En un cuadrado de 10 cm de lado dibujas un círculo que toca los cuatro lados. Te preguntan por lo que queda fuera del círculo. No hay fórmula para esa figura: hay que restar.",
+      "idea": "Una región sombreada casi nunca es una figura conocida. Se obtiene sumando y restando figuras que sí lo son.",
+      "formula": "sombreada = figura mayor − figura menor",
+      "ejemplo": {
+        "enunciado": "Cuadrado de lado 10 con un círculo inscrito. Área sombreada fuera del círculo (usa π ≈ 3,14).",
+        "pasos": [
+          [
+            "Área del cuadrado",
+            "10 × 10 = 100"
+          ],
+          [
+            "El radio es la mitad del lado",
+            "r = 5, área = 3,14 × 25 = 78,5"
+          ],
+          [
+            "Resta",
+            "100 − 78,5"
+          ]
+        ],
+        "respuesta": "21,5 cm²"
+      },
+      "error": {
+        "mal": "Usar r = 10 porque el lado mide 10.",
+        "porque": "El círculo inscrito tiene diámetro igual al lado, así que el radio es la mitad.",
+        "bien": "Marcar el radio en el dibujo antes de reemplazar en la fórmula."
+      },
+      "cierre": [
+        "Descompón en figuras que sepas calcular",
+        "La sombreada siempre es menor que la figura que la contiene",
+        "Marca los datos sobre el dibujo antes de calcular"
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s40",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 40,
+    "topic": "Semejanza de triángulos y sombras",
+    "generatorCourseId": "geometria",
+    "lesson": {
+      "objective": "Hallar alturas y distancias inaccesibles por proporciones.",
+      "strategy": "Empareja lados que ocupan la misma posición en ambos triángulos antes de igualar razones.",
+      "keys": [
+        "Semejantes: mismos ángulos, lados proporcionales",
+        "Empareja lado con lado correspondiente",
+        "A la misma hora, las sombras son proporcionales",
+        "La razón de semejanza es la misma para todos los lados"
+      ]
+    },
+    "detailed": {
+      "gancho": "A las 3 de la tarde tu sombra mide 1,5 m y mides 1,60 m. Al lado, un poste proyecta 6 m de sombra. Puedes saber cuánto mide el poste sin subirte a él.",
+      "idea": "Dos triángulos con los mismos ángulos tienen lados proporcionales. A la misma hora, el sol forma el mismo ángulo para todos.",
+      "formula": "altura₁ / sombra₁ = altura₂ / sombra₂",
+      "ejemplo": {
+        "enunciado": "Persona de 1,60 m con sombra de 1,5 m. El poste da 6 m de sombra.",
+        "pasos": [
+          [
+            "Plantea la proporción",
+            "1,60 / 1,5 = x / 6"
+          ],
+          [
+            "Multiplica en cruz",
+            "1,5x = 1,60 × 6 = 9,6"
+          ],
+          [
+            "Despeja",
+            "x = 9,6 ÷ 1,5"
+          ]
+        ],
+        "respuesta": "6,4 metros"
+      },
+      "error": {
+        "mal": "Emparejar altura con sombra del otro triángulo y plantear 1,60/6 = x/1,5.",
+        "porque": "Hay que emparejar lados que ocupan la misma posición: altura con altura y sombra con sombra.",
+        "bien": "Escribir cada razón dentro de su propio triángulo antes de igualar."
+      },
+      "cierre": [
+        "Semejantes: mismos ángulos, lados proporcionales",
+        "Empareja lado correspondiente con lado correspondiente",
+        "La razón de semejanza es la misma para todos los lados"
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s41",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 41,
+    "topic": "Plano cartesiano y distancia entre puntos",
+    "generatorCourseId": "geometria",
+    "lesson": {
+      "objective": "Ubicar puntos y medir distancias con coordenadas.",
+      "strategy": "Dibuja el triángulo rectángulo entre los dos puntos y aplica Pitágoras.",
+      "keys": [
+        "Un punto es (x, y)",
+        "Primero se avanza en x, luego en y",
+        "d = √((x₂−x₁)² + (y₂−y₁)²)",
+        "El punto medio es el promedio de las coordenadas"
+      ]
+    },
+    "detailed": {
+      "gancho": "En un mapa de la ciudad tu casa está en (2, 3) y el colegio en (6, 6). Para saber la distancia en línea recta no hace falta regla: basta un triángulo.",
+      "idea": "Entre dos puntos del plano se forma un triángulo rectángulo cuyos catetos son las diferencias de coordenadas. La distancia es la hipotenusa.",
+      "formula": "d = √((x₂−x₁)² + (y₂−y₁)²)",
+      "ejemplo": {
+        "enunciado": "Distancia entre (2, 3) y (6, 6).",
+        "pasos": [
+          [
+            "Diferencia en x",
+            "6 − 2 = 4"
+          ],
+          [
+            "Diferencia en y",
+            "6 − 3 = 3"
+          ],
+          [
+            "Pitágoras",
+            "√(16 + 9) = √25"
+          ]
+        ],
+        "respuesta": "5 unidades"
+      },
+      "error": {
+        "mal": "Sumar las diferencias y responder 7.",
+        "porque": "Eso mide el camino en escuadra, no la línea recta; la hipotenusa siempre es más corta que la suma de los catetos.",
+        "bien": "Elevar al cuadrado, sumar y recién sacar raíz."
+      },
+      "cierre": [
+        "Un punto se lee (x, y): primero horizontal",
+        "La distancia recta es la hipotenusa",
+        "El punto medio es el promedio de las coordenadas"
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s42",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 42,
+    "topic": "Pendiente y ecuación de la recta",
+    "generatorCourseId": "algebra",
+    "lesson": {
+      "objective": "Relacionar inclinación, ecuación y gráfica de una recta.",
+      "strategy": "Calcula cuánto sube y cuánto avanza entre dos puntos: ese cociente es la pendiente.",
+      "keys": [
+        "m = (y₂−y₁)/(x₂−x₁)",
+        "y = mx + b",
+        "Pendiente positiva: sube hacia la derecha",
+        "b es el valor cuando x = 0"
+      ]
+    },
+    "detailed": {
+      "gancho": "Un plan de datos cobra S/ 20 fijos más S/ 2 por giga. Si escribes esa relación como recta, el costo de cualquier consumo sale de un vistazo.",
+      "idea": "En y = mx + b, la pendiente m es cuánto cambia y por cada unidad de x, y b es el valor cuando x vale cero.",
+      "formula": "m = (y₂−y₁)/(x₂−x₁) · y = mx + b",
+      "ejemplo": {
+        "enunciado": "Con 3 GB pagas S/ 26 y con 7 GB pagas S/ 34. Halla la ecuación.",
+        "pasos": [
+          [
+            "Pendiente",
+            "(34 − 26)/(7 − 3) = 8/4 = 2"
+          ],
+          [
+            "Reemplaza un punto",
+            "26 = 2(3) + b"
+          ],
+          [
+            "Despeja b",
+            "b = 26 − 6 = 20"
+          ]
+        ],
+        "respuesta": "y = 2x + 20"
+      },
+      "error": {
+        "mal": "Calcular la pendiente como (x₂−x₁)/(y₂−y₁).",
+        "porque": "La pendiente es cuánto sube y por cada unidad que avanza x, así que el cambio en y va arriba.",
+        "bien": "Recordar «sube sobre avanza»: diferencia de y entre diferencia de x."
+      },
+      "cierre": [
+        "m es la tasa de cambio; b es el punto de partida",
+        "Pendiente positiva sube hacia la derecha",
+        "Dos puntos bastan para hallar la recta"
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s43",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 43,
+    "topic": "Conteo: principio de multiplicación",
+    "generatorCourseId": "rm",
+    "lesson": {
+      "objective": "Contar cuántas opciones distintas se pueden formar.",
+      "strategy": "Cuenta las opciones de cada paso y multiplícalas.",
+      "keys": [
+        "Etapas independientes se multiplican",
+        "Opciones excluyentes se suman",
+        "Ojo si un elemento no se puede repetir",
+        "Haz un diagrama de árbol si dudas"
+      ]
+    },
+    "detailed": {
+      "gancho": "Tienes 3 polos y 4 pantalones. Cuántas tenidas distintas puedes armar no se resuelve sumando 3 + 4.",
+      "idea": "Si una elección se hace por etapas independientes, el total de resultados es el producto de las opciones de cada etapa.",
+      "formula": "total = opciones₁ × opciones₂ × …",
+      "ejemplo": {
+        "enunciado": "3 polos, 4 pantalones y 2 pares de zapatillas.",
+        "pasos": [
+          [
+            "Elegir polo",
+            "3 formas"
+          ],
+          [
+            "Por cada polo, elegir pantalón",
+            "3 × 4 = 12"
+          ],
+          [
+            "Por cada combinación, elegir zapatillas",
+            "12 × 2"
+          ]
+        ],
+        "respuesta": "24 tenidas"
+      },
+      "error": {
+        "mal": "Sumar y responder 9.",
+        "porque": "Sumar cuenta alternativas excluyentes («o esto o lo otro»), no etapas que se combinan.",
+        "bien": "Multiplicar cuando cada elección se combina con todas las demás."
+      },
+      "cierre": [
+        "Etapas que se combinan: multiplicar",
+        "Alternativas excluyentes: sumar",
+        "Si algo no se puede repetir, las opciones bajan en cada etapa"
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s44",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 44,
+    "topic": "Permutaciones y combinaciones",
+    "generatorCourseId": "rm",
+    "lesson": {
+      "objective": "Distinguir cuándo el orden importa y cuándo no.",
+      "strategy": "Pregúntate si cambiar el orden produce un caso distinto: si sí, es permutación.",
+      "keys": [
+        "Permutación: el orden importa",
+        "Combinación: el orden no importa",
+        "Podio y contraseñas son permutaciones",
+        "Comisiones y equipos son combinaciones"
+      ]
+    },
+    "detailed": {
+      "gancho": "De 5 postulantes eliges 3 para un comité. De los mismos 5 eliges oro, plata y bronce. Los números no son iguales, aunque elijas 3 de 5 en ambos casos.",
+      "idea": "Si cambiar el orden produce un caso distinto es permutación; si da lo mismo, es combinación.",
+      "formula": "orden importa → permutación · orden no importa → combinación",
+      "ejemplo": {
+        "enunciado": "¿De cuántas formas se eligen 3 de 5 personas para un comité sin cargos?",
+        "pasos": [
+          [
+            "¿Cambia algo el orden?",
+            "No: el comité es el mismo grupo"
+          ],
+          [
+            "Cuenta los tríos posibles",
+            "ABC, ABD, ABE, ACD, ACE, ADE, BCD, BCE, BDE, CDE"
+          ],
+          [
+            "Son combinaciones",
+            "10 grupos"
+          ]
+        ],
+        "respuesta": "10 formas"
+      },
+      "error": {
+        "mal": "Contar 60 porque 5 × 4 × 3 = 60.",
+        "porque": "Ese conteo distingue el orden, así que cuenta seis veces cada grupo (ABC, ACB, BAC…).",
+        "bien": "Preguntarse primero si el orden crea un caso distinto."
+      },
+      "cierre": [
+        "Podio y contraseñas: el orden importa",
+        "Comisiones y equipos: el orden no importa",
+        "Si dudas, escribe los primeros casos y mira si se repiten"
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s45",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 45,
+    "topic": "Probabilidad de sucesos compuestos",
+    "generatorCourseId": "rm",
+    "lesson": {
+      "objective": "Calcular probabilidades de dos o más sucesos.",
+      "strategy": "Decide si los sucesos ocurren a la vez (multiplicar) o si son alternativas (sumar).",
+      "keys": [
+        "«Y» sugiere multiplicar",
+        "«O» excluyente sugiere sumar",
+        "Sin reposición cambia el total en el segundo paso",
+        "P(no A) = 1 − P(A)"
+      ]
+    },
+    "detailed": {
+      "gancho": "En una urna hay 3 bolas rojas y 2 azules. Sacas dos sin devolver la primera. La probabilidad de la segunda depende de lo que pasó con la primera.",
+      "idea": "Cuando dos sucesos deben ocurrir juntos se multiplican sus probabilidades; si son alternativas excluyentes, se suman.",
+      "formula": "P(A y B) = P(A) × P(B|A) · P(A o B) = P(A) + P(B)",
+      "ejemplo": {
+        "enunciado": "3 rojas y 2 azules. Probabilidad de sacar dos rojas seguidas, sin reposición.",
+        "pasos": [
+          [
+            "Primera roja",
+            "3/5"
+          ],
+          [
+            "Ahora quedan 2 rojas de 4 bolas",
+            "2/4 = 1/2"
+          ],
+          [
+            "Se multiplican",
+            "3/5 × 1/2"
+          ]
+        ],
+        "respuesta": "3/10"
+      },
+      "error": {
+        "mal": "Usar 3/5 × 3/5 = 9/25.",
+        "porque": "Eso supone que la bola volvió a la urna; sin reposición cambian tanto las rojas como el total.",
+        "bien": "Actualizar los dos números después de la primera extracción."
+      },
+      "cierre": [
+        "«Y» multiplica, «o» excluyente suma",
+        "Sin reposición cambia el total en el segundo paso",
+        "P(no A) = 1 − P(A) ahorra cuentas largas"
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s46",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 46,
+    "topic": "Medidas de dispersión",
+    "generatorCourseId": "aritmetica",
+    "lesson": {
+      "objective": "Describir cuánto se alejan los datos entre sí.",
+      "strategy": "Mira primero el rango y luego si los datos se agrupan o se separan del promedio.",
+      "keys": [
+        "Rango = mayor − menor",
+        "Dos grupos pueden tener igual media y distinta dispersión",
+        "Más dispersión significa datos menos parecidos",
+        "La media sola no describe un conjunto"
+      ]
+    },
+    "detailed": {
+      "gancho": "Dos salones tienen 14 de promedio. En uno todos sacaron entre 13 y 15; en el otro hay quienes sacaron 6 y quienes sacaron 20. El promedio no los distingue.",
+      "idea": "La media dice dónde está el centro; la dispersión dice qué tan lejos están los datos de ese centro. Hacen falta las dos.",
+      "formula": "rango = dato mayor − dato menor",
+      "ejemplo": {
+        "enunciado": "Grupo A: 13, 14, 14, 15. Grupo B: 6, 14, 16, 20. Compara.",
+        "pasos": [
+          [
+            "Media de A",
+            "(13+14+14+15)/4 = 14"
+          ],
+          [
+            "Media de B",
+            "(6+14+16+20)/4 = 14"
+          ],
+          [
+            "Rangos",
+            "A: 15 − 13 = 2 · B: 20 − 6 = 14"
+          ]
+        ],
+        "respuesta": "Misma media, pero B está mucho más disperso"
+      },
+      "error": {
+        "mal": "Concluir que los dos grupos rindieron igual porque el promedio coincide.",
+        "porque": "El promedio se puede lograr con datos muy parecidos o muy separados.",
+        "bien": "Mirar siempre el rango o la separación además de la media."
+      },
+      "cierre": [
+        "Igual media no significa igual desempeño",
+        "Más rango, datos menos parecidos",
+        "Un valor extremo mueve la media pero no la mediana"
+      ]
+    }
+  },
+  {
+    "id": "b18-mat-s47",
+    "courseId": "b18-matematica",
+    "courseTitle": "Competencia Matemática",
+    "week": 47,
+    "topic": "Conjuntos y diagramas de Venn",
+    "generatorCourseId": "rm",
+    "lesson": {
+      "objective": "Organizar información con pertenencia, unión e intersección.",
+      "strategy": "Empieza a llenar el diagrama por la intersección y ve hacia afuera.",
+      "keys": [
+        "Intersección: lo que está en ambos",
+        "Unión: lo que está en al menos uno",
+        "Solo A = A − intersección",
+        "La suma de todas las regiones da el total"
+      ]
+    },
+    "detailed": {
+      "gancho": "En un salón de 30, hay 18 que juegan fútbol, 15 vóley y 7 los dos. Preguntar cuántos juegan solo fútbol es distinto de preguntar cuántos juegan fútbol.",
+      "idea": "En un diagrama de Venn se llena primero la intersección y desde ahí se descuenta hacia afuera.",
+      "formula": "n(A∪B) = n(A) + n(B) − n(A∩B)",
+      "ejemplo": {
+        "enunciado": "30 alumnos: 18 fútbol, 15 vóley, 7 ambos. ¿Cuántos solo fútbol y cuántos ninguno?",
+        "pasos": [
+          [
+            "Solo fútbol",
+            "18 − 7 = 11"
+          ],
+          [
+            "Solo vóley",
+            "15 − 7 = 8"
+          ],
+          [
+            "Ninguno",
+            "30 − (11 + 7 + 8)"
+          ]
+        ],
+        "respuesta": "11 solo fútbol y 4 ninguno"
+      },
+      "error": {
+        "mal": "Sumar 18 + 15 = 33 y concluir que hay más deportistas que alumnos.",
+        "porque": "Los 7 que hacen ambos se están contando dos veces.",
+        "bien": "Restar la intersección una vez: 18 + 15 − 7 = 26 practican algún deporte."
+      },
+      "cierre": [
+        "Empieza a llenar por la intersección",
+        "«Solo A» es A menos la intersección",
+        "La suma de todas las regiones da el total"
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s1",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 1,
+    "topic": "Tipos y formatos de texto",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Reconocer cómo propósito y organización cambian según el texto.",
+      "strategy": "Observa título, fuente, estructura y recursos antes de leer en detalle.",
+      "keys": [
+        "Continuo: párrafos",
+        "Discontinuo: tablas o gráficos",
+        "Mixto: combina formatos",
+        "El formato orienta dónde buscar"
+      ]
+    },
+    "detailed": {
+      "gancho": "Un horario de micros, una receta y un cuento se leen de formas distintas. Reconocer el formato te dice dónde buscar la respuesta.",
+      "idea": "Los textos CONTINUOS se leen de corrido en párrafos. Los DISCONTINUOS presentan la información en tablas, gráficos o rótulos. Los MIXTOS combinan ambos.",
+      "ejemplo": {
+        "enunciado": "Un aviso de feria con horarios rotulados y luego un párrafo que explica una multa. ¿Qué formato es?",
+        "pasos": [
+          [
+            "Mira la primera parte",
+            "Líneas con rótulos: «Recepción: 5:00 a 7:30». No se lee de corrido: es discontinuo."
+          ],
+          [
+            "Mira la segunda",
+            "Un párrafo seguido que explica el motivo: es continuo."
+          ],
+          [
+            "Combina",
+            "Al tener ambos, el texto es MIXTO."
+          ]
+        ],
+        "respuesta": "Texto mixto"
+      },
+      "error": {
+        "mal": "Clasificar por el TEMA en lugar de por la forma.",
+        "porque": "Un texto sobre reciclaje puede ser una noticia, una infografía o un instructivo. El formato depende de cómo se organiza la información, no de qué trata.",
+        "bien": "Pregúntate: ¿lo leo de corrido o salto entre rótulos y columnas?"
+      },
+      "cierre": [
+        "Discontinuos: tablas, gráficos, mapas, formularios, avisos.",
+        "El formato se elige según lo que se quiere lograr en el lector.",
+        "En un mixto, la respuesta puede estar en cualquiera de las dos partes."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s2",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 2,
+    "topic": "Información explícita",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Localizar datos escritos directamente.",
+      "strategy": "Busca palabras clave y confirma que la alternativa no añada información.",
+      "keys": [
+        "La respuesta aparece en el texto",
+        "Puede estar parafraseada",
+        "No exige suponer",
+        "Verifica sujeto, tiempo y cantidad"
+      ]
+    },
+    "detailed": {
+      "gancho": "La pregunta dice «según el texto, ¿a qué hora inicia la venta?». No hay que razonar: hay que encontrar el dato. Y aun así muchos fallan.",
+      "idea": "Una pregunta de información explícita se responde LOCALIZANDO el dato en el texto, sin interpretarlo ni deducirlo.",
+      "ejemplo": {
+        "enunciado": "El aviso dice: «Recepción: 5:00 a 7:30 · Venta al público: 8:00 a 14:00». ¿A qué hora inicia la venta?",
+        "pasos": [
+          [
+            "Identifica la palabra clave",
+            "La pregunta dice «venta», no «recepción»."
+          ],
+          [
+            "Ubica esa línea",
+            "«Venta al público: 8:00 a 14:00»."
+          ],
+          [
+            "Lee el dato pedido",
+            "Inicia a las 8:00."
+          ]
+        ],
+        "respuesta": "8:00"
+      },
+      "error": {
+        "mal": "Responder 7:30 porque es el horario que aparece justo antes.",
+        "porque": "7:30 es el FIN de la recepción de productos. Las alternativas se construyen con datos verdaderos del texto pero que responden otra pregunta.",
+        "bien": "Subraya en la pregunta el dato exacto que te piden y búscalo con esa palabra."
+      },
+      "cierre": [
+        "Si el dato está escrito, no lo deduzcas: búscalo.",
+        "Los distractores suelen ser otros datos reales del mismo texto.",
+        "Vuelve siempre al texto: no confíes en tu memoria de la primera lectura."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s3",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 3,
+    "topic": "Integración de información",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Unir datos presentes en distintas partes del texto.",
+      "strategy": "Marca las dos zonas relevantes y formula la relación antes de mirar opciones.",
+      "keys": [
+        "Integra sin inventar",
+        "Relaciona párrafos o formatos",
+        "Mantén el referente",
+        "Distingue dato central de ejemplo"
+      ]
+    },
+    "detailed": {
+      "gancho": "A veces la respuesta no está en ningún párrafo por separado, sino en unir dos. Esas son las preguntas que más se fallan.",
+      "idea": "Integrar información es COMBINAR datos de distintas partes del texto para construir una respuesta que ninguna parte da por sí sola.",
+      "ejemplo": {
+        "enunciado": "Un texto dice que las comunidades seleccionaron papas resistentes (párrafo 1) y que las variedades uniformes enfermaron todas juntas (párrafo 2). ¿Por qué esa diversidad es valiosa hoy?",
+        "pasos": [
+          [
+            "Toma el dato 1",
+            "Las comunidades conservaron variedades RESISTENTES."
+          ],
+          [
+            "Toma el dato 2",
+            "Lo uniforme es VULNERABLE a una misma enfermedad."
+          ],
+          [
+            "Une",
+            "Esa diversidad guarda justamente los rasgos de resistencia que a lo uniforme le faltan."
+          ]
+        ],
+        "respuesta": "Porque conserva rasgos de resistencia que las variedades uniformes perdieron."
+      },
+      "error": {
+        "mal": "Elegir una alternativa que solo repite el primer párrafo.",
+        "porque": "Es verdadera pero PARCIAL: no responde la pregunta, que exige relacionar. En integración, lo verdadero no basta: tiene que ser completo.",
+        "bien": "Si la respuesta te parece «demasiado fácil», revisa si te falta unir otro dato."
+      },
+      "cierre": [
+        "Estas preguntas suelen decir «de acuerdo con el texto en su conjunto».",
+        "Marca con lápiz los párrafos que necesitaste para responder.",
+        "Una alternativa parcialmente verdadera sigue siendo incorrecta."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s4",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 4,
+    "topic": "Tema y subtemas",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Identificar de qué trata el texto y cada sección.",
+      "strategy": "Formula el tema como una frase nominal amplia pero precisa.",
+      "keys": [
+        "Tema: asunto general",
+        "Subtema: aspecto parcial",
+        "No incluye una opinión",
+        "Debe cubrir todo el texto"
+      ]
+    },
+    "detailed": {
+      "gancho": "El tema es «de qué trata». El subtema es cada aspecto en que ese tema se despliega. Confundirlos hace elegir una alternativa demasiado amplia o demasiado corta.",
+      "idea": "El TEMA se enuncia como frase nominal y abarca TODO el texto. Un SUBTEMA desarrolla solo una parte.",
+      "ejemplo": {
+        "enunciado": "Texto sobre la papa nativa: su origen campesino, la vulnerabilidad de lo uniforme y su uso actual. ¿Cuál es el tema?",
+        "pasos": [
+          [
+            "Descarta lo muy amplio",
+            "«La agricultura mundial» excede el texto."
+          ],
+          [
+            "Descarta lo muy estrecho",
+            "«El clima altoandino» es solo un dato del primer párrafo."
+          ],
+          [
+            "Elige lo que cubre todo",
+            "«El valor de la diversidad de la papa nativa peruana»."
+          ]
+        ],
+        "respuesta": "El valor de la diversidad de la papa nativa peruana"
+      },
+      "error": {
+        "mal": "Elegir el asunto del párrafo que más te llamó la atención.",
+        "porque": "Ese suele ser un subtema. El tema tiene que cubrir el texto COMPLETO, del primer párrafo al último.",
+        "bien": "Prueba tu candidato: ¿todos los párrafos hablan de eso? Si uno no, es subtema."
+      },
+      "cierre": [
+        "El tema es una frase nominal, sin verbo conjugado.",
+        "Muy amplio o muy estrecho: ambos son errores.",
+        "Los subtemas suelen coincidir con los párrafos."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s5",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 5,
+    "topic": "Idea principal",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Reconocer la afirmación central que organiza el texto.",
+      "strategy": "Combina tema y lo más importante que el autor afirma sobre él.",
+      "keys": [
+        "Es una oración completa",
+        "Abarca los párrafos",
+        "No es un detalle",
+        "Puede estar implícita"
+      ]
+    },
+    "detailed": {
+      "gancho": "El tema dice de qué se habla; la idea principal dice QUÉ SE AFIRMA sobre eso. Por eso la idea principal es una oración completa.",
+      "idea": "La IDEA PRINCIPAL es la afirmación central que el resto del texto sostiene con ejemplos, datos y explicaciones.",
+      "ejemplo": {
+        "enunciado": "Texto: Elena distribuyó su estudio y rindió mejor que Marco, aunque ambos sintieron dominar el tema. Cierre: la familiaridad de releer no equivale a recuperar lo aprendido.",
+        "pasos": [
+          [
+            "Ubica lo que se afirma",
+            "No se describe a dos personas: se sostiene una tesis sobre el estudio."
+          ],
+          [
+            "Busca lo que abarca todo",
+            "Sentir familiaridad ≠ poder recuperar y aplicar."
+          ],
+          [
+            "Comprueba",
+            "Todo el texto (el contraste, el resultado, el cierre) sirve a esa afirmación."
+          ]
+        ],
+        "respuesta": "Sentir familiaridad con un contenido no equivale a poder recuperarlo y aplicarlo."
+      },
+      "error": {
+        "mal": "Elegir un dato verdadero como «Elena estudió en cuatro sesiones».",
+        "porque": "Es cierto, pero es un dato de APOYO. La idea principal es aquello que los datos sirven para demostrar.",
+        "bien": "Pregúntate: ¿esta oración necesita del resto del texto, o el resto del texto la sostiene a ella?"
+      },
+      "cierre": [
+        "La idea principal es oración completa: sujeto y predicado.",
+        "Puede estar al inicio, al final o repartida.",
+        "Si tu candidata no abarca todo el texto, es una idea secundaria."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s6",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 6,
+    "topic": "Título adecuado",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Elegir un título que sintetice el contenido.",
+      "strategy": "Descarta títulos demasiado amplios, estrechos o llamativos sin sustento.",
+      "keys": [
+        "Condensa tema e idea principal",
+        "Es breve y preciso",
+        "No se limita a un ejemplo",
+        "Respeta el enfoque del autor"
+      ]
+    },
+    "detailed": {
+      "gancho": "Un buen título no dice de qué trata el texto: adelanta lo que el texto sostiene. Por eso «La historia de Elena y Marco» es un mal título.",
+      "idea": "El TÍTULO condensa la idea principal en pocas palabras. Debe ser breve, abarcador y fiel a lo que el texto afirma.",
+      "ejemplo": {
+        "enunciado": "Texto sobre estudiar distribuido frente a releer la noche anterior. ¿Qué título es mejor?",
+        "pasos": [
+          [
+            "Descarta lo que contradice",
+            "«Cuatro horas bastan para aprender»: el texto dice lo contrario."
+          ],
+          [
+            "Descarta lo que solo nombra",
+            "«La historia de Elena y Marco»: dice el asunto, no la idea."
+          ],
+          [
+            "Elige lo que condensa",
+            "«Sentir que sabemos no es lo mismo que saber»."
+          ]
+        ],
+        "respuesta": "Sentir que sabemos no es lo mismo que saber"
+      },
+      "error": {
+        "mal": "Elegir el título más llamativo aunque exagere.",
+        "porque": "Un título que afirma más de lo que el texto sostiene es infiel, por atractivo que suene.",
+        "bien": "Comprueba que tu título pueda defenderse con el texto en la mano."
+      },
+      "cierre": [
+        "Título ≠ resumen: no incluye todos los datos.",
+        "Debe cubrir el texto completo, no un párrafo.",
+        "Si nombra solo a los personajes, le falta la idea."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s7",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 7,
+    "topic": "Propósito comunicativo",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Deducir qué busca lograr el autor.",
+      "strategy": "Relaciona verbo de propósito, tipo de texto y efecto esperado.",
+      "keys": [
+        "Informar presenta datos",
+        "Explicar aclara relaciones",
+        "Convencer defiende una postura",
+        "Instruir indica acciones"
+      ]
+    },
+    "detailed": {
+      "gancho": "«Verifique la tasa antes de contratar» y «La tasa promedio fue 12 %» hablan del mismo tema, pero el primero te aconseja y el segundo te informa.",
+      "idea": "El PROPÓSITO es para qué escribió el autor: informar, persuadir, narrar, instruir o entretener. Las marcas del lenguaje lo delatan.",
+      "ejemplo": {
+        "enunciado": "Un texto usa «conviene que», «lo razonable es» y responde objeciones. ¿Cuál es su propósito?",
+        "pasos": [
+          [
+            "Busca marcas de valoración",
+            "«Conviene», «lo razonable»: el autor evalúa, no solo describe."
+          ],
+          [
+            "Observa la estructura",
+            "Presenta la postura contraria y la refuta."
+          ],
+          [
+            "Concluye",
+            "Busca que el lector adopte su posición: es persuadir."
+          ]
+        ],
+        "respuesta": "Persuadir al lector de adoptar una postura"
+      },
+      "error": {
+        "mal": "Confundir el TEMA con el propósito.",
+        "porque": "Dos textos sobre celulares en el aula pueden tener propósitos opuestos: uno informa sobre su uso y otro convence de regularlo.",
+        "bien": "Fíjate en los verbos: imperativos → instruir; valorativos → persuadir; neutros → informar."
+      },
+      "cierre": [
+        "Imperativos («verifique», «agregue») señalan instrucción.",
+        "Datos sin valoración señalan exposición.",
+        "El propósito puede revelarse recién en el cierre."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s8",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 8,
+    "topic": "Conclusiones",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Derivar una afirmación respaldada por el conjunto del texto.",
+      "strategy": "Exige que la conclusión sea necesaria o muy probable según las ideas dadas.",
+      "keys": [
+        "Resume una consecuencia",
+        "No contradice el texto",
+        "No introduce datos externos",
+        "Puede integrar varias premisas"
+      ]
+    },
+    "detailed": {
+      "gancho": "Concluir no es opinar. Una conclusión válida se sostiene con lo que el texto DICE, aunque a ti te parezca otra cosa.",
+      "idea": "Una conclusión se DERIVA de lo afirmado. Si va más allá de lo que el texto autoriza, es una generalización indebida.",
+      "ejemplo": {
+        "enunciado": "Un texto defiende regular el celular en el aula, no prohibirlo. ¿Qué NO se puede concluir?",
+        "pasos": [
+          [
+            "Revisa el alcance",
+            "El texto habla del CELULAR EN EL AULA."
+          ],
+          [
+            "Detecta el salto",
+            "«Toda prohibición escolar es inútil» abarca cualquier prohibición y cualquier ámbito."
+          ],
+          [
+            "Descarta",
+            "El texto nunca discutió las demás prohibiciones."
+          ]
+        ],
+        "respuesta": "No se puede concluir que toda prohibición escolar sea inútil."
+      },
+      "error": {
+        "mal": "Aceptar conclusiones que «suenan lógicas» pero exceden el texto.",
+        "porque": "Palabras como «siempre», «todos» o «nunca» amplían el alcance más allá de lo afirmado. Ese salto es el error más caro del examen.",
+        "bien": "Desconfía de los absolutos. Pregúntate: ¿el texto llegó hasta ahí?"
+      },
+      "cierre": [
+        "Una conclusión válida no agrega información nueva.",
+        "Cuidado con «siempre», «todos», «ninguno», «nunca».",
+        "Lo que tú sabes del tema no cuenta: solo el texto."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s9",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 9,
+    "topic": "Relaciones de causa y efecto",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Reconocer por qué ocurre algo y qué produce.",
+      "strategy": "Ubica conectores y comprueba la dirección de la relación.",
+      "keys": [
+        "Causa responde por qué",
+        "Efecto responde qué ocurrió",
+        "Correlación no siempre es causa",
+        "Los conectores pueden estar implícitos"
+      ]
+    },
+    "detailed": {
+      "gancho": "Que dos hechos ocurran seguidos no significa que uno cause al otro. El examen construye distractores justamente con esa confusión.",
+      "idea": "La CAUSA produce; el EFECTO resulta. Se detectan con conectores como «porque», «debido a», «por eso», «en consecuencia».",
+      "ejemplo": {
+        "enunciado": "El texto dice que antes las brigadas llegaban tarde y las neumonías se multiplicaban. ¿Qué relación hay?",
+        "pasos": [
+          [
+            "Ordena los hechos",
+            "Primero: la ayuda llega tarde. Después: aumentan las neumonías."
+          ],
+          [
+            "Busca el vínculo",
+            "El texto presenta el segundo como consecuencia del primero."
+          ],
+          [
+            "Nómbralo",
+            "Es una relación de causa y efecto."
+          ]
+        ],
+        "respuesta": "Causa: llegar tarde · Efecto: más neumonías"
+      },
+      "error": {
+        "mal": "Tomar cualquier hecho anterior como causa del siguiente.",
+        "porque": "La sucesión temporal no prueba causalidad. Que llueva después de que laves el auto no significa que tú provocaste la lluvia.",
+        "bien": "Busca que el texto EXPRESE el vínculo, no solo que mencione los hechos en orden."
+      },
+      "cierre": [
+        "Conectores causales: porque, ya que, debido a, puesto que.",
+        "Conectores consecutivos: por eso, en consecuencia, por lo tanto.",
+        "Una causa puede tener varios efectos y viceversa."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s10",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 10,
+    "topic": "Problema y solución",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Vincular una dificultad con la respuesta propuesta.",
+      "strategy": "Separa diagnóstico, consecuencias y medida de solución.",
+      "keys": [
+        "Problema: situación negativa",
+        "Solución: acción para resolver",
+        "Evalúa si la medida ataca la causa",
+        "No confundas solución con resultado"
+      ]
+    },
+    "detailed": {
+      "gancho": "Muchos textos siguen un plan simple: aquí está el problema, esto se hizo, esto todavía falta. Reconocerlo te ordena la lectura entera.",
+      "idea": "En la estructura PROBLEMA-SOLUCIÓN el texto plantea una dificultad y expone qué se hizo o qué debería hacerse.",
+      "ejemplo": {
+        "enunciado": "Texto sobre el friaje: antes se desconocía su origen (problema), los satélites permitieron anticiparlo (solución), pero los caminos se vuelven intransitables (problema pendiente).",
+        "pasos": [
+          [
+            "Ubica el problema inicial",
+            "No se conocía el origen ni se podía anticipar."
+          ],
+          [
+            "Ubica la solución",
+            "Los registros satelitales permitieron el aviso anticipado."
+          ],
+          [
+            "Detecta lo pendiente",
+            "La logística: el aviso llega, pero la ayuda no."
+          ]
+        ],
+        "respuesta": "Problema resuelto: el pronóstico · Problema pendiente: el acceso físico"
+      },
+      "error": {
+        "mal": "Confundir el problema ya resuelto con el que sigue abierto.",
+        "porque": "El texto separa ambos con cuidado. Si respondes «falta pronóstico», contradices lo que el texto afirma que ya se logró.",
+        "bien": "Anota al margen: ¿esto ya se resolvió o sigue pendiente?"
+      },
+      "cierre": [
+        "Una solución puede resolver una parte y dejar otra abierta.",
+        "La solución adecuada debe atacar la causa real del problema.",
+        "Busca marcas como «el problema que persiste» o «sin embargo»."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s11",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 11,
+    "topic": "Semejanzas y diferencias",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Comparar información de uno o más textos.",
+      "strategy": "Define el mismo criterio de comparación para ambos elementos.",
+      "keys": [
+        "Semejanza comparte rasgo",
+        "Diferencia contrasta rasgo",
+        "Compara aspectos equivalentes",
+        "Puede requerir dos fuentes"
+      ]
+    },
+    "detailed": {
+      "gancho": "Cuando un texto compara dos casos, la pregunta casi siempre apunta a lo que los distingue. Pero primero hay que ver en qué se parecen.",
+      "idea": "Comparar exige identificar el criterio: en qué aspecto se parecen y en cuál se diferencian los elementos.",
+      "ejemplo": {
+        "enunciado": "Dos distritos con presupuestos iguales: uno usó publicidad y contenedores; el otro, capacitación vecinal. Resultados: 70 % y 15 % de material contaminado.",
+        "pasos": [
+          [
+            "Semejanza",
+            "Presupuesto casi idéntico y ambos aumentaron la cantidad recogida."
+          ],
+          [
+            "Diferencia",
+            "El tipo de intervención: difusión masiva frente a explicación directa."
+          ],
+          [
+            "Resultado",
+            "La calidad del material fue muy distinta."
+          ]
+        ],
+        "respuesta": "Se parecen en presupuesto y volumen; difieren en la estrategia y en la calidad lograda."
+      },
+      "error": {
+        "mal": "Nombrar como semejanza algo que en realidad es la diferencia.",
+        "porque": "Las alternativas mezclan ambas listas a propósito. Leer rápido lleva a marcar un contraste creyendo que es un parecido.",
+        "bien": "Haz dos columnas mentales: «igual» y «distinto», y ubica cada dato."
+      },
+      "cierre": [
+        "Mantener constante una variable permite aislar la otra.",
+        "Comparar exige un criterio común, no cualquier par de datos.",
+        "Un texto puede comparar para explicar, no para premiar a uno."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s12",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 12,
+    "topic": "Inferencias",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Recuperar información sugerida pero no escrita literalmente.",
+      "strategy": "Une pistas textuales y elige la conclusión con menor salto lógico.",
+      "keys": [
+        "Se apoya en indicios",
+        "No es opinión personal",
+        "Debe ser compatible",
+        "La mejor inferencia requiere menos supuestos"
+      ]
+    },
+    "detailed": {
+      "gancho": "Inferir es leer lo que el texto sostiene sin decirlo con todas sus letras. No es adivinar ni opinar: es deducir con evidencia.",
+      "idea": "Una INFERENCIA válida se apoya en datos del texto. Si necesitas información que el texto no da, no es inferencia: es invención.",
+      "ejemplo": {
+        "enunciado": "San Pedro tuvo MÁS contenedores y 70 % de material contaminado; Santa Rosa, menos contenedores y solo 15 %. ¿Qué se infiere?",
+        "pasos": [
+          [
+            "Reúne los datos",
+            "Más contenedores no dio mejor resultado."
+          ],
+          [
+            "Deduce",
+            "Instalar contenedores, por sí solo, no asegura que la gente separe bien."
+          ],
+          [
+            "Verifica",
+            "El texto no lo dice literalmente, pero sus datos lo sostienen."
+          ]
+        ],
+        "respuesta": "Los contenedores por sí solos no garantizan una separación correcta."
+      },
+      "error": {
+        "mal": "Inferir cosas que suenan razonables pero no tienen respaldo.",
+        "porque": "«Los vecinos de San Pedro son descuidados» puede parecer lógico, pero el texto nunca da información sobre las personas.",
+        "bien": "Para cada inferencia, señala con el dedo el dato del texto que la sostiene."
+      },
+      "cierre": [
+        "Inferir ≠ opinar ≠ adivinar.",
+        "Toda inferencia debe poder justificarse con una parte del texto.",
+        "Si dudas entre dos, elige la que exija menos supuestos."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s13",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 13,
+    "topic": "Metáfora, ironía y sentido figurado",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Interpretar expresiones no literales según el contexto.",
+      "strategy": "Sustituye la expresión por su sentido contextual y comprueba la coherencia.",
+      "keys": [
+        "Metáfora traslada significado",
+        "Ironía comunica más de lo literal",
+        "El contexto decide el sentido",
+        "Evita interpretar palabra por palabra"
+      ]
+    },
+    "detailed": {
+      "gancho": "«Las paredes seguían repitiendo, tercas, los mismos crujidos». Las paredes no son tercas: eso es lenguaje figurado, y leerlo literal arruina el sentido.",
+      "idea": "El sentido FIGURADO no dice lo que las palabras significan literalmente: sugiere, compara o atribuye cualidades para transmitir una emoción.",
+      "ejemplo": {
+        "enunciado": "«Una taza vacía que nadie se atrevió a mover». ¿Qué sugiere?",
+        "pasos": [
+          [
+            "Lectura literal",
+            "Hay una taza sobre la mesa. Eso es lo que dice."
+          ],
+          [
+            "Busca el detalle raro",
+            "«Nadie se ATREVIÓ»: mover una taza no requiere valor."
+          ],
+          [
+            "Interpreta",
+            "La taza representa la presencia de la abuela; moverla sería borrar su huella."
+          ]
+        ],
+        "respuesta": "Sugiere que la ausencia sigue presente y nadie quiere alterarla."
+      },
+      "error": {
+        "mal": "Explicar la figura de forma literal: «la taza estaba rota».",
+        "porque": "Lo literal no explica por qué el autor eligió esas palabras. Si tu lectura no aporta emoción ni sentido, probablemente perdiste la figura.",
+        "bien": "Cuando algo suene extraño si se toma al pie de la letra, es señal de lenguaje figurado."
+      },
+      "cierre": [
+        "Metáfora: identifica sin nexo («sus cabellos son oro»).",
+        "Símil: compara con nexo («como el oro»).",
+        "Personificación: da rasgos humanos a lo no humano."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s14",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 14,
+    "topic": "Coherencia y conectores",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Reconocer relaciones lógicas entre ideas.",
+      "strategy": "Nombra la relación antes de elegir el conector.",
+      "keys": [
+        "Adición suma ideas",
+        "Contraste opone",
+        "Causa explica origen",
+        "Consecuencia presenta resultado"
+      ]
+    },
+    "detailed": {
+      "gancho": "Cambia «en consecuencia» por «sin embargo» en una oración y el texto deja de tener sentido. Los conectores no son adorno: son la lógica del texto.",
+      "idea": "Cada conector expresa una relación específica: oposición, causa, consecuencia, adición o reformulación. Debe coincidir con la relación real entre las ideas.",
+      "ejemplo": {
+        "enunciado": "«El proyecto tenía presupuesto y personal; ______, no se ejecutó a tiempo.»",
+        "pasos": [
+          [
+            "Analiza la primera parte",
+            "Condiciones FAVORABLES."
+          ],
+          [
+            "Analiza la segunda",
+            "Resultado NEGATIVO."
+          ],
+          [
+            "Elige la relación",
+            "Hay oposición → conector adversativo: «sin embargo»."
+          ]
+        ],
+        "respuesta": "sin embargo"
+      },
+      "error": {
+        "mal": "Elegir «por lo tanto» porque suena formal.",
+        "porque": "«Por lo tanto» expresa consecuencia, y tener presupuesto no CAUSA el retraso: lo contradice. El conector debe reflejar la relación lógica real.",
+        "bien": "Antes de elegir, pregúntate: ¿la segunda idea se opone, se sigue o se suma a la primera?"
+      },
+      "cierre": [
+        "Oposición: sin embargo, pero, no obstante, aunque.",
+        "Consecuencia: por lo tanto, en consecuencia, por eso.",
+        "Reformulación: es decir, en otras palabras."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s15",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 15,
+    "topic": "Referentes textuales",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Identificar a qué palabra o idea remite una expresión.",
+      "strategy": "Sustituye el referente en la oración y verifica género, número y sentido.",
+      "keys": [
+        "Pronombres evitan repeticiones",
+        "Puede referir una idea completa",
+        "Busca el antecedente compatible",
+        "La cercanía ayuda, pero no decide sola"
+      ]
+    },
+    "detailed": {
+      "gancho": "«Esta constatación llevó a una decisión». ¿Cuál constatación? Si no lo ubicas, pierdes el hilo y la pregunta.",
+      "idea": "Los REFERENTES (pronombres, demostrativos) reemplazan algo ya mencionado para no repetirlo. Hay que identificar a qué remiten.",
+      "ejemplo": {
+        "enunciado": "El texto concluye que el aumento se debía al horario. Luego dice: «Esta constatación llevó a una decisión». ¿A qué remite «esta constatación»?",
+        "pasos": [
+          [
+            "Ubica el referente",
+            "Está en la oración inmediatamente anterior."
+          ],
+          [
+            "Descarta lo cercano pero falso",
+            "No remite al «triplicado de usuarios», que es un dato previo."
+          ],
+          [
+            "Confirma",
+            "Remite a la comprobación de que el aumento se explicaba por el horario."
+          ]
+        ],
+        "respuesta": "A la comprobación de que el aumento se debía a la disponibilidad de horario"
+      },
+      "error": {
+        "mal": "Asumir que el referente es siempre lo más cercano.",
+        "porque": "A veces remite a toda una idea desarrollada antes, no al último sustantivo escrito.",
+        "bien": "Reemplaza mentalmente el pronombre por tu candidato y relee: ¿la oración sigue teniendo sentido?"
+      },
+      "cierre": [
+        "Referentes: él, ella, esto, eso, aquel, dicho, tal.",
+        "Pueden remitir a una palabra o a una idea completa.",
+        "Sin referentes claros, el texto pierde cohesión."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s16",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 16,
+    "topic": "Textos expositivos",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Comprender explicaciones organizadas sobre un tema.",
+      "strategy": "Reconoce definición, clasificación, causa o comparación.",
+      "keys": [
+        "Predomina la explicación",
+        "Usa información verificable",
+        "Organiza conceptos",
+        "Puede incluir ejemplos"
+      ]
+    },
+    "detailed": {
+      "gancho": "Un texto expositivo te explica cómo funciona algo. No te pide que estés de acuerdo: te informa.",
+      "idea": "El texto EXPOSITIVO presenta información de forma objetiva y organizada, sin defender una postura personal.",
+      "ejemplo": {
+        "enunciado": "Un texto explica cómo surge la resistencia bacteriana y qué efectos tiene. ¿Qué tipo es?",
+        "pasos": [
+          [
+            "Busca marcas de opinión",
+            "No hay «conviene», «debe» ni «es mejor»."
+          ],
+          [
+            "Observa la organización",
+            "Presenta causa y consecuencia con datos."
+          ],
+          [
+            "Concluye",
+            "Es expositivo: explica sin persuadir."
+          ]
+        ],
+        "respuesta": "Texto expositivo"
+      },
+      "error": {
+        "mal": "Llamar argumentativo a todo texto sobre un tema polémico.",
+        "porque": "El tema puede ser polémico y el tratamiento, neutral. Lo que define es si el autor toma partido, no de qué habla.",
+        "bien": "Busca verbos de valoración. Si no los hay, probablemente sea exposición."
+      },
+      "cierre": [
+        "Estructuras típicas: causa-efecto, problema-solución, comparación.",
+        "Suele apoyarse en datos y fuentes.",
+        "Su finalidad es que entiendas, no que opines."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s17",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 17,
+    "topic": "Textos argumentativos",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Distinguir tesis, razones y evidencias.",
+      "strategy": "Ubica la postura y pregunta qué razones intentan sostenerla.",
+      "keys": [
+        "Tesis: postura central",
+        "Argumento: razón que apoya",
+        "Evidencia: dato verificable",
+        "Contraargumento: objeción respondida"
+      ]
+    },
+    "detailed": {
+      "gancho": "Un texto argumentativo quiere convencerte. Para eso enuncia una tesis, la respalda y responde a quien piensa distinto.",
+      "idea": "La TESIS es la postura defendida; los ARGUMENTOS son las razones que la sostienen. Un buen texto también refuta las objeciones.",
+      "ejemplo": {
+        "enunciado": "Texto: «Conviene conservar la enseñanza en lengua originaria… Se objeta que retrasa el castellano. La evidencia indica lo contrario…»",
+        "pasos": [
+          [
+            "Ubica la tesis",
+            "Primera línea: conservar la enseñanza en lengua originaria."
+          ],
+          [
+            "Ubica el argumento",
+            "Los niños consolidan la decodificación y la transfieren."
+          ],
+          [
+            "Ubica la refutación",
+            "«Se objeta que…» seguido de «la evidencia indica lo contrario»."
+          ]
+        ],
+        "respuesta": "Tesis + argumento + objeción refutada"
+      },
+      "error": {
+        "mal": "Confundir un argumento con la tesis.",
+        "porque": "El argumento SOSTIENE la tesis; no es lo defendido sino la razón para defenderlo. Si eliges un argumento, respondes a medias.",
+        "bien": "Pregúntate: ¿qué quiere que yo acepte? Eso es la tesis."
+      },
+      "cierre": [
+        "La tesis puede ir al inicio, al final o en ambos.",
+        "Refutar objeciones fortalece la argumentación.",
+        "Un texto sin razones es opinión, no argumentación."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s18",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 18,
+    "topic": "Textos informativos",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Evaluar información sobre hechos y actualidad.",
+      "strategy": "Diferencia dato, explicación y valoración.",
+      "keys": [
+        "Responde preguntas básicas del hecho",
+        "La fuente importa",
+        "Fecha y contexto cambian la lectura",
+        "Un titular no reemplaza el contenido"
+      ]
+    },
+    "detailed": {
+      "gancho": "«Se registraron 34 casos» es un dato. «Es una amenaza grave» es una valoración. Distinguirlos es clave para evaluar un texto.",
+      "idea": "Un DATO es verificable y no depende de quién lo diga. Una VALORACIÓN implica un juicio o una jerarquía.",
+      "ejemplo": {
+        "enunciado": "¿Cuál es dato y cuál valoración? (a) «Hoy requieren combinaciones más costosas». (b) «Es una de las principales amenazas del siglo».",
+        "pasos": [
+          [
+            "Analiza (a)",
+            "Se puede comprobar comparando tratamientos: es DATO."
+          ],
+          [
+            "Analiza (b)",
+            "«Principales» supone un ranking, un juicio de importancia: es VALORACIÓN."
+          ],
+          [
+            "Nota",
+            "Que una valoración provenga de la OMS no la convierte en dato."
+          ]
+        ],
+        "respuesta": "(a) dato · (b) valoración"
+      },
+      "error": {
+        "mal": "Tomar por dato todo lo que dice una institución prestigiosa.",
+        "porque": "La fuente da credibilidad, pero no cambia la naturaleza del enunciado. Una jerarquización sigue siendo una evaluación.",
+        "bien": "Pregúntate: ¿esto se puede medir o comprobar? Si necesita un criterio de valor, es valoración."
+      },
+      "cierre": [
+        "Los textos informativos combinan datos y algunas valoraciones.",
+        "Citar la fuente aumenta la credibilidad del dato.",
+        "Adjetivos como «grave», «principal» o «excelente» suelen marcar valoración."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s19",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 19,
+    "topic": "Textos instructivos",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Interpretar secuencias de acciones y condiciones.",
+      "strategy": "Ordena los pasos y detecta requisitos previos.",
+      "keys": [
+        "Usa verbos de acción",
+        "El orden puede ser obligatorio",
+        "Incluye materiales o condiciones",
+        "Una omisión puede cambiar el resultado"
+      ]
+    },
+    "detailed": {
+      "gancho": "Una receta médica mal leída puede ser peligrosa. Por eso los textos instructivos usan pasos numerados, verbos en imperativo y advertencias.",
+      "idea": "El texto INSTRUCTIVO guía una acción. Sus marcas son el imperativo, la secuencia ordenada y las advertencias sobre lo crítico.",
+      "ejemplo": {
+        "enunciado": "Suero casero: «Hierva el agua… Agregue el azúcar… No aumente la sal: una concentración mayor agrava la deshidratación».",
+        "pasos": [
+          [
+            "Identifica los verbos",
+            "«Hierva», «agregue», «revuelva»: imperativo."
+          ],
+          [
+            "Observa el orden",
+            "Pasos numerados que deben seguirse en secuencia."
+          ],
+          [
+            "Nota la advertencia",
+            "Explica POR QUÉ no aumentar la sal, no solo lo prohíbe."
+          ]
+        ],
+        "respuesta": "Texto instructivo: imperativo + secuencia + advertencia justificada"
+      },
+      "error": {
+        "mal": "Saltarse las advertencias por considerarlas secundarias.",
+        "porque": "En los instructivos la advertencia suele contener el punto crítico, y las preguntas de examen apuntan justamente ahí.",
+        "bien": "Lee las advertencias con la misma atención que los pasos."
+      },
+      "cierre": [
+        "Verbos en imperativo o infinitivo: hierva, agregar.",
+        "El orden de los pasos importa y no puede alterarse.",
+        "Una buena instrucción explica el motivo de los límites."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s20",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 20,
+    "topic": "Textos narrativos",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Comprender acciones, personajes, tiempo y conflicto.",
+      "strategy": "Reconstruye la secuencia y distingue narrador de autor.",
+      "keys": [
+        "Narrador cuenta los hechos",
+        "Personaje actúa",
+        "Conflicto organiza la trama",
+        "El orden narrativo puede alterar la cronología"
+      ]
+    },
+    "detailed": {
+      "gancho": "En un relato importa quién cuenta. No es lo mismo «entré a la casa» que «él entró a la casa»: cambia todo lo que puedes saber.",
+      "idea": "El texto NARRATIVO relata hechos en un tiempo y un espacio, contados por un narrador que puede participar o no.",
+      "ejemplo": {
+        "enunciado": "«Aquella tarde entré con la llave que ella me había dejado… Comprendí que había venido a despedirme.» ¿Qué narrador es?",
+        "pasos": [
+          [
+            "Observa las formas verbales",
+            "«Entré», «comprendí»: primera persona."
+          ],
+          [
+            "Observa el acceso",
+            "Conoce sus propios pensamientos, no los de otros."
+          ],
+          [
+            "Concluye",
+            "Es un narrador protagonista."
+          ]
+        ],
+        "respuesta": "Narrador protagonista en primera persona"
+      },
+      "error": {
+        "mal": "Llamar omnisciente a cualquier narrador que exprese sentimientos.",
+        "porque": "El omnisciente conoce la interioridad de TODOS los personajes y habla en tercera persona. Aquí solo accedemos a quien narra.",
+        "bien": "Mira la persona gramatical y de cuántos personajes conoce los pensamientos."
+      },
+      "cierre": [
+        "Elementos: narrador, personajes, espacio, tiempo, acciones.",
+        "El desenlace puede revelar el sentido de todo el relato.",
+        "Un salto al pasado aporta información que explica el presente."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s21",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 21,
+    "topic": "Textos con tablas y gráficos",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Integrar información verbal y visual.",
+      "strategy": "Lee título, leyenda, ejes, unidades y fuente antes de comparar datos.",
+      "keys": [
+        "La escala puede engañar",
+        "Distingue valor de porcentaje",
+        "Integra gráfico y párrafo",
+        "No extrapoles sin evidencia"
+      ]
+    },
+    "detailed": {
+      "gancho": "Una tabla parece fácil hasta que la pregunta compara dos valores o pide lo que la tabla NO puede demostrar.",
+      "idea": "En tablas y gráficos hay que leer primero los rótulos y las unidades, y luego comparar. Un gráfico muestra CUÁNTO, no POR QUÉ.",
+      "ejemplo": {
+        "enunciado": "Casos por mes: Enero 12, Febrero 18, Marzo 34, Abril 9. ¿Qué se puede afirmar?",
+        "pasos": [
+          [
+            "Observa la tendencia",
+            "Sube de enero a marzo y cae en abril."
+          ],
+          [
+            "Compara si lo piden",
+            "Marzo supera a abril en 34 − 9 = 25 casos."
+          ],
+          [
+            "Cuidado con las causas",
+            "La tabla NO dice por qué bajó en abril."
+          ]
+        ],
+        "respuesta": "Creció hasta marzo y luego descendió."
+      },
+      "error": {
+        "mal": "Atribuir una causa a partir de los números.",
+        "porque": "Los datos muestran variación, no explicación. Decir «bajó porque se usó el suero» es una inferencia que la tabla no sostiene.",
+        "bien": "Separa lo que el gráfico MUESTRA de lo que tú SUPONES."
+      },
+      "cierre": [
+        "Lee siempre los rótulos de los ejes y las unidades.",
+        "Fíjate primero en la tendencia general.",
+        "Correlación no es causalidad."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s22",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 22,
+    "topic": "Validez de argumentos",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Evaluar si las razones sostienen una conclusión.",
+      "strategy": "Comprueba relevancia, suficiencia y ausencia de contradicciones.",
+      "keys": [
+        "Una opinión no es evidencia",
+        "La muestra debe representar",
+        "Evita generalizaciones apresuradas",
+        "La conclusión debe seguir de las premisas"
+      ]
+    },
+    "detailed": {
+      "gancho": "Un argumento puede sonar convincente y ser inválido. Evaluar no es estar de acuerdo: es revisar si las razones sostienen la conclusión.",
+      "idea": "Un argumento es VÁLIDO cuando sus razones realmente respaldan la conclusión y la evidencia es pertinente.",
+      "ejemplo": {
+        "enunciado": "Un instituto compara dos encuestas: una en línea a 200 personas y otra en papel a 48 del turno mañana. Concluye que el estacionamiento causó el aumento.",
+        "pasos": [
+          [
+            "Revisa la evidencia",
+            "Son dos muestras obtenidas de forma distinta."
+          ],
+          [
+            "Busca explicaciones alternativas",
+            "El clima también pudo influir."
+          ],
+          [
+            "Evalúa",
+            "La conclusión no está bien sostenida: los grupos no son comparables."
+          ]
+        ],
+        "respuesta": "El argumento es débil porque compara grupos no comparables."
+      },
+      "error": {
+        "mal": "Evaluar el argumento según si coincide con tu opinión.",
+        "porque": "Un argumento con el que estás de acuerdo puede estar mal sostenido, y uno que no compartes puede ser sólido. Se evalúa la estructura, no la conclusión.",
+        "bien": "Pregúntate: ¿qué haría falta para que esta conclusión fuera segura?"
+      },
+      "cierre": [
+        "Para debilitar un argumento, ataca su evidencia principal.",
+        "Una explicación alternativa siempre debilita una causa única.",
+        "Muestras distintas no permiten comparar resultados."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s23",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 23,
+    "topic": "Fuentes y credibilidad",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Evaluar la confiabilidad de la información.",
+      "strategy": "Revisa autoría, evidencia, fecha, propósito y posibilidad de verificación.",
+      "keys": [
+        "Autor identificable",
+        "Datos verificables",
+        "Fecha pertinente",
+        "Conflictos de interés visibles"
+      ]
+    },
+    "detailed": {
+      "gancho": "Un dato con porcentaje parece confiable. Pero si la muestra se tomó mal, ese porcentaje no dice lo que aparenta.",
+      "idea": "Evaluar una fuente exige revisar CÓMO se obtuvo la información: quién la produjo, con qué método y sobre qué población.",
+      "ejemplo": {
+        "enunciado": "Encuesta 1: en línea, todo el alumnado, 200 respuestas. Encuesta 2: en papel, solo puerta principal turno mañana, 48 respuestas. ¿Se pueden comparar?",
+        "pasos": [
+          [
+            "Compara las poblaciones",
+            "Una cubre a todos; la otra, a un subgrupo específico."
+          ],
+          [
+            "Compara el método",
+            "Digital frente a presencial, con criterios distintos de selección."
+          ],
+          [
+            "Concluye",
+            "No son comparables: la diferencia puede deberse al muestreo."
+          ]
+        ],
+        "respuesta": "No, porque los grupos se construyeron con procedimientos distintos."
+      },
+      "error": {
+        "mal": "Confiar en un dato solo porque lo publica una institución.",
+        "porque": "El prestigio no reemplaza al método. Una institución seria también puede difundir una comparación mal hecha.",
+        "bien": "Pregunta siempre: ¿a quiénes se preguntó y cómo se los eligió?"
+      },
+      "cierre": [
+        "Revisa muestra, método, fecha y quién financia.",
+        "Una muestra grande con sesgo sigue siendo sesgada.",
+        "Los datos crudos no interpretan solos: alguien los interpreta."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s24",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 24,
+    "topic": "Evaluación y extrapolación",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Juzgar forma y contenido y aplicar ideas a un caso nuevo.",
+      "strategy": "Conserva la regla del texto y cambia solo la situación planteada.",
+      "keys": [
+        "Evaluar exige un criterio",
+        "Extrapolar aplica a otro contexto",
+        "No contradice la idea base",
+        "El nuevo caso debe ser comparable"
+      ]
+    },
+    "detailed": {
+      "gancho": "Extrapolar es llevar lo aprendido a una situación nueva. El examen pregunta «¿qué pasaría si…?» y ahí se ve si entendiste de verdad.",
+      "idea": "Para EXTRAPOLAR hay que aplicar la relación que el texto establece a un caso nuevo, sin agregar información que el texto no da.",
+      "ejemplo": {
+        "enunciado": "La biblioteca amplió el horario y la mayoría de usuarios llegaba después de las nueve. ¿Qué pasaría si volviera a cerrar a las nueve?",
+        "pasos": [
+          [
+            "Identifica la relación",
+            "El aumento se debió a la disponibilidad del horario nocturno."
+          ],
+          [
+            "Aplica al caso nuevo",
+            "Quitar ese tramo elimina la franja de mayor concurrencia."
+          ],
+          [
+            "Predice con prudencia",
+            "Es previsible que la afluencia disminuya."
+          ]
+        ],
+        "respuesta": "La afluencia disminuiría considerablemente."
+      },
+      "error": {
+        "mal": "Predecir efectos que el texto no permite anticipar.",
+        "porque": "Decir «los usuarios irían por la mañana» supone un comportamiento sobre el que el texto no da ninguna información.",
+        "bien": "Tu predicción debe apoyarse en una relación que el texto haya establecido."
+      },
+      "cierre": [
+        "Extrapolar exige que las condiciones sean comparables.",
+        "No inventes datos: usa solo la relación del texto.",
+        "Suelen preguntar con «si…, entonces…» o «¿qué ocurriría si…?»."
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s25",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 25,
+    "topic": "Vocabulario en contexto",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Deducir el significado de una palabra por lo que la rodea.",
+      "strategy": "Tapa la palabra, lee la oración completa y piensa qué encajaría ahí.",
+      "keys": [
+        "El contexto manda sobre el diccionario",
+        "Reemplaza y comprueba que la oración siga teniendo sentido",
+        "Los conectores dan pistas",
+        "Una palabra puede significar distinto en otro texto"
+      ]
+    },
+    "detailed": {
+      "gancho": "Lees «el candidato se mostró llano durante la entrevista». No es un terreno plano ni una llanura. El texto te dice cuál es el sentido.",
+      "idea": "El significado de una palabra desconocida se deduce de lo que la rodea: la oración, el conector y el tema del texto.",
+      "ejemplo": {
+        "enunciado": "«Pese a su cargo, se mostró llano con los periodistas y respondió todo.»",
+        "pasos": [
+          [
+            "Tapa la palabra",
+            "«Pese a su cargo, se mostró ___ con los periodistas»"
+          ],
+          [
+            "«Pese a» anuncia contraste con el cargo importante",
+            "se esperaba distancia, hubo lo contrario"
+          ],
+          [
+            "Y respondió todo confirma la actitud",
+            "accesible, sencillo"
+          ]
+        ],
+        "respuesta": "Llano significa aquí accesible, sin soberbia"
+      },
+      "error": {
+        "mal": "Elegir la primera acepción del diccionario: «plano, sin desniveles».",
+        "porque": "El contexto habla de una actitud ante periodistas, no de un terreno.",
+        "bien": "Reemplazar la alternativa en la oración y comprobar que siga teniendo sentido."
+      },
+      "cierre": [
+        "El contexto manda sobre el diccionario",
+        "Los conectores («pese a», «por eso») dan pistas",
+        "Reemplaza y relee la oración completa"
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s26",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 26,
+    "topic": "Sinónimos y antónimos contextuales",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Elegir el reemplazo que conserva el sentido del texto.",
+      "strategy": "Sustituye la alternativa en la oración original y verifica que no cambie el matiz.",
+      "keys": [
+        "Sinónimo debe encajar en ESA oración",
+        "El matiz importa tanto como el significado",
+        "Antónimo es lo opuesto, no lo distinto",
+        "Comprueba también la categoría gramatical"
+      ]
+    },
+    "detailed": {
+      "gancho": "«Duro» puede reemplazarse por «rígido» si hablas de un material, pero no si hablas de un examen duro. El sinónimo depende de la oración.",
+      "idea": "Un sinónimo válido es el que encaja en esa oración concreta sin cambiar el matiz ni la categoría gramatical.",
+      "ejemplo": {
+        "enunciado": "«El profesor fue duro al corregir.» Elegir el mejor sinónimo de duro.",
+        "pasos": [
+          [
+            "Prueba «rígido»",
+            "suena a material, no a persona corrigiendo"
+          ],
+          [
+            "Prueba «severo»",
+            "encaja: describe la actitud al corregir"
+          ],
+          [
+            "Prueba «cruel»",
+            "exagera el matiz"
+          ]
+        ],
+        "respuesta": "Severo"
+      },
+      "error": {
+        "mal": "Elegir el sinónimo más parecido «en general», sin probarlo en la oración.",
+        "porque": "Dos palabras pueden ser sinónimas en un contexto y no en otro.",
+        "bien": "Sustituir en la oración original y verificar sentido y matiz."
+      },
+      "cierre": [
+        "Sustituye siempre en ESA oración",
+        "El matiz cuenta tanto como el significado",
+        "Antónimo es lo opuesto, no simplemente lo distinto"
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s27",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 27,
+    "topic": "Palabras polisémicas",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Reconocer que una misma palabra tiene varios significados.",
+      "strategy": "Identifica de qué está hablando el texto antes de elegir la acepción.",
+      "keys": [
+        "Una palabra, varios significados",
+        "El tema del texto decide la acepción",
+        "Banco, planta y hoja son ejemplos típicos",
+        "No traslades el sentido de otro texto"
+      ]
+    },
+    "detailed": {
+      "gancho": "«Se sentó en el banco» y «fue al banco a pagar». Misma palabra, dos cosas que no se parecen en nada.",
+      "idea": "Una palabra polisémica tiene varios significados y el tema del texto decide cuál se activa.",
+      "ejemplo": {
+        "enunciado": "«La planta cerró por mantenimiento y despidió a 200 obreros.»",
+        "pasos": [
+          [
+            "Acepciones posibles",
+            "vegetal, piso de un edificio, fábrica"
+          ],
+          [
+            "El texto habla de obreros y mantenimiento",
+            "contexto industrial"
+          ],
+          [
+            "Se descarta lo demás",
+            "ni vegetal ni piso"
+          ]
+        ],
+        "respuesta": "Planta = fábrica o instalación industrial"
+      },
+      "error": {
+        "mal": "Traer el significado que la palabra tenía en un texto anterior.",
+        "porque": "Cada texto activa su propia acepción; el sentido no se hereda.",
+        "bien": "Identificar el tema del texto y recién ahí elegir la acepción."
+      },
+      "cierre": [
+        "Una palabra, varios significados posibles",
+        "El tema del texto decide cuál corresponde",
+        "No arrastres el sentido de otro texto"
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s28",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 28,
+    "topic": "Estructura del párrafo",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Reconocer idea central y oraciones de apoyo dentro de un párrafo.",
+      "strategy": "Busca la oración que resume y comprueba que las demás la sostienen.",
+      "keys": [
+        "La oración temática resume el párrafo",
+        "Las demás explican, ejemplifican o prueban",
+        "Puede estar al inicio, al medio o al final",
+        "Un párrafo desarrolla una sola idea"
+      ]
+    },
+    "detailed": {
+      "gancho": "Un párrafo bien escrito es como un equipo: hay una oración que capitanea y las demás la sostienen. Encontrar a la capitana es media pregunta resuelta.",
+      "idea": "La oración temática expresa la idea del párrafo; las demás la explican, la ejemplifican o la prueban.",
+      "ejemplo": {
+        "enunciado": "«El transporte público de Lima está colapsado. Las combis superan su capacidad. Los tiempos de viaje se duplicaron en diez años. Tres de cada cuatro usuarios llegan tarde.»",
+        "pasos": [
+          [
+            "Busca la oración más general",
+            "la primera"
+          ],
+          [
+            "Comprueba que las otras la sostengan",
+            "capacidad, tiempos y tardanzas son evidencias"
+          ],
+          [
+            "Ninguna evidencia resume al resto",
+            "confirma que la primera es la temática"
+          ]
+        ],
+        "respuesta": "La oración temática es «El transporte público de Lima está colapsado»"
+      },
+      "error": {
+        "mal": "Elegir el dato más llamativo («tres de cada cuatro llegan tarde») como idea del párrafo.",
+        "porque": "Ese dato es una evidencia parcial: no cubre lo que dicen las otras oraciones.",
+        "bien": "Verificar que la oración elegida abarque todo el párrafo."
+      },
+      "cierre": [
+        "La temática resume; las demás apoyan",
+        "Puede ir al inicio, al medio o al final",
+        "Un párrafo desarrolla una sola idea"
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s29",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 29,
+    "topic": "Resumen y paráfrasis",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Reformular un texto conservando su contenido.",
+      "strategy": "Conserva las ideas principales, elimina ejemplos y no agregues opiniones tuyas.",
+      "keys": [
+        "El resumen es más corto y mantiene el sentido",
+        "La paráfrasis dice lo mismo con otras palabras",
+        "No se agregan ideas nuevas",
+        "No se cambia la postura del autor"
+      ]
+    },
+    "detailed": {
+      "gancho": "Contarle a un amigo una película en dos minutos es resumir. Contársela con tus palabras pero completa es parafrasear. No es lo mismo.",
+      "idea": "El resumen acorta conservando lo esencial; la paráfrasis reformula sin acortar. Ninguno de los dos agrega opiniones.",
+      "ejemplo": {
+        "enunciado": "«El friaje afectó a 12 regiones y el Estado repartió 30 000 frazadas, aunque llegaron tarde a las zonas altas.»",
+        "pasos": [
+          [
+            "Idea esencial",
+            "friaje en 12 regiones y respuesta estatal tardía"
+          ],
+          [
+            "Quita cifras secundarias si resumes",
+            "las 30 000 frazadas son detalle"
+          ],
+          [
+            "No agregues valoraciones",
+            "nada de «el Estado fue negligente»"
+          ]
+        ],
+        "respuesta": "Resumen: el friaje golpeó 12 regiones y la ayuda estatal llegó tarde a las zonas altas"
+      },
+      "error": {
+        "mal": "Cerrar el resumen con «lo cual demuestra la incapacidad del gobierno».",
+        "porque": "Esa conclusión es del lector, no del texto: resumir no es opinar.",
+        "bien": "Mantener las ideas del autor y dejar afuera las propias."
+      },
+      "cierre": [
+        "Resumen: más corto, mismo sentido",
+        "Paráfrasis: otras palabras, mismo contenido",
+        "Nunca se agregan ideas nuevas"
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s30",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 30,
+    "topic": "Hechos y opiniones",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Separar lo que se puede comprobar de lo que se valora.",
+      "strategy": "Pregúntate si alguien más podría verificar la afirmación con datos.",
+      "keys": [
+        "El hecho se verifica",
+        "La opinión se discute",
+        "Adjetivos valorativos delatan opiniones",
+        "Una cifra citada sin fuente sigue siendo un dato afirmado"
+      ]
+    },
+    "detailed": {
+      "gancho": "«El Perú tiene 25 millones de electores» y «el Perú tiene el mejor sistema electoral de la región» no son afirmaciones del mismo tipo, aunque suenen igual de seguras.",
+      "idea": "Un hecho se puede verificar con datos; una opinión se discute porque expresa una valoración.",
+      "ejemplo": {
+        "enunciado": "«La planta procesa 200 toneladas diarias, una cifra insuficiente para la demanda.»",
+        "pasos": [
+          [
+            "Primera parte",
+            "200 toneladas: comprobable"
+          ],
+          [
+            "Segunda parte",
+            "«insuficiente»: es una valoración"
+          ],
+          [
+            "La oración mezcla ambas",
+            "hecho + opinión"
+          ]
+        ],
+        "respuesta": "El dato es un hecho; «insuficiente» es una opinión"
+      },
+      "error": {
+        "mal": "Tomar toda la oración como hecho porque contiene una cifra.",
+        "porque": "Una cifra verdadera puede ir acompañada de un juicio de valor.",
+        "bien": "Separar la parte verificable de la parte valorativa dentro de la misma oración."
+      },
+      "cierre": [
+        "El hecho se verifica; la opinión se discute",
+        "Adjetivos como «insuficiente» o «excelente» delatan opinión",
+        "Una oración puede contener las dos cosas"
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s31",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 31,
+    "topic": "Tono e intención del autor",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Reconocer la actitud del autor frente a lo que cuenta.",
+      "strategy": "Fíjate en las palabras cargadas y en lo que el autor elige destacar.",
+      "keys": [
+        "El tono puede ser neutral, crítico, irónico o entusiasta",
+        "Las palabras elegidas revelan actitud",
+        "Intención es qué busca lograr",
+        "Un texto informativo también puede tener tono"
+      ]
+    },
+    "detailed": {
+      "gancho": "Dos notas informan del mismo paro: una habla de «protesta» y la otra de «disturbios». Los hechos son los mismos; el tono, no.",
+      "idea": "El tono es la actitud del autor frente a lo que cuenta, y se detecta en las palabras que elige.",
+      "ejemplo": {
+        "enunciado": "«Otra vez los llamados especialistas anunciaron una crisis que nunca llegó.»",
+        "pasos": [
+          [
+            "«Otra vez» sugiere repetición fastidiosa",
+            "marca actitud"
+          ],
+          [
+            "«Llamados especialistas» pone en duda su autoridad",
+            "ironía"
+          ],
+          [
+            "«Que nunca llegó» remata el reproche",
+            "crítica"
+          ]
+        ],
+        "respuesta": "El tono es irónico y crítico"
+      },
+      "error": {
+        "mal": "Clasificar el texto como neutral porque describe un hecho.",
+        "porque": "Las palabras elegidas («llamados», «otra vez») cargan una actitud aunque el hecho sea real.",
+        "bien": "Fijarse en las palabras con carga, no solo en el contenido."
+      },
+      "cierre": [
+        "El tono está en las palabras elegidas",
+        "Un texto informativo también puede tener tono",
+        "La intención es qué busca lograr el autor"
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s32",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 32,
+    "topic": "Sesgo y punto de vista",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Detectar de qué lado está presentada la información.",
+      "strategy": "Pregúntate qué voces aparecen y cuáles quedaron fuera.",
+      "keys": [
+        "Sesgo es presentar solo un lado",
+        "Mira qué datos se omiten",
+        "Quién escribe influye en qué se cuenta",
+        "Un texto con sesgo puede tener datos verdaderos"
+      ]
+    },
+    "detailed": {
+      "gancho": "Una nota sobre un proyecto minero entrevista a la empresa y a la municipalidad, pero a ningún vecino. Los datos pueden ser ciertos y el retrato, incompleto.",
+      "idea": "Hay sesgo cuando la información se presenta desde un solo lado, sea por lo que se dice o por lo que se omite.",
+      "ejemplo": {
+        "enunciado": "«La empresa informó que generará 400 empleos. El alcalde celebró el anuncio.»",
+        "pasos": [
+          [
+            "¿Quién habla?",
+            "la empresa y una autoridad aliada"
+          ],
+          [
+            "¿Quién falta?",
+            "comunidades, especialistas ambientales"
+          ],
+          [
+            "¿Qué no se pregunta?",
+            "los impactos"
+          ]
+        ],
+        "respuesta": "Hay sesgo por omisión: solo aparecen voces favorables"
+      },
+      "error": {
+        "mal": "Descartar el texto por falso.",
+        "porque": "El sesgo no implica mentira: los datos citados pueden ser exactos.",
+        "bien": "Señalar qué falta y buscar la otra parte antes de concluir."
+      },
+      "cierre": [
+        "Mira qué voces aparecen y cuáles no",
+        "Un texto sesgado puede tener datos verdaderos",
+        "Quién escribe influye en qué se cuenta"
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s33",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 33,
+    "topic": "Infografías y textos discontinuos",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Leer información presentada con imágenes, íconos y cifras.",
+      "strategy": "Lee el título, luego la leyenda y recién después los datos.",
+      "keys": [
+        "El título dice de qué trata",
+        "La leyenda explica los símbolos",
+        "Compara datos del mismo tipo",
+        "El tamaño de un ícono no siempre es proporcional"
+      ]
+    },
+    "detailed": {
+      "gancho": "Una infografía del Minsa muestra un mapa con círculos de colores y tres cifras grandes. Leerla salteado lleva a conclusiones equivocadas.",
+      "idea": "En una infografía se lee primero el título, después la leyenda y recién al final los datos.",
+      "ejemplo": {
+        "enunciado": "Mapa con círculos: leyenda «área proporcional al número de casos», tres regiones marcadas.",
+        "pasos": [
+          [
+            "Título",
+            "de qué trata y de qué periodo"
+          ],
+          [
+            "Leyenda",
+            "el tamaño representa casos, no gravedad"
+          ],
+          [
+            "Recién ahora comparar",
+            "círculo más grande = más casos"
+          ]
+        ],
+        "respuesta": "El círculo mayor indica más casos, no una situación más grave"
+      },
+      "error": {
+        "mal": "Comparar el tamaño de dos íconos suponiendo que la relación es exacta.",
+        "porque": "Muchos gráficos escalan el área o el ancho, y eso exagera visualmente las diferencias.",
+        "bien": "Buscar la cifra escrita antes de comparar tamaños."
+      },
+      "cierre": [
+        "Título, leyenda y después los datos",
+        "El tamaño de un ícono puede engañar",
+        "Compara siempre datos del mismo tipo"
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s34",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 34,
+    "topic": "Afiches y textos publicitarios",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Identificar el propósito persuasivo y sus recursos.",
+      "strategy": "Separa lo que el aviso afirma de lo que solo sugiere.",
+      "keys": [
+        "Busca convencer, no solo informar",
+        "Usa imperativos y promesas",
+        "La letra pequeña matiza el mensaje",
+        "Sugerir no es lo mismo que afirmar"
+      ]
+    },
+    "detailed": {
+      "gancho": "«El agua más pura del Perú». No dice quién lo midió ni con qué comparó. Un afiche está hecho para convencerte, no para informarte.",
+      "idea": "El texto publicitario persuade: hay que separar lo que afirma de lo que solamente sugiere.",
+      "ejemplo": {
+        "enunciado": "«Con Vitalín rindes más en tus estudios. ¡Miles de escolares ya lo prefieren!»",
+        "pasos": [
+          [
+            "¿Qué afirma?",
+            "que miles lo prefieren"
+          ],
+          [
+            "¿Qué sugiere?",
+            "que el producto mejora el rendimiento"
+          ],
+          [
+            "¿Qué evidencia da?",
+            "ninguna"
+          ]
+        ],
+        "respuesta": "Sugiere una relación causal que no prueba"
+      },
+      "error": {
+        "mal": "Tomar «miles ya lo prefieren» como prueba de que el producto funciona.",
+        "porque": "Que mucha gente lo compre no demuestra que produzca el efecto anunciado.",
+        "bien": "Distinguir popularidad de evidencia."
+      },
+      "cierre": [
+        "Busca convencer, no solo informar",
+        "Sugerir no es lo mismo que afirmar",
+        "La letra pequeña suele matizar la promesa"
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s35",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 35,
+    "topic": "Noticias falsas y verificación",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Evaluar si una información merece confianza.",
+      "strategy": "Revisa fuente, fecha, autoría y si otros medios lo confirman.",
+      "keys": [
+        "Titular llamativo no garantiza contenido",
+        "Busca la fuente original",
+        "La fecha cambia el sentido de una noticia",
+        "Si nadie más lo publica, sospecha"
+      ]
+    },
+    "detailed": {
+      "gancho": "Te llega por WhatsApp: «URGENTE: cierran los colegios mañana». Sin fuente, sin fecha, con mayúsculas. Antes de reenviarlo, conviene revisar.",
+      "idea": "Una información merece confianza si se puede rastrear: fuente identificable, fecha, autoría y confirmación en otros medios.",
+      "ejemplo": {
+        "enunciado": "Mensaje reenviado sin autor, con foto y titular alarmante.",
+        "pasos": [
+          [
+            "¿Quién lo publicó?",
+            "no hay autor ni medio"
+          ],
+          [
+            "¿De cuándo es?",
+            "sin fecha; la foto puede ser vieja"
+          ],
+          [
+            "¿Lo confirma alguien más?",
+            "ningún medio lo reporta"
+          ]
+        ],
+        "respuesta": "No hay razones para confiar: falta fuente, fecha y confirmación"
+      },
+      "error": {
+        "mal": "Creerlo porque la foto se ve real.",
+        "porque": "Una imagen auténtica puede corresponder a otro hecho, otro país u otra fecha.",
+        "bien": "Buscar el hecho en una fuente identificable antes de darlo por cierto."
+      },
+      "cierre": [
+        "Titular llamativo no garantiza contenido",
+        "Sin fecha ni autor, sospecha",
+        "Si nadie más lo publica, probablemente no ocurrió"
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s36",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 36,
+    "topic": "Textos de divulgación científica",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Comprender explicaciones científicas escritas para el público general.",
+      "strategy": "Distingue el hallazgo, la evidencia que lo respalda y las limitaciones que el texto reconoce.",
+      "keys": [
+        "Explica un hallazgo en lenguaje simple",
+        "La evidencia sostiene la afirmación",
+        "Un estudio no es una prueba definitiva",
+        "Ojo con «podría» y «sugiere»"
+      ]
+    },
+    "detailed": {
+      "gancho": "Un titular dice «El café previene el cáncer». El estudio, más abajo, dice que quienes toman café «podrían» tener menor riesgo. No es lo mismo.",
+      "idea": "En divulgación científica hay que distinguir el hallazgo, la evidencia que lo respalda y las limitaciones que el propio texto reconoce.",
+      "ejemplo": {
+        "enunciado": "«Un estudio con 200 voluntarios sugiere que dormir 8 horas mejora la memoria; los autores piden más investigación.»",
+        "pasos": [
+          [
+            "Hallazgo",
+            "relación entre sueño y memoria"
+          ],
+          [
+            "Evidencia",
+            "un estudio, 200 personas"
+          ],
+          [
+            "Limitación",
+            "los propios autores piden más investigación"
+          ]
+        ],
+        "respuesta": "Es un indicio, no una conclusión establecida"
+      },
+      "error": {
+        "mal": "Convertir «sugiere» en «demuestra» al responder.",
+        "porque": "El verbo del texto marca cuánta certeza afirma el autor, y cambiarlo cambia la respuesta.",
+        "bien": "Respetar los matices: «sugiere», «podría», «se asocia»."
+      },
+      "cierre": [
+        "Un estudio no es una prueba definitiva",
+        "Ojo con «podría», «sugiere» y «se asocia»",
+        "Correlación no es causa"
+      ]
+    }
+  },
+  {
+    "id": "b18-lec-s37",
+    "courseId": "b18-lectora",
+    "courseTitle": "Competencia Lectora",
+    "week": 37,
+    "topic": "Comparación de dos textos",
+    "generatorCourseId": "rv",
+    "lesson": {
+      "objective": "Confrontar dos fuentes sobre el mismo asunto.",
+      "strategy": "Define el criterio de comparación y aplícalo a los dos textos por igual.",
+      "keys": [
+        "Compara aspectos equivalentes",
+        "Pueden coincidir en el dato y diferir en la postura",
+        "Identifica qué agrega cada uno",
+        "La contradicción exige revisar las fuentes"
+      ]
+    },
+    "detailed": {
+      "gancho": "Dos textos sobre el mismo proyecto: uno lo llama oportunidad y el otro amenaza. Compararlos no es elegir cuál te gusta más.",
+      "idea": "Para comparar dos textos hay que fijar un criterio y aplicarlo a los dos por igual: postura, evidencia, alcance.",
+      "ejemplo": {
+        "enunciado": "Texto 1 destaca empleos; texto 2 destaca uso de agua. Ambos citan la misma cifra de inversión.",
+        "pasos": [
+          [
+            "Criterio: postura",
+            "uno a favor, otro en contra"
+          ],
+          [
+            "Criterio: evidencia",
+            "empleos frente a consumo de agua"
+          ],
+          [
+            "Criterio: coincidencias",
+            "la cifra de inversión es la misma"
+          ]
+        ],
+        "respuesta": "Coinciden en el dato y difieren en qué aspecto destacan"
+      },
+      "error": {
+        "mal": "Concluir que uno de los dos miente porque llegan a conclusiones opuestas.",
+        "porque": "Dos textos pueden partir de datos correctos y diferir en qué consideran más importante.",
+        "bien": "Separar el desacuerdo de datos del desacuerdo de valoración."
+      },
+      "cierre": [
+        "Fija un criterio y aplícalo a los dos",
+        "Pueden coincidir en el dato y diferir en la postura",
+        "La contradicción de datos obliga a revisar fuentes"
+      ]
+    }
+  },
+  {
+    "id": "b18-cyt-s1",
+    "courseId": "b18-cyt",
+    "courseTitle": "Ciencia y Tecnología",
+    "week": 1,
+    "topic": "Movimiento Rectilíneo Uniforme (MRU)",
+    "generatorCourseId": "fisica",
+    "lesson": {
+      "objective": "Relacionar distancia, rapidez y tiempo en movimiento constante.",
+      "strategy": "Elige una unidad común y usa la relación que contiene la incógnita.",
+      "keys": [
+        "v=d/t",
+        "d=v·t",
+        "t=d/v",
+        "La velocidad permanece constante"
+      ]
+    },
+    "detailed": {
+      "gancho": "Un micro que va a velocidad constante en línea recta recorre siempre la misma distancia en el mismo tiempo. Eso es el MRU, y su fórmula es una sola.",
+      "idea": "En el MRU la velocidad es constante: no hay aceleración y la distancia crece de forma uniforme con el tiempo.",
+      "formula": "d = v · t · v = d/t · t = d/v",
+      "ejemplo": {
+        "enunciado": "Un ciclista va a 8 m/s. ¿Qué distancia recorre en 2 minutos?",
+        "pasos": [
+          [
+            "Revisa las unidades",
+            "La velocidad está en m/s pero el tiempo en minutos: hay que convertir."
+          ],
+          [
+            "Convierte",
+            "2 min × 60 = 120 s."
+          ],
+          [
+            "Aplica",
+            "d = 8 × 120 = 960 m."
+          ]
+        ],
+        "respuesta": "960 metros"
+      },
+      "error": {
+        "mal": "Reemplazar 2 directamente y responder 16 m.",
+        "porque": "Si la velocidad está en metros por SEGUNDO, el tiempo debe estar en segundos. Mezclar unidades da un resultado 60 veces menor.",
+        "bien": "Antes de reemplazar, comprueba que todas las unidades sean compatibles."
+      },
+      "cierre": [
+        "Para pasar de km/h a m/s, divide entre 3,6.",
+        "En la gráfica posición-tiempo del MRU, la pendiente es la velocidad.",
+        "Si van en el mismo sentido, la velocidad relativa se resta; si van en sentidos opuestos, se suma."
+      ]
+    }
+  },
+  {
+    "id": "b18-cyt-s2",
+    "courseId": "b18-cyt",
+    "courseTitle": "Ciencia y Tecnología",
+    "week": 2,
+    "topic": "El átomo y su estructura",
+    "generatorCourseId": "quimica",
+    "lesson": {
+      "objective": "Relacionar partículas subatómicas, número atómico y masa.",
+      "strategy": "Organiza protones, neutrones y electrones en una tabla.",
+      "keys": [
+        "Protón: carga positiva",
+        "Electrón: carga negativa",
+        "Neutrón: sin carga",
+        "A = protones + neutrones"
+      ]
+    },
+    "detailed": {
+      "gancho": "Un átomo de sodio tiene 11 protones y su masa es 23. ¿Cuántos neutrones? La resta te lo dice, y ese cálculo aparece siempre.",
+      "idea": "El número atómico (Z) son los protones e identifica al elemento. El número de masa (A) son protones más neutrones.",
+      "formula": "Z = protones · A = protones + neutrones · Neutrones = A − Z",
+      "ejemplo": {
+        "enunciado": "Un átomo neutro tiene Z = 11 y A = 23. ¿Cuántos neutrones tiene?",
+        "pasos": [
+          [
+            "Identifica",
+            "Z = 11 son los protones."
+          ],
+          [
+            "Aplica la resta",
+            "n = A − Z = 23 − 11."
+          ],
+          [
+            "Responde",
+            "12 neutrones. Y por ser neutro, también tiene 11 electrones."
+          ]
+        ],
+        "respuesta": "12 neutrones"
+      },
+      "error": {
+        "mal": "Sumar A + Z y responder 34.",
+        "porque": "El número de masa YA incluye a los protones. Sumarlos otra vez los cuenta dos veces.",
+        "bien": "Recuerda: A es el total del núcleo, así que los neutrones son lo que queda al quitar los protones."
+      },
+      "cierre": [
+        "Isótopos: mismo Z, distinto A.",
+        "En un átomo neutro, electrones = protones.",
+        "Un ion positivo perdió electrones; uno negativo, los ganó."
+      ]
+    }
+  },
+  {
+    "id": "b18-cyt-s3",
+    "courseId": "b18-cyt",
+    "courseTitle": "Ciencia y Tecnología",
+    "week": 3,
+    "topic": "Método científico y biología",
+    "generatorCourseId": "biologia",
+    "lesson": {
+      "objective": "Distinguir problema, hipótesis, variables y evidencia.",
+      "strategy": "Pregunta qué se cambia, qué se mide y qué se mantiene constante.",
+      "keys": [
+        "Hipótesis comprobable",
+        "Variable independiente se manipula",
+        "Variable dependiente se mide",
+        "La evidencia permite concluir"
+      ]
+    },
+    "detailed": {
+      "gancho": "Dos parcelas, la misma semilla, distinto suelo, distinto crecimiento. Para saber si el suelo es la causa hace falta un experimento bien diseñado.",
+      "idea": "El método científico ordena la investigación: observación, hipótesis, experimentación, análisis y conclusión.",
+      "ejemplo": {
+        "enunciado": "Se riegan dos grupos de plantas idénticas: uno con agua y otro con agua más fertilizante. Identifica las variables.",
+        "pasos": [
+          [
+            "Variable independiente",
+            "Lo que el investigador MANIPULA: la cantidad de fertilizante."
+          ],
+          [
+            "Variable dependiente",
+            "Lo que se MIDE como resultado: el crecimiento de las plantas."
+          ],
+          [
+            "Grupo control",
+            "El regado solo con agua: sirve de referencia para comparar."
+          ]
+        ],
+        "respuesta": "Independiente: fertilizante · Dependiente: crecimiento · Control: solo agua"
+      },
+      "error": {
+        "mal": "Prescindir del grupo control.",
+        "porque": "Sin un grupo de comparación no se puede saber si el cambio se debió al tratamiento o a cualquier otro factor, como el clima.",
+        "bien": "Todo experimento necesita algo con qué comparar, manteniendo lo demás igual."
+      },
+      "cierre": [
+        "La hipótesis debe poder ponerse a prueba y ser refutable.",
+        "Una sola observación no confirma una hipótesis.",
+        "El conocimiento científico es verificable y corregible."
+      ]
+    }
+  },
+  {
+    "id": "b18-cyt-s4",
+    "courseId": "b18-cyt",
+    "courseTitle": "Ciencia y Tecnología",
+    "week": 4,
+    "topic": "Movimiento Rectilíneo Uniformemente Variado (MRUV)",
+    "generatorCourseId": "fisica",
+    "lesson": {
+      "objective": "Interpretar movimiento con aceleración constante.",
+      "strategy": "Define signos y datos antes de escoger la ecuación.",
+      "keys": [
+        "a=Δv/t",
+        "v=v₀+at",
+        "La aceleración es constante",
+        "El signo indica dirección"
+      ]
+    },
+    "detailed": {
+      "gancho": "Un auto que arranca no va a velocidad constante: cada segundo va más rápido. Esa ganancia constante de velocidad es el MRUV.",
+      "idea": "En el MRUV la ACELERACIÓN es constante, así que la velocidad cambia en cantidades iguales en tiempos iguales.",
+      "formula": "v = v₀ + at · d = v₀t + ½at² · v² = v₀² + 2ad",
+      "ejemplo": {
+        "enunciado": "Un auto parte con 5 m/s y acelera 2 m/s². ¿Qué distancia recorre en 4 s?",
+        "pasos": [
+          [
+            "Identifica los datos",
+            "v₀ = 5 m/s · a = 2 m/s² · t = 4 s."
+          ],
+          [
+            "Aplica la fórmula",
+            "d = 5(4) + ½(2)(4²) = 20 + ½(2)(16)."
+          ],
+          [
+            "Calcula",
+            "d = 20 + 16 = 36 m."
+          ]
+        ],
+        "respuesta": "36 metros"
+      },
+      "error": {
+        "mal": "Usar solo d = v·t y responder 20 m.",
+        "porque": "Esa fórmula vale para velocidad CONSTANTE. Aquí el auto acelera, así que hay un aporte extra: el término ½at².",
+        "bien": "Si el problema menciona aceleración, no uses las fórmulas del MRU."
+      },
+      "cierre": [
+        "En caída libre, a = g = 10 m/s² (o 9,8).",
+        "Si parte del reposo, v₀ = 0 y las fórmulas se simplifican.",
+        "La rapidez de llegada en caída libre no depende de la masa."
+      ]
+    }
+  },
+  {
+    "id": "b18-cyt-s5",
+    "courseId": "b18-cyt",
+    "courseTitle": "Ciencia y Tecnología",
+    "week": 5,
+    "topic": "Números cuánticos",
+    "generatorCourseId": "quimica",
+    "lesson": {
+      "objective": "Identificar el estado de un electrón mediante números cuánticos.",
+      "strategy": "Verifica en orden n, l, m y espín.",
+      "keys": [
+        "n indica nivel",
+        "l indica subnivel",
+        "m indica orientación",
+        "espín vale ±1/2"
+      ]
+    },
+    "detailed": {
+      "gancho": "Los electrones no están en cualquier parte del átomo: ocupan niveles y orbitales definidos. Los números cuánticos son su dirección exacta.",
+      "idea": "Cada electrón se describe con cuatro números cuánticos, y no puede haber dos electrones con los cuatro iguales.",
+      "formula": "n = nivel · ℓ = forma · mℓ = orientación · ms = giro (±1/2)",
+      "ejemplo": {
+        "enunciado": "Un átomo neutro tiene Z = 17. ¿Cuántos electrones hay en su último nivel?",
+        "pasos": [
+          [
+            "Escribe la configuración",
+            "1s² 2s² 2p⁶ 3s² 3p⁵."
+          ],
+          [
+            "Ubica el mayor nivel",
+            "El nivel más alto es n = 3."
+          ],
+          [
+            "Suma los de ese nivel",
+            "3s² + 3p⁵ = 2 + 5 = 7 electrones."
+          ]
+        ],
+        "respuesta": "7 electrones en el último nivel"
+      },
+      "error": {
+        "mal": "Responder 8 suponiendo que el último nivel siempre completa el octeto.",
+        "porque": "El octeto es lo que el átomo TIENDE a alcanzar, no lo que ya tiene. Con 7 electrones, el cloro busca ganar uno más.",
+        "bien": "Cuenta los electrones que efectivamente escribiste en el nivel más alto."
+      },
+      "cierre": [
+        "Principio de Pauli: no hay dos electrones con los cuatro números iguales.",
+        "Cada orbital admite máximo 2 electrones, con espines opuestos.",
+        "Los electrones del último nivel son los de valencia."
+      ]
+    }
+  },
+  {
+    "id": "b18-cyt-s6",
+    "courseId": "b18-cyt",
+    "courseTitle": "Ciencia y Tecnología",
+    "week": 6,
+    "topic": "Estructura celular",
+    "generatorCourseId": "biologia",
+    "lesson": {
+      "objective": "Relacionar organelos con sus funciones.",
+      "strategy": "Identifica primero el tipo de célula y luego la función requerida.",
+      "keys": [
+        "Membrana regula intercambio",
+        "Núcleo contiene ADN",
+        "Mitocondria produce ATP",
+        "Ribosoma sintetiza proteínas"
+      ]
+    },
+    "detailed": {
+      "gancho": "Toda célula, la tuya y la de una bacteria, resuelve los mismos problemas: separarse del exterior, obtener energía y fabricar proteínas. Cambia cómo lo hace.",
+      "idea": "La célula tiene estructuras especializadas. La diferencia clave entre procariota y eucariota es la presencia de núcleo definido.",
+      "ejemplo": {
+        "enunciado": "¿Por qué la membrana plasmática puede controlar qué entra y qué sale?",
+        "pasos": [
+          [
+            "Composición",
+            "Es una bicapa de fosfolípidos: la parte interna repele el agua."
+          ],
+          [
+            "Consecuencia",
+            "Las sustancias hidrosolubles no la atraviesan libremente."
+          ],
+          [
+            "Solución",
+            "Proteínas insertadas actúan como canales y transportadores selectivos."
+          ]
+        ],
+        "respuesta": "Por la bicapa lipídica con proteínas que funcionan como canales selectivos."
+      },
+      "error": {
+        "mal": "Confundir membrana plasmática con pared celular.",
+        "porque": "La pared (celulosa en plantas) es rígida y da soporte, pero no es selectiva. La membrana es la que regula el paso, y la tienen TODAS las células.",
+        "bien": "Membrana = control de paso. Pared = protección y forma, solo en algunas células."
+      },
+      "cierre": [
+        "Mitocondria: respiración celular y producción de ATP.",
+        "Ribosoma: síntesis de proteínas.",
+        "Procariota: sin núcleo definido. Eucariota: con núcleo."
+      ]
+    }
+  },
+  {
+    "id": "b18-cyt-s7",
+    "courseId": "b18-cyt",
+    "courseTitle": "Ciencia y Tecnología",
+    "week": 7,
+    "topic": "Leyes de Newton",
+    "generatorCourseId": "fisica",
+    "lesson": {
+      "objective": "Relacionar fuerza, masa y aceleración en situaciones cotidianas.",
+      "strategy": "Dibuja las fuerzas sobre el cuerpo y suma solo las que actúan en la misma dirección.",
+      "keys": [
+        "Sin fuerza neta no hay cambio de velocidad",
+        "F = m·a",
+        "A toda acción corresponde una reacción",
+        "El peso es una fuerza, la masa no"
+      ]
+    },
+    "detailed": {
+      "gancho": "Cuando el micro frena de golpe, tu cuerpo sigue hacia adelante. Nadie te empujó: es que venías moviéndote y nada te detuvo.",
+      "idea": "Un cuerpo mantiene su estado de movimiento salvo que actúe una fuerza neta; si actúa, produce una aceleración proporcional a esa fuerza e inversa a la masa.",
+      "formula": "F = m · a",
+      "ejemplo": {
+        "enunciado": "Una fuerza neta de 20 N actúa sobre un carrito de 4 kg. ¿Qué aceleración adquiere?",
+        "pasos": [
+          [
+            "Escribe la relación",
+            "F = m·a"
+          ],
+          [
+            "Despeja la aceleración",
+            "a = F/m"
+          ],
+          [
+            "Reemplaza",
+            "a = 20/4"
+          ]
+        ],
+        "respuesta": "5 m/s²"
+      },
+      "error": {
+        "mal": "Usar el peso en kilogramos como si fuera la fuerza en newtons.",
+        "porque": "La masa se mide en kilogramos y la fuerza en newtons: el peso es masa por gravedad.",
+        "bien": "Separar masa (kg) de fuerza (N) antes de reemplazar."
+      },
+      "cierre": [
+        "Sin fuerza neta, la velocidad no cambia",
+        "Misma fuerza y más masa: menos aceleración",
+        "Acción y reacción actúan sobre cuerpos distintos"
+      ]
+    }
+  },
+  {
+    "id": "b18-cyt-s8",
+    "courseId": "b18-cyt",
+    "courseTitle": "Ciencia y Tecnología",
+    "week": 8,
+    "topic": "Trabajo, energía y potencia",
+    "generatorCourseId": "fisica",
+    "lesson": {
+      "objective": "Distinguir trabajo, energía y potencia en problemas reales.",
+      "strategy": "Identifica si te preguntan cuánto se hizo, cuánto se tiene o qué tan rápido se hizo.",
+      "keys": [
+        "W = F·d en la dirección del movimiento",
+        "La energía se conserva, se transforma",
+        "Potencia = trabajo ÷ tiempo",
+        "Sin desplazamiento no hay trabajo"
+      ]
+    },
+    "detailed": {
+      "gancho": "Sostener una maleta pesada cansa muchísimo, pero en física no estás haciendo trabajo mientras no la muevas.",
+      "idea": "Hay trabajo cuando una fuerza produce desplazamiento en su dirección; la potencia mide qué tan rápido se hace ese trabajo.",
+      "formula": "W = F · d · P = W / t",
+      "ejemplo": {
+        "enunciado": "Se empuja una caja con 50 N a lo largo de 4 m en 5 s.",
+        "pasos": [
+          [
+            "Trabajo",
+            "W = 50 × 4 = 200 J"
+          ],
+          [
+            "Potencia",
+            "P = 200 / 5"
+          ],
+          [
+            "Unidades",
+            "joules y watts"
+          ]
+        ],
+        "respuesta": "200 J de trabajo y 40 W de potencia"
+      },
+      "error": {
+        "mal": "Afirmar que sostener un objeto quieto durante 10 minutos implica mucho trabajo.",
+        "porque": "Sin desplazamiento no hay trabajo mecánico, por más esfuerzo muscular que cueste.",
+        "bien": "Comprobar que haya desplazamiento en la dirección de la fuerza."
+      },
+      "cierre": [
+        "Sin desplazamiento no hay trabajo",
+        "La potencia depende del tiempo",
+        "La energía no se crea ni se destruye: se transforma"
+      ]
+    }
+  },
+  {
+    "id": "b18-cyt-s9",
+    "courseId": "b18-cyt",
+    "courseTitle": "Ciencia y Tecnología",
+    "week": 9,
+    "topic": "Calor y temperatura",
+    "generatorCourseId": "quimica",
+    "lesson": {
+      "objective": "Diferenciar calor de temperatura y describir cambios de estado.",
+      "strategy": "Recuerda que durante un cambio de estado la temperatura no sube aunque siga entrando calor.",
+      "keys": [
+        "La temperatura mide agitación de partículas",
+        "El calor es energía en tránsito",
+        "El calor va de lo caliente a lo frío",
+        "En el cambio de estado la temperatura se mantiene"
+      ]
+    },
+    "detailed": {
+      "gancho": "El hielo en un vaso se mantiene a 0 °C mientras se derrite, aunque el vaso esté al sol. El calor entra igual, pero la temperatura no sube.",
+      "idea": "La temperatura mide la agitación de las partículas; el calor es energía que se transfiere. Durante un cambio de estado el calor entra sin subir la temperatura.",
+      "ejemplo": {
+        "enunciado": "Se calienta agua con hielo hasta hervir. ¿Cuándo se mantiene la temperatura?",
+        "pasos": [
+          [
+            "Mientras se derrite el hielo",
+            "se mantiene en 0 °C"
+          ],
+          [
+            "Entre 0 °C y 100 °C",
+            "la temperatura sube"
+          ],
+          [
+            "Mientras hierve",
+            "se mantiene en 100 °C"
+          ]
+        ],
+        "respuesta": "La temperatura se detiene en los dos cambios de estado"
+      },
+      "error": {
+        "mal": "Suponer que si sigue entrando calor la temperatura siempre sube.",
+        "porque": "Durante la fusión o la ebullición esa energía se usa en separar las partículas, no en agitarlas más.",
+        "bien": "Recordar que en el cambio de estado la temperatura se mantiene constante."
+      },
+      "cierre": [
+        "Calor y temperatura no son lo mismo",
+        "El calor va del cuerpo caliente al frío",
+        "En el cambio de estado la temperatura no cambia"
+      ]
+    }
+  },
+  {
+    "id": "b18-cyt-s10",
+    "courseId": "b18-cyt",
+    "courseTitle": "Ciencia y Tecnología",
+    "week": 10,
+    "topic": "Tabla periódica y propiedades",
+    "generatorCourseId": "quimica",
+    "lesson": {
+      "objective": "Ubicar elementos y anticipar su comportamiento.",
+      "strategy": "Usa el grupo para los electrones de valencia y el periodo para los niveles.",
+      "keys": [
+        "El grupo indica electrones de valencia",
+        "El periodo indica niveles de energía",
+        "Los metales están a la izquierda",
+        "Los gases nobles son estables"
+      ]
+    },
+    "detailed": {
+      "gancho": "La tabla periódica no es una lista alfabética: está ordenada de modo que los elementos de una misma columna se comportan parecido.",
+      "idea": "El grupo (columna) indica los electrones de valencia y el periodo (fila) la cantidad de niveles de energía. De ahí sale casi todo el comportamiento químico.",
+      "ejemplo": {
+        "enunciado": "El sodio está en el grupo 1, periodo 3. ¿Qué se puede anticipar?",
+        "pasos": [
+          [
+            "Grupo 1",
+            "tiene 1 electrón de valencia"
+          ],
+          [
+            "Le conviene perderlo",
+            "forma ion positivo"
+          ],
+          [
+            "Periodo 3",
+            "tiene 3 niveles de energía"
+          ]
+        ],
+        "respuesta": "Es un metal muy reactivo que forma iones con carga +1"
+      },
+      "error": {
+        "mal": "Confundir el número de grupo con el número de niveles.",
+        "porque": "El grupo habla de electrones de valencia; los niveles los da el periodo.",
+        "bien": "Columna = valencia, fila = niveles."
+      },
+      "cierre": [
+        "El grupo indica electrones de valencia",
+        "El periodo indica niveles de energía",
+        "Los gases nobles casi no reaccionan porque ya están completos"
+      ]
+    }
+  },
+  {
+    "id": "b18-cyt-s11",
+    "courseId": "b18-cyt",
+    "courseTitle": "Ciencia y Tecnología",
+    "week": 11,
+    "topic": "Ecosistemas y cadenas tróficas",
+    "generatorCourseId": "biologia",
+    "lesson": {
+      "objective": "Analizar relaciones alimentarias y flujo de energía.",
+      "strategy": "Sigue la flecha: siempre va de quien es comido hacia quien come.",
+      "keys": [
+        "Productores fabrican su alimento",
+        "Consumidores dependen de otros",
+        "Descomponedores reciclan materia",
+        "La energía disminuye en cada nivel"
+      ]
+    },
+    "detailed": {
+      "gancho": "En un río de la selva, el pez come larvas, el ave come al pez y al morir el ave la descomponen los hongos. Nada se queda quieto en un ecosistema.",
+      "idea": "En una cadena trófica la flecha va de quien es comido hacia quien come, y en cada paso se pierde energía.",
+      "ejemplo": {
+        "enunciado": "Algas → larva → pez → ave. ¿Qué pasa si desaparecen las larvas?",
+        "pasos": [
+          [
+            "Las larvas son el alimento del pez",
+            "la población de peces cae"
+          ],
+          [
+            "El ave depende del pez",
+            "también se ve afectada"
+          ],
+          [
+            "Las algas ya no son consumidas",
+            "pueden aumentar"
+          ]
+        ],
+        "respuesta": "El efecto sube por la cadena y también altera al nivel de abajo"
+      },
+      "error": {
+        "mal": "Dibujar la flecha del depredador hacia la presa.",
+        "porque": "La flecha representa el flujo de energía, y la energía va de la presa al depredador.",
+        "bien": "Leer la flecha como «sirve de alimento a»."
+      },
+      "cierre": [
+        "Productores, consumidores y descomponedores",
+        "La flecha va de lo comido a quien come",
+        "En cada nivel se pierde energía"
+      ]
+    }
+  },
+  {
+    "id": "b18-cyt-s12",
+    "courseId": "b18-cyt",
+    "courseTitle": "Ciencia y Tecnología",
+    "week": 12,
+    "topic": "Genética básica y herencia",
+    "generatorCourseId": "biologia",
+    "lesson": {
+      "objective": "Predecir la transmisión de características entre generaciones.",
+      "strategy": "Arma el cuadro de Punnett con los alelos de cada padre antes de contar proporciones.",
+      "keys": [
+        "Cada padre aporta un alelo",
+        "El dominante se expresa sobre el recesivo",
+        "El recesivo aparece solo si están los dos",
+        "Genotipo es la combinación, fenotipo lo que se ve"
+      ]
+    },
+    "detailed": {
+      "gancho": "Dos padres de ojos marrones pueden tener un hijo de ojos claros. No es un error de la naturaleza: es que cada uno llevaba un alelo escondido.",
+      "idea": "Cada padre aporta un alelo. El dominante se expresa aunque esté solo; el recesivo solo se ve cuando están los dos.",
+      "formula": "Aa × Aa → 1 AA : 2 Aa : 1 aa",
+      "ejemplo": {
+        "enunciado": "Dos padres Aa (marrón dominante). ¿Qué proporción de hijos tendría ojos claros?",
+        "pasos": [
+          [
+            "Combinaciones posibles",
+            "AA, Aa, aA, aa"
+          ],
+          [
+            "Solo aa muestra el recesivo",
+            "1 de 4"
+          ],
+          [
+            "Los otros tres se ven marrones",
+            "3 de 4"
+          ]
+        ],
+        "respuesta": "25 % de probabilidad de ojos claros"
+      },
+      "error": {
+        "mal": "Concluir que si ambos padres son marrones ningún hijo puede tener ojos claros.",
+        "porque": "Un padre marrón puede ser Aa y llevar el alelo recesivo sin mostrarlo.",
+        "bien": "Distinguir genotipo (los alelos que lleva) de fenotipo (lo que se ve)."
+      },
+      "cierre": [
+        "Cada padre aporta un alelo",
+        "El recesivo aparece solo si están los dos",
+        "Genotipo es lo que lleva; fenotipo, lo que se ve"
+      ]
+    }
+  }
+]

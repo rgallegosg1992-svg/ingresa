@@ -1,0 +1,121 @@
+.colleges-admin,
+.teacher-reports,
+.parent-report-access {
+  width: min(100%, 920px);
+  margin-inline: auto;
+}
+
+.colleges-admin .page-head,
+.teacher-reports .page-head,
+.parent-report-access .page-head {
+  margin-bottom: 18px;
+}
+
+.colleges-select,
+.teacher-class-select,
+.colleges-form label,
+.parent-report-access form {
+  display: grid;
+  gap: 7px;
+}
+
+.colleges-select,
+.teacher-class-select {
+  margin: 14px 0;
+  font-weight: 800;
+}
+
+.colleges-admin select,
+.colleges-admin input,
+.colleges-admin textarea,
+.teacher-reports select,
+.parent-report-access input {
+  width: 100%;
+  min-height: 46px;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+
+.colleges-form {
+  display: grid;
+  gap: 14px;
+}
+
+.colleges-form h2 {
+  margin: 0;
+}
+
+.colleges-colors {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.colleges-published {
+  display: flex !important;
+  align-items: center;
+  gap: 10px !important;
+}
+
+.colleges-published input {
+  width: 18px;
+  min-height: 18px;
+  margin: 0;
+  accent-color: var(--primary);
+}
+
+.teacher-student-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.teacher-student-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.teacher-student-card h2,
+.teacher-student-card p {
+  margin: 0;
+}
+
+.teacher-report-actions {
+  display: grid;
+  width: 100%;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 10px;
+}
+
+.teacher-report-actions button,
+.teacher-student-card > button {
+  width: 100%;
+}
+
+.parent-report-access form {
+  margin-top: 14px;
+}
+
+.parent-report-access form label {
+  font-weight: 800;
+}
+
+.parent-report-access form button {
+  width: 100%;
+}
+
+@media (max-width: 620px) {
+  .colleges-colors {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

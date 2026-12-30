@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 216" role="img" aria-label="Plantas, una célula y una cadena de ADN">
+  <style>.f{animation:f 6s ease-in-out infinite}.h{animation:h 5s ease-in-out infinite;transform-origin:120px 216px}@keyframes f{50%{transform:translateY(-7px)}}@keyframes h{50%{transform:rotate(2deg)}}@media (prefers-reduced-motion:reduce){.f,.h{animation:none}}</style>
+  <defs><linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D9F99D"/><stop offset="1" stop-color="#4ADE80"/></linearGradient></defs>
+  <rect width="480" height="216" fill="url(#c)"/>
+  <path d="M0 216v-44q120-30 240-10t240-12v66z" fill="#15803D"/>
+  <g class="h"><path d="M118 216q-6-80 2-130" stroke="#166534" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M120 110q-70-10-84-66 70-6 84 66z" fill="#22C55E"/><path d="M120 110Q78 74 36 44" stroke="#166534" stroke-width="3" fill="none"/><path d="M120 92q56-10 76-66-66 2-76 66z" fill="#16A34A"/><path d="M120 92q36-30 76-66" stroke="#14532D" stroke-width="3" fill="none"/><path d="M118 160q-46 0-68-34 48-12 68 34z" fill="#4ADE80"/></g>
+  <g class="f"><circle cx="280" cy="100" r="60" fill="#FDF2F8" fill-opacity=".9" stroke="#DB2777" stroke-width="5"/><circle cx="296" cy="88" r="20" fill="#A21CAF"/><circle cx="290" cy="82" r="6" fill="#F5D0FE"/><ellipse cx="256" cy="126" rx="16" ry="8" fill="#F97316"/><ellipse cx="312" cy="130" rx="12" ry="6" fill="#22C55E" transform="rotate(-24 312 130)"/><circle cx="248" cy="88" r="6" fill="#38BDF8"/><circle cx="272" cy="58" r="4" fill="#38BDF8"/><circle cx="324" cy="110" r="4" fill="#38BDF8"/></g>
+  <g class="f" stroke-width="6" fill="none" stroke-linecap="round"><path d="M396 28q40 20 0 40t0 40 0 40 0 40" stroke="#1D4ED8"/><path d="M436 28q-40 20 0 40t0 40 0 40 0 40" stroke="#E11D48"/></g>
+  <g stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M404 34h24M416 48h4M404 74h24M416 88h4M404 114h24M416 128h4M404 154h24M416 168h4"/></g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" fill="none" role="img" aria-hidden="true"><style>
+  .l{stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .lf{stroke:currentColor;stroke-width:2;fill:currentColor;fill-opacity:.10}
+  .d{stroke:currentColor;stroke-width:1.5;fill:none;stroke-dasharray:6 4;opacity:.75}
+  .ra{stroke:currentColor;stroke-width:1.5;fill:none}
+  .p{fill:currentColor}
+  .t{font:600 15px system-ui,-apple-system,sans-serif;fill:currentColor}
+  .ts{font:500 13px system-ui,-apple-system,sans-serif;fill:currentColor;opacity:.85}
+</style>
+  <circle class="l" cx="180" cy="155" r="110"/>
+  <circle class="p" cx="180" cy="155" r="3"/>
+  <path class="l" d="M180 155 L86 100 M180 155 L274 100"/>
+  <path class="l" d="M180 265 L86 100 M180 265 L274 100"/>
+  <path class="d" d="M142 133 a44 44 0 0 1 76 0"/>
+  <text class="t" x="166" y="174">O</text>
+  <text class="t" x="66" y="92">A</text>
+  <text class="t" x="282" y="92">B</text>
+  <text class="t" x="172" y="288">C</text>
+  <text class="ts" x="163" y="122">80°</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 216" role="img" aria-label="Montañas, un río, un mapa y una brújula">
+  <style>.f{animation:f 6s ease-in-out infinite}.n{animation:n 18s linear infinite}@keyframes f{50%{transform:translateY(-8px)}}@keyframes n{from{transform:translateX(-30px)}to{transform:translateX(40px)}}@media (prefers-reduced-motion:reduce){.f,.n{animation:none}}</style>
+  <defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7DD3FC"/><stop offset="1" stop-color="#E0F7FF"/></linearGradient></defs>
+  <rect width="480" height="216" fill="url(#c)"/>
+  <g class="n" fill="#fff"><ellipse cx="110" cy="42" rx="34" ry="12"/><ellipse cx="136" cy="34" rx="22" ry="12"/><ellipse cx="330" cy="30" rx="30" ry="10"/></g>
+  <path d="M0 160l90-96 70 66 80-104 110 118 60-46 70 62v56H0z" fill="#64748B"/>
+  <path d="M240 26l-40 52 18-8 14 16 16-18 14 12 14-6z" fill="#fff"/><path d="M90 64l-24 26 12-4 12 12 12-12 12 6z" fill="#fff"/>
+  <path d="M0 216v-60q80-30 170-6t170-8 140 14v60z" fill="#34B27B"/>
+  <path d="M200 216q20-34 70-44t60-26q-30 40-60 52t-30 18z" fill="#38BDF8"/>
+  <g fill="#178A5C"><path d="M50 160l14-30 14 30z"/><path d="M84 170l12-26 12 26z"/><path d="M400 164l14-30 14 30z"/><path d="M436 172l12-26 12 26z"/></g>
+  <g class="f"><path d="M318 62l36-12 30 12 36-12v82l-36 12-30-12-36 12z" fill="#FFF8E7" stroke="#C9A77A" stroke-width="3"/><path d="M354 50v82M384 62v82" stroke="#C9A77A" stroke-width="2"/><path d="M332 112q18-28 34-14t36-30" stroke="#E8590C" stroke-width="3" fill="none" stroke-dasharray="6 5"/><path d="M402 52a11 11 0 0 1 11 11c0 8-11 19-11 19s-11-11-11-19a11 11 0 0 1 11-11z" fill="#E8590C"/><circle cx="402" cy="63" r="4" fill="#fff"/></g>
+  <g class="f"><circle cx="120" cy="150" r="30" fill="#FFF8E7" stroke="#7A5C2E" stroke-width="5"/><path d="M120 128l8 22-8 22-8-22z" fill="#E8590C"/><path d="M120 150l8 0-8 22-8-22z" fill="#64748B"/></g>
+</svg>

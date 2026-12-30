@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260" fill="none" role="img" aria-hidden="true"><style>
+  .l{stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .lf{stroke:currentColor;stroke-width:2;fill:currentColor;fill-opacity:.10}
+  .d{stroke:currentColor;stroke-width:1.5;fill:none;stroke-dasharray:6 4;opacity:.75}
+  .ra{stroke:currentColor;stroke-width:1.5;fill:none}
+  .p{fill:currentColor}
+  .t{font:600 15px system-ui,-apple-system,sans-serif;fill:currentColor}
+  .ts{font:500 13px system-ui,-apple-system,sans-serif;fill:currentColor;opacity:.85}
+</style>
+  <path class="lf" d="M170 210 L290 210 A120 120 0 0 0 230 106 Z"/>
+  <path class="d" d="M210 210 a40 40 0 0 0 -20 -34"/>
+  <text class="t" x="156" y="232">O</text>
+  <text class="t" x="298" y="218">A</text>
+  <text class="t" x="226" y="96">B</text>
+  <text class="ts" x="194" y="197">60°</text>
+  <text class="ts" x="218" y="230">r = 6</text>
+</svg>
